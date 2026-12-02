@@ -1,0 +1,1517 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://ad1.tshcmc.edu.vn/portfolio/Login.action
+Subject: =?utf-8?Q?=E8=83=A1=E5=BF=97=E6=98=8E=E5=B8=82=E8=87=BA=E7=81=A3=E5=AD=B8?=
+ =?utf-8?Q?=E6=A0=A1?=
+Date: Wed, 02 Dec 2026 11:37:15 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----"
+
+
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/html
+Content-ID: <frame-BF02E60077A942027C59E72B00BEED75@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/Login.action
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-0f4f8431-58e2-4c3a-8206-709c9419fcc2@mhtml.blink" />
+		
+
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="0">
+<link rel="Shortcut Icon" type="image/x-icon" href="https://ad1.tshcmc.edu.vn/portfolio/images/title-icon.ico">
+<title>èƒ¡å¿—æ˜å¸‚è‡ºç£å­¸æ ¡</title>
+		<link rel="stylesheet" type="text/css" href="https://ad1.tshcmc.edu.vn/portfolio/css/themes/humanity/jquery-ui.min.css" media="all">
+		<link rel="stylesheet" type="text/css" href="https://ad1.tshcmc.edu.vn/portfolio/css/portal.style.css">
+		<link rel="stylesheet" type="text/css" href="https://ad1.tshcmc.edu.vn/portfolio/css/portal.layout.css">
+		<link rel="stylesheet" type="text/css" href="https://ad1.tshcmc.edu.vn/portfolio/css/impromptu.css">
+
+		
+
+		
+		
+		
+		
+		
+		
+		
+
+		
+	</head>
+	<body>
+		<div id="div_OuterEdge">
+			<div id="div_banner"></div>
+			<div style="position: absolute;background-image: url('images/portal/banner_back.jpg');width: 100%;height: 100px;top: 0px;z-index: -1;"></div>
+			<div id="div_menu"></div>
+			<div id="div_content">
+				<div id="div_right_content" style="width:100%">
+					<table id="msgTable1" border="0" width="100%" cellspacing="0" cellpadding="0" style="display:none;">
+						<tbody><tr>
+							<td style="width:10px;"></td>
+							<td valign="middle"><span id="msgSpan1" style="background-color: #FAFA96;font-weight: bold;font-size: 14px;">è«‹ä½¿ç”¨æœ€æ–°ç‰ˆæœ¬çš„ ç€è¦½å™¨</span></td>
+						</tr>
+					</tbody></table>
+					<table align="center" border="0" cellspacing="10" cellpadding="0">
+						<tbody><tr>
+							<td align="left" valign="top" width="465">
+								<div>
+									<table id="sch" border="0" cellspacing="0" cellpadding="0" width="100%">
+									</table>
+									<table id="sign" border="0" cellspacing="0" cellpadding="0" width="100%">
+										<tbody><tr>
+											<td class="ContentEdge_top_l">&nbsp;</td>
+											<td class="ContentEdge_top_c" colspan="2">ç™»å…¥ç³»çµ±</td>
+											<td class="ContentEdge_top_r">&nbsp;</td>
+										</tr>
+										<tr>
+											<td class="ContentEdge_mid_l">&nbsp;</td>
+											<td class="ContentEdge_mid_c" colspan="2">
+												<form id="loginForm" name="loginForm" action="https://ad1.tshcmc.edu.vn/portfolio/Login.action;jsessionid=FF7A9CCA512210420D14849BCB815AAA" method="post">
+													<p><span class="txt_blue">ã€è«‹è¼¸å…¥ç™»å…¥å¸³è™Ÿã€‘</span></p>
+													<div style="float:left"> ã€€å­¸æ ¡ï¼šèƒ¡å¿—æ˜å¸‚è‡ºç£å­¸æ ¡
+														<label id="lblSch"></label>
+													</div>
+													<div style="clear:left"></div>
+													<div style="float:left"> ã€€å¸³è™Ÿï¼š
+														<input type="text" id="loginId" name="loginId" title="è«‹è¼¸å…¥å¸³è™Ÿ" class="validate[required]" maxlength="30" autocomplete="off">
+													</div>
+													<div style="float:left;">&nbsp;</div>
+													<div style="clear:left"></div>
+													<div style="float:left">ã€€å¯†ç¢¼ï¼š
+														<input type="password" id="password" name="password" title="è«‹è¼¸å…¥å¯†ç¢¼" class="validate[required]" maxlength="30" autocomplete="off">&nbsp;<span id="capslock" class="txt_orange" style="font-size:0.8em;display:none;">â€»å¤§å¯«é–å®šå·²å•Ÿç”¨</span>
+													</div>
+													<div style="clear:left"></div>
+													<div style="float:left">é©—è­‰ç¢¼ï¼š
+														<input type="text" name="validateCode" id="validateCode" maxlength="4" style="width:50px;vertical-align: middle;" title="é©—è­‰ç¢¼" class="validate[required,length[4]]" autocomplete="off">
+														<img id="validatePic" style="width:66px;height:22px;vertical-align: middle;" src="https://ad1.tshcmc.edu.vn/portfolio/Validate.action">
+														<span class="txt_orange" style="font-size:0.8em">â€»é©—è­‰ç¢¼ä¸æ¸…æ¥šæ™‚ï¼Œå¯é»é¸åœ–ç‰‡é‡æ–°ç”¢å‡ºã€‚</span>
+													</div>
+													<div style="clear:left"></div>
+													<div style="text-align: center;width: 245px; ">
+														
+														<input type="submit" id="login" value="ç™»å…¥" class="ui-button ui-widget ui-state-default ui-corner-all" role="button">
+														<input type="reset" id="reset" value="æ¸…é™¤" class="ui-button ui-widget ui-state-default ui-corner-all" role="button">
+													</div>
+													<div style="clear:left"></div>
+													<div id="message" class="login-message" style="color: red;"></div>
+													<p><span class="txt_blue">ã€æ“ä½œèªªæ˜ã€‘</span></p>
+													<!-- <p>1.è«‹ä¾ç™»å…¥èº«ä»½åˆ¥ï¼Œå…ˆè¡Œåƒè€ƒå·¦æ–¹çš„åŠŸèƒ½èªªæ˜ã€‚</p> -->
+													<p>1.ç¬¬ä¸€æ¬¡ç™»å…¥å¾Œè«‹å„˜é€Ÿä¿®æ”¹å¯†ç¢¼ã€‚<span id="forgotaa" style="color: blue;cursor: pointer;text-decoration: underline;">å­¸ç”Ÿå¿˜è¨˜å¯†ç¢¼</span>&nbsp;&nbsp;&nbsp;<span id="forgotbb" style="color: blue;cursor: pointer;text-decoration: underline;">æ•™è·å“¡å¿˜è¨˜å¯†ç¢¼</span></p>
+													<p>2.å¯†ç¢¼å«è‹±æ–‡è«‹æ³¨æ„å¤§å°å¯«ï¼Œé©—è­‰ç¢¼è‹±æ–‡ä¸åˆ†å¤§å°å¯«ã€‚</p>
+													<p>3.å»ºè­°ä½¿ç”¨<a href="https://www.google.com/chrome" target="_blank">Chrome</a>, <a href="http://moztw.org/firefox/" target="_blank">Firefox</a>ä»¥å–å¾—è¼ƒä½³çš„ä½¿ç”¨è€…é«”é©—ã€‚</p>
+												</form>
+
+
+
+											</td>
+											<td class="ContentEdge_mid_r">&nbsp;</td>
+										</tr>
+										<tr>
+											<td class="ContentEdge_down_l">&nbsp;</td>
+											<td class="ContentEdge_down_c" colspan="2">&nbsp;</td>
+											<td class="ContentEdge_down_r">&nbsp;</td>
+										</tr>
+									</tbody></table>
+								</div>
+							</td>
+						</tr>
+					</tbody></table>
+				</div>
+			</div>
+			
+		</div>
+	
+
+<div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable ui-resizable" tabindex="-1" role="dialog" aria-describedby="forgotDiv" aria-labelledby="ui-id-1" style="display: none; position: absolute;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix ui-draggable-handle"><span id="ui-id-1" class="ui-dialog-title">è«‹è¼¸å…¥</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" title="Close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">Close</span></button></div><div id="forgotDiv" style="padding: 2px;" class="ui-dialog-content ui-widget-content">
+				<table class="EditTable" cellspacing="6" cellpadding="2" border="0" width="100%">
+					<tbody><tr id="error" style="display: none;"><td class="ui-state-error" colspan="2"></td></tr>
+					<tr>
+						<td align="left" valign="top" style="font-weight: bold;" colspan="2">
+							ç‚ºäº†ç¢ºèªæ‚¨çš„èº«ä»½ï¼Œè«‹è¼¸å…¥ä»¥ä¸‹è³‡æ–™ï¼Œæ ¸å°ç„¡èª¤å¾Œç³»çµ±å°‡æœƒé‡ç½®æ‚¨çš„å¯†ç¢¼(æ²’æœ‰èº«ä»½è­‰å¯å¡«å…¥è­·ç…§æˆ–å±…ç•™è­‰è™Ÿç¢¼)
+						</td>
+					</tr>
+					<tr><td colspan="2" valign="middle" style="height: 20px;"><hr class="ui-widget-content" style="margin:1px"></td></tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">å¸³è™Ÿï¼š</td>
+						<td align="left"><input type="text" id="act" maxlength="20" size="16" autocomplete="off"></td>
+					</tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">å§“åï¼š</td>
+						<td align="left"><input type="text" id="name" maxlength="20" size="16" autocomplete="off"></td>
+					</tr>
+					<tr id="birthTr">
+						<td style="text-align: right;font-weight: bold;">ç”Ÿæ—¥ï¼š</td>
+						<td align="left"><input type="text" id="birth" maxlength="20" size="16" autocomplete="off"></td>
+					</tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">èº«ä»½è­‰ï¼š</td>
+						<td align="left"><input type="password" id="idno" maxlength="20" size="16" autocomplete="off"></td>
+					</tr>
+				</tbody></table>
+				<table class="EditTable" cellspacing="0" cellpadding="2" border="0" width="100%">
+					<tbody><tr><td colspan="2" valign="middle" style="height: 20px;"><hr class="ui-widget-content" style="margin:1px"></td></tr>
+					<tr>
+						<td></td>
+						<td class="EditButton" align="center" valign="middle" style="height: 40px;">
+							<table border="0" cellspacing="0" cellpadding="0">
+								<tbody><tr>
+									<td>
+										<div id="save" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button"><span class="ui-button-text">é€å‡º</span></div>
+										<div id="process" style="display: none;width: 90px;" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button"><span class="ui-button-text"><img src="https://ad1.tshcmc.edu.vn/portfolio/images/indicator.gif" alt="Loading..." width="12">è™•ç†ä¸­..</span></div>
+									</td>
+									<td width="15">&nbsp;</td>
+									<td>
+										<div id="cancel" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button"><span class="ui-button-text">å–æ¶ˆ</span></div>
+									</td>
+								</tr>
+							</tbody></table>
+						</td>
+					</tr>
+				</tbody></table>
+			</div><div class="ui-resizable-handle ui-resizable-n" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-w" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-sw" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-ne" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-nw" style="z-index: 90;"></div></div></body></html>
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/gif
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/indicator.gif
+
+GIF89a  Ä  ÿÿÿîîîİİİ»»»ªªª™™™ˆˆˆwwwfffUUUDDD333"""     ÿÿÿ                                             !ÿNETSCAPE2.0   !ù  ,       w $B‰$å¨B#Ï#«(<LàÈÁ¬
+3ÃÃ°¦DÅæH$^¶”@éøPd€°¸"U…³P#Îa…‚\;ŸÍƒÃ1ª
+
+oÏ::0
+v@$|,3‚_#	d€53—"s5e! !ù  ,       c $Ğˆ9*"#
+¡ŠÄ8ö3ÌbÁ4…k” BÓã‘J‰…`4˜ò†<q8ì²Bø‚_…™sDP@UÓ d¯×Z„f*i"‚()†VY#! !ù  ,       ` $Pa¨ˆˆ
+K*:	Ôu”Ñ#Á@tX 
+ƒ!&0<U#'áh€Øm'Ñ@Yˆ¢^hÂa-k÷Ü(„Áë.†ƒšNò€|$Cf)@‚f|! !ù  ,       b $bAâ@‰"&
+-ë"è*6CãÈ€*…‚+`jè4ˆ2`È 5’°X¢ÑpÀ’á	ñh/H±“`.Ğ	¦ëh†ÌõR"]SWB]€~‚†€Š(! !ù  ,       I $Ğq¨˜ˆÏÃ¦ìÚB,n[ĞhÒÇÂä*G‰Ç
+UÜ‘–¨ÅH )8£­GÍtJÕ^SÔ@˜ºÆ-*DmË¦Ø¤T‡…  !ù  ,       q $Ğ0(¢qˆ‡kÁÈ©€7AGd†‚é°(1¢ÀÀ0Œ‚dÁ	X¤€¢`U	ÎeR!‘PÎèTÁh Â(Á¢€Âv!_"PQVeYi)Z`x#'3y|)! !ù  ,       ` $ ¨8ˆEÁ¦ìI¸…‹F0C
+šİÀT@ˆF‘`˜B4¨À	…ğ‰‚A€bZÅbq¸¬²‚ À°‚	·ÆÃ )/azSS€&V€	p$! !ù  ,      ^ $B‚8"1®Ú¢Â®0Š¸˜‹B	RÂ0
+v«Ã"ÈB®Ùlp¨ª¤£XbˆÕİ¤FŸ‘a²ƒAA&*X†ÇÁ(@ˆ3ºÔ,°(}Q+>	R! !ù  ,       c $P¨xB‚ +*œ-[Ädà¶á¢+“i@
+)`L¢
+?'I`¨JG‚ƒ¶øbP¾©âñhƒÊñX¸B)0¢Â×¸X›Q#}	No"tI+ZI! !ù  ,      \ $P`©Š¦8¬êù®©*ÔÅ„1¶•‚h0‚r°x8°BÁ‡µQaùˆÅVÄ 
+¥!ÑMD„l!¡4%ØB‡öBe
+PDY00! !ù  ,      ] $$”è¥À¢ÂI>QÊÁğôó]éğ ´d"†28	G£qH9	¯ A2–¢ŸÈ€ğBª"á, D‡‚H('4³Á½C
+\0`UL"r(! !ù	  ,       d $dI`®ÃÃ¬kò°øBÂó˜B 
+·mè•
+AÉ72,
+ƒ©(PXé²ª‚ø	“’8@R%‚a	K‡*¡€şD¨ÁŒè2E{$ƒ„ft5†C%! ;
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/jpeg
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/Validate.action
+
+ÿØÿà JFIF      ÿÛ C 		
+ $.' ",#(7),01444'9=82<.342ÿÛ C			2!!22222222222222222222222222222222222222222222222222ÿÀ   B" ÿÄ           	
+ÿÄ µ   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùúÿÄ        	
+ÿÄ µ  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? êü/á?‚4çğî‘5ÌÚu»»Ée3±If%rI=ûÕ¿øVé»û7GVÇA¤ÿ öºÛğygğW‡Á9?Ù¶à}<¥®{E"ÿ ögÙÿ ³ÿ ·äûWO7nFÿ ½ÆÜc§Í”ë¾Eº‹B2æs{yÛôfŸö€•¦4]ìs1HäşÍ^H$tÙŸá=»SŸKğ*Okhš8’éQáÙ©ó8_àã>õ½§ÛiJŠÙE‹êI<“§=x¬Ÿ[Í=ÍÕÅõË]Ëe3Z@Î¸Ø«}[#'¯MT!MÊ[¯ë±N0Õ«‘jZ/ôxÑïôM!Â°FÄúğŸÇÜzÒéÚ7‚57“ì:‹1ˆ#>4øğ7«İ;t4¶Ÿgÿ „ÿ Qûgü}yQ}‹ÍÏÜÛóìÏsÓı¯zÔÓu]DXÅÑtûa\à78Ïlıìã¾sÍr¦Û13"O†Æ0eÑô=şÚBåt_ğƒøKş…}ÿ ññ5œœa8>_†,:ıæYæ/ø—@OĞŸP8ëë²¤cZç%:“•ù™ñGŒ`†×Æúı½¼I1jW	q¨UE0 À v¢¤ñÇüş#ÿ °¥Ïşj+#½lz§‡ş3ø{Iğö™a5–¨ÒÚÚE…"Œ©e@§qÆEA§üIøs¥_G{e¡k\GÃc ƒÁ˜„ÑEUD›JQM'¹³7Ç?	ÜA$éÚÃG"”qåF2Áÿ –•FÃâß4¹Ú{=XŠF]„íFã ÷”ú
+(¤¥$¬ƒ»µ‡ê<¬F‰£êÓÎPùQ©¼‰Aü=‡¥:Ëã7ƒ4Ë1kc¤êĞÅ¸¶Qœ“Ü“&IúÑELçL›jgÿ ÂÍğıuÉøíoÇûAhñö=YÇ£Cÿ Ú”Q]²“–áTãğÅ/‘àş"ÔbÖ<M«jp#¤7—“\"¾7w,Ç|(¢¹GÿÙ
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/jpeg
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/banner_back.jpg
+
+ÿØÿà JFIF      ÿÛ „ 
+
+
+		
+%# , #&')*)-0-(0%()(
+
+
+
+(((((((((((((((((((((((((((((((((((((((((((((((((((ÿÀ  d  ÿÄ¢          	
+   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùú       	
+  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? òªğÏÖÎ+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÖ¼ÓîN+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÖ¼ÓîN+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÖ¼ÓîN+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÖ¼ÓîN+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÖ¼ÓîN+Æßò‹ş¸ı	«ÒÁüÔøn&ÿ zøWæÎÒ¼Óî§ã_ù
+Åÿ \Gş„Õé`şê|?½Gü+ógö6÷¯>ÇÚsœ'ã1jğ©ÿ  ÿ ãÍ^†à~§Äñ$¯ŠøWæÏlşËö®.Sé}±ä¿ û?ˆí“ÖÑOş>õİ…Vƒ>S=—6"/û¿«>™şÈ‚¹ùSÛ³çïÚ
+Ûì¾3²Lc6ò$•×AZ'…™Ïª~_«>ÅşÉ_îÔrš{så?Ú²Ü[|CÓgJŒÿ äi«jjÈâÄÏW>áûÑc.sã/Û6!Å-Gıâ?ùz¤Kw:ÿ økú’ò­ÿ Úiˆñ__áfø¦×YşËşÌò,’ÏÉûG»kÈû·m\}üc¨ÿÙ
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/impromptu.css
+
+@charset "utf-8";
+
+.jqifade { position: absolute; background-color: rgb(170, 170, 170); }
+
+div.jqi { width: 400px; font-family: Verdana, Geneva, Arial, Helvetica, sans-serif; position: absolute; background-color: rgb(255, 255, 255); font-size: 11px; text-align: left; border: 1px solid rgb(238, 238, 238); border-radius: 10px; padding: 7px; }
+
+div.jqi .jqicontainer { font-weight: bold; }
+
+div.jqi .jqiclose { position: absolute; top: 4px; right: -2px; width: 18px; cursor: default; color: rgb(187, 187, 187); font-weight: bold; }
+
+div.jqi .jqimessage { padding: 10px; line-height: 20px; color: rgb(68, 68, 68); }
+
+div.jqi .jqibuttons { text-align: right; padding: 5px 0px; border: 1px solid rgb(238, 238, 238); background-color: rgb(244, 244, 244); }
+
+div.jqi button { padding: 3px 10px; margin: 0px 10px; background-color: rgb(47, 96, 115); border: 1px solid rgb(244, 244, 244); color: rgb(255, 255, 255); font-weight: bold; font-size: 12px; }
+
+div.jqi button:hover { background-color: rgb(114, 138, 140); }
+
+div.jqi button.jqidefaultbutton { background-color: rgb(191, 94, 38); }
+
+.jqiwarning .jqi .jqibuttons { background-color: rgb(191, 94, 38); }
+
+.impromptuwarning .impromptu { background-color: rgb(170, 170, 170); }
+
+.impromptufade { position: absolute; background-color: rgb(255, 255, 255); }
+
+div.impromptu { position: absolute; background-color: rgb(204, 204, 204); padding: 10px; width: 300px; text-align: left; }
+
+div.impromptu .impromptuclose { float: right; margin: -35px -10px 0px 0px; cursor: pointer; color: rgb(33, 62, 128); }
+
+div.impromptu .impromptucontainer { background-color: rgb(33, 62, 128); padding: 5px; color: rgb(255, 255, 255); font-weight: bold; }
+
+div.impromptu .impromptumessage { background-color: rgb(65, 94, 160); padding: 10px; }
+
+div.impromptu .impromptubuttons { text-align: center; padding: 5px 0px 0px; }
+
+div.impromptu button { padding: 3px 10px; margin: 0px 10px; }
+
+.colsJqifadewarning .colsJqi { background-color: rgb(176, 190, 150); }
+
+.colsJqifade { position: absolute; background-color: rgb(255, 255, 255); }
+
+div.colsJqi { position: absolute; background-color: rgb(208, 222, 182); padding: 10px; width: 400px; text-align: left; }
+
+div.colsJqi .colsJqiclose { float: right; margin: -35px -10px 0px 0px; cursor: pointer; color: rgb(187, 187, 187); }
+
+div.colsJqi .colsJqicontainer { background-color: rgb(224, 238, 198); padding: 5px; color: rgb(255, 255, 255); font-weight: bold; height: 160px; }
+
+div.colsJqi .colsJqimessage { background-color: rgb(192, 206, 166); padding: 10px; width: 280px; height: 140px; float: left; }
+
+div.colsJqi .jqibuttons { text-align: center; padding: 5px 0px 0px; }
+
+div.colsJqi button { background: url("../images/button_bg.jpg") left top repeat-x rgb(255, 255, 255); border: 1px solid rgb(119, 119, 119); font-size: 12px; padding: 3px 10px; margin: 5px 5px 5px 10px; width: 75px; }
+
+div.colsJqi button:hover { border: 1px solid rgb(170, 170, 170); }
+
+.brownJqiwarning .brownJqi { background-color: rgb(204, 204, 204); }
+
+.brownJqifade { position: absolute; background-color: rgb(255, 255, 255); }
+
+div.brownJqi { position: absolute; background-color: transparent; padding: 10px; width: 300px; text-align: left; }
+
+div.brownJqi .brownJqiclose { float: right; margin: -20px 0px 0px; cursor: pointer; color: rgb(119, 119, 119); font-size: 11px; }
+
+div.brownJqi .brownJqicontainer { position: relative; background-color: transparent; border: 1px solid rgb(95, 93, 90); color: rgb(255, 255, 255); font-weight: bold; }
+
+div.brownJqi .brownJqimessage { position: relative; background-color: rgb(247, 246, 242); border-top: 1px solid rgb(198, 184, 174); border-bottom: 1px solid rgb(198, 184, 174); }
+
+div.brownJqi .brownJqimessage h3 { background: url("../images/brown_theme_gradient.jpg") left top repeat-x rgb(255, 255, 255); margin: 0px; padding: 7px 0px 7px 15px; color: rgb(77, 74, 71); }
+
+div.brownJqi .brownJqimessage p { padding: 10px; color: rgb(119, 119, 119); }
+
+div.brownJqi .brownJqimessage img.helpImg { position: absolute; bottom: -25px; left: 10px; }
+
+div.brownJqi .brownJqibuttons { text-align: right; }
+
+div.brownJqi button { background: url("../images/brown_theme_gradient.jpg") left top repeat-x rgb(255, 255, 255); border: 1px solid rgb(119, 119, 119); font-size: 12px; padding: 3px 10px; margin: 5px 5px 5px 10px; }
+
+div.brownJqi button:hover { border: 1px solid rgb(170, 170, 170); }
+
+.cleanbluewarning .cleanblue { background-color: rgb(172, 180, 196); }
+
+.cleanbluefade { position: absolute; background-color: rgb(170, 170, 170); }
+
+div.cleanblue { font-family: Verdana, Geneva, Arial, Helvetica, sans-serif; position: absolute; background-color: rgb(255, 255, 255); width: 300px; font-size: 11px; text-align: left; border: 1px solid rgb(33, 62, 128); }
+
+div.cleanblue .cleanbluecontainer { background-color: rgb(255, 255, 255); border-top: 14px solid rgb(33, 62, 128); padding: 5px; font-weight: bold; }
+
+div.cleanblue .cleanblueclose { float: right; width: 18px; cursor: default; margin: -19px -12px 0px 0px; color: rgb(255, 255, 255); font-weight: bold; }
+
+div.cleanblue .cleanbluemessage { padding: 10px; line-height: 20px; font-size: 11px; color: rgb(51, 51, 51); }
+
+div.cleanblue .cleanbluebuttons { text-align: right; padding: 5px 0px; border: 1px solid rgb(238, 238, 238); background-color: rgb(244, 244, 244); }
+
+div.cleanblue button { padding: 3px 10px; margin: 0px 10px; background-color: rgb(49, 78, 144); border: 1px solid rgb(244, 244, 244); color: rgb(255, 255, 255); font-weight: bold; font-size: 12px; }
+
+div.cleanblue button:hover { border: 1px solid rgb(212, 212, 212); }
+
+.extbluewarning .extblue { border: 1px solid red; }
+
+.extbluefade { position: absolute; background-color: rgb(255, 255, 255); }
+
+div.extblue { border: 1px solid rgb(98, 137, 182); position: absolute; background-color: rgb(202, 216, 234); padding: 0px; width: 300px; text-align: left; }
+
+div.extblue .extblueclose { background-color: rgb(202, 216, 234); margin: 2px -2px 0px 0px; cursor: pointer; color: red; text-align: right; }
+
+div.extblue .extbluecontainer { background-color: rgb(202, 216, 234); padding: 0px 5px 5px; color: rgb(0, 0, 0); font: 11px Verdana; }
+
+div.extblue .extbluemessage { background-color: rgb(202, 216, 234); padding: 0px; margin: 0px 15px 15px; }
+
+div.extblue .extbluebuttons { text-align: center; padding: 0px; }
+
+div.extblue button { padding: 1px 4px; margin: 0px 10px; background-color: rgb(204, 204, 204); font-weight: normal; font-family: Verdana; font-size: 10px; }
+
+.jqismoothfade { position: absolute; background-color: rgb(51, 51, 51); }
+
+div.jqismooth { width: 350px; font-family: Verdana, Geneva, Arial, Helvetica, sans-serif; position: absolute; background-color: rgb(255, 255, 255); font-size: 11px; text-align: left; border: 3px solid rgb(226, 232, 230); border-radius: 10px; padding: 7px; }
+
+div.jqismooth .jqismoothcontainer { font-weight: bold; }
+
+div.jqismooth .jqismoothclose { position: absolute; top: 0px; right: 0px; width: 18px; cursor: default; text-align: center; padding: 2px 0px 4px; color: rgb(114, 120, 118); font-weight: bold; background-color: rgb(226, 232, 230); border-bottom-left-radius: 5px; border-left: 1px solid rgb(226, 232, 230); border-bottom: 1px solid rgb(226, 232, 230); }
+
+div.jqismooth .jqismoothmessage { padding: 10px; line-height: 20px; color: rgb(68, 68, 68); }
+
+div.jqismooth .jqismoothbuttons { text-align: right; padding: 5px 0px; border: 1px solid rgb(226, 232, 230); background-color: rgb(242, 248, 246); }
+
+div.jqismooth button { padding: 3px 10px; margin: 0px 10px; background-color: rgb(47, 96, 115); border: 1px solid rgb(244, 244, 244); color: rgb(255, 255, 255); font-weight: bold; font-size: 12px; }
+
+div.jqismooth button:hover { background-color: rgb(114, 138, 140); }
+
+div.jqismooth button.jqismoothdefaultbutton { background-color: rgb(191, 94, 38); }
+
+.jqismoothwarning .jqismooth .jqismoothbuttons { background-color: rgb(191, 94, 38); }
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/menu.png
+
+‰PNG
+
+   IHDR      )   ¿o†   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   •IDATxÚlÏ±iQ„áïİ-ØÂƒ@àR¹u @M©Wp¹¡B8Qâ÷‚=Á~fvg–-ÇÏG”Ÿó7â÷2!½#:ˆêzš½¢µTs®¶Ì%ÆñsŞLÌ-w³Õ¥’ø«KuŸ•¥Y+B¢C–å½‡b»; äïÑ¾öˆÍ;âíõ±~~Âm lRßÛ8|S    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/jpeg
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/banner.jpg
+
+ÿØÿà JFIF  x x  ÿÛ C 		
+
+
+
+	ÿÛ CÿÀ  fĞ" ÿÄ           	
+ÿÄ µ   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùúÿÄ        	
+ÿÄ µ  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? ıÓÅY_û?¥IŠóìÍ©f……12­ÎiF,	‚†§taM‹îÓŞÒ´Pß ©Pf¢_õb¦´ˆÆ(¢ŠĞÅ¥¢€b–€7Pf$’¬n^VÇ¿ÿ à­ßğS¿~Óß·s|?øSãí{Â~ğ¾Ÿq{¢\¼Mut‰ç%ê±Æ A?OÓø+§í{®şÏß³Ÿü#¾ Šæ‰ß÷iºFv%>_´_JÙhØSŞGLgšüPğÏ‡|?û#ønát	cñ§Ä+„ÿ T–+$ˆ‡,¸%ºüÙ<×-jÊ-YÓ‡¤äîz5Äü(ğEİÿ Äï‹=ñ¹»P–º¡ªË$)ÈûDAÈ/¤ƒÀÀé\†kûİs[_í?A#³3C-œÍÄ}:7P:qÕå>Ğõÿ øöû\½Öoµ©ãpòÎM¼#œ£&vã§ÈŒ9¦üX·ÕôOxZ}ÚW-mşFÔºo—œqÏeÍy×¨õ›Ôõ=ŠzŸ ?ÿ à«5ø3-­ŒîV9ìÓ<LôaO8Iölkì_¿ğZ«O<pøÇÂo~mOÃ÷k{û˜˜¬€}7WâŞ­¥kv1…Õ¼>nü¿hEÜmê	äİGò©|¬i¾½hÚµÖ“sŞK{’}2‡§~Âªç½ÎIĞ‹?¤Ÿ„Ÿµ—Ã¿SÃ*ÒîîØgìrÉä]¬O‡ı+Ñqß¸¯æbÿ öñ6¨Çı¢š7ˆQp#‘óÇĞ·CÚ¾ŒıŸÿ à±¾2øCkf!ñ~±abêR=?Ä)ı©e¸vÜO›óÙÅv,R¶§;Ã>‡îÆ3E|ğş¤ø²Î!â¯¡„ğu?İè±êĞ0Yü}}]ğ{ö¶øsñŞÿ áñf—¨\ÉÇØÚO&é[û¦'Ãçğ­•H½ˆtä·G£ÑHãÇ#ÔRâ¬1F)h Š( ÷QEÔb”š]”…†Êf^•3®êO+éY5q•$ƒq¨>ÊsZ¥hÁı*d—P)}›å}*É •0ÇJæ4#òñQÜ¦‰å!¸Í,Š_ÿ ¯E®´¼Ì8ªÒIŸZ±*oª²%a-5->âo£}#HjqÏzÏ˜Òèœ°ÇJ®î0xïLiğ5VKƒÏZæœï±{ºf©M6ßZYåª\d÷®jµ9t÷=ÖÊ¥5ŞjIzU“´­qÎw5ŠVÒ–ÍT•¶švó“Í2S\²5H¯,˜=ê¬òdHüjÌ¬
+«1£µsÎFû-HbM@[5!95kšLdª’9õ5nJ§ ¬¥¹©ÓŠ‚F'¹©g9ÅC%`!İHÇå¥Ò?İ¬â¹^F!Ï&™N”åÍ6¨d/Q¸ÅI%G%d5IQæƒdsö¨d=*YìTRWM3ÉUä«Uy+^‡5K2µÊÚ¡ÚjèÔ±]t)dƒ5bJ­+cèÃá8ëJçµV’­UY+Ğ¦yuQYğÕRUÜ*×j¬ÇëRv±çV‰VEªíÒ¬ÉUŞ½*rîyâT˜`
+«7İ«Oó
+­%zTåvyµU™Jã!¸Í/µO*e…6AÀ®è3±JDÇjbÕ—NCƒ]wêrUìIŠz#~ÒœÕt0›æ£Ì4Ú*n"UûÕ"&ïşµVLç­hYØI(R œÔÎvÔ9[vGAá=!æ˜ÍÏ5ê¾
+Ñ™‚p>^Mr> Ñee1ƒµz×†ôÏ²Y0M|Fs˜.gër¬+iÓËQŞÊjàµ;z~uVr!^kå½¢–‡ÕÒ‹†…«i°ÕvÒãµbCuºNõvÚ|W=X´æt6WY"­µÀÙX–—¯^õyRW^şUÁ4“:ÔÛ™ræ«ù™©^Õ˜t4ÈíXçƒU¬V£FZ š"Ø«.˜©aƒ{vª½ƒS28=XHÛmi7 asõ¥şÎ!zsYº‰nl¤€ŸZ–Kw©ãÓ\“ò>*X´æ\ÖN¬z¿v¥‡…0¦=GÖ‘dÛPø&	RË2ñYqİ…êß­E6¡ƒ÷ª&Äkı£ÜÕy®+5u2Š¡¸¾oïÖÑ¢ÂåÙ/¹ª³]nöª’]“üUZk³ÇÏŠŞ4Qe¹nxª7SíüiŸi#©ÍW–_2»)R0u5ï7aŸ5r*»›½nàÜû—ÅÆ(7ªañİ¨i3ëG*3•™f[œb¢’äRL»±PÈ•¥‰%óè“Ò¡Ú}hä´¬2Ü7µj+‚Oz¥
+df­E&¡¥k³XÈ¶xÏó¥<ÓD/ñ~èâ;Çßükbx†M]†Ô¸úÕ{xóĞsïW#–b @Í)!]]KzŒ’ıjH;ÔŒ’“h©h¬ÄÊ×0y˜ëTŞÛw­j`ß¥C,cø
+T™Ígs'T¶ÛmÒ¸/Û;]¼â½6êÜN£‚G¥d]ø%n®‹£?Ş¯S	‹=YÁ‰ÃJs¹åcÃ—3İ¨[qíÚ´ô…o¾K	ë•é6¾[B]š×ÉŒúWM\ÚR$L©eğêŠZUºiök€'OJ²Óª{¶ÈzòsS“šñ¥vîÏBHD·k(İŞ¬©ÌãTb8©šãbuıjyND•†Í'ÍŞªI.áŞ–æ›©ªpu5¼bÂ[h$­’Hªr¹Í>k£¯ëTn.ùï]tãÜåly˜¹íCO‘ÿ ×ªŸkÛµrMtÆ:bvœîã¦Ü¶Cº‰ß=ê¬;çÑçÕmÔn­Bå°Ù¡¸Z‰éÆPV€vê@çæ¦‘šsıêJĞævD2Æ^Q¶=Ş•,ŒOsMn­	!"£»RÍòÔ7#¦)­ÃbµËa¨—<c?…*.ÿ z˜'?Jİ5b9Ê›Ï©£yõ5,‹±¸MßAJ©‘÷J²“¹#9¥‚=ÄñùŠXP®jÌå»Ôó h’Ú·JÑ¶¶úş5´ã´ ·bœ®ZÕEiãa­+fùê¥¥³!ËUÛP•çT•Ñ¼cÔÖÒF
+Ù·_’²tÌ*šÓŠLdf¼|JØì¦í¡e%òÍ\³ÔÖ¨õ x¯9Å³ª27mµ-Õ£oz%ãœ×9jÇ+ëÍj[PqÔ…¨T±»h|Æÿ ²P:œV=µÁ^¤ÕÛ{¬õÃ8ØìK­H5¸¶iÒãû½ëæÏÚ)ôëÍ:_-
+\†*˜¾´Å£+Ëş8ü!ƒÄ¸’8ŠÜF¥†:={œ5†wet|¿e‹FR¶ÇÅ×VøÆ3Uš,ÿ õëkÄúûAqòº“ÅPû7™Ú¿ )UHóGcò”9ec:Xvã¥3ËÅhÉ`ä}ÏÒ«\A€×DelEš+UŠiÀ=?J‹yõ5µìcbmƒĞ~Tlƒò 6ijÄ› ü©h Ø=åFÁè?*Z( ¢Š(6AùQ°zÊ–Š MƒĞ~Tlƒò¥¢€`ô• ü©h Š( Ø=åFÁè?*Z(6AùQ°zÊ–Š ¡OZ€jİFñæÈ$Í*ÑpwŸ”b„¥Ğ}R‰6RQŒÔ‰
+[4™ÍR°îÆMMkgÔJ§u^°·.À`YI¥¹²ŞÆ–ƒ§5íÊ/8Ÿ¥z‡‚´=Ò!ÇÊ¼ô®?ÀZ4’]>å=±ï^ÃáÉ²S_cyn¢{Ù~¿|Ô´±Û‘ĞÔ±&Ğ*õµ¾aÀU®#09ø×QIŸs†£ËIXİğÃ¯~Öçh^½ë“¿½^¶¸éÍcR	«C¤²»äU³u•¬+KŒ”çÖµ FeÍyõR‹:#°ËÛÌUZãp©ï-Ö«­³ĞÒ‡/Bµ?4É×Ì^8¥xÊúÓ¡ˆÈàUlEÙP@ÅL3‘Š¾4íéÆimô¦ÏÌ1Gµ[Äß'zto–ïVÆ˜GcøPºvÆÎãPêG¡BFr*C€Ã#ô¥Óó6+®Æ…è\Vën1YqŞ/­1ïÿ ÚÍO²mŠæ“ÜÕyn¸ªfïwVÛU..À6ï¡­#E²yËÒÜïÿ ëUgºÅRkÜ÷¨Ş_®?Ö:‰Ì½=÷çó¬Ù.6úš’K´	ÁÏŸ,¹=ë¶•#³ë³¯ûTï-»úTşAö£È>Õö¼¨ê+´óâ¤ò9íKåm5ItR1óÍ)ÚOJz¦áKå}*ù@Š¤Î)1KL	(¢ŠĞÌ(¢™%Ìvÿ }‚zöÇ'>Ô£ñ_1şÛŸğQ}öjûO‡4»ã–‹ç„±ûˆIInÜs“–%ùßîš¼£öêÿ ‚£ÿ d5ç„şj"Ibi Ô|Kï[fCÃh	Û$À®Ó!ùœn ùÛ?¬__¶ÒïÌÔ¯Uî£Idi.n2ò;7ÌîxË7ÌsÍxysO¹)ë/Èö°TêÚs^éwâŸŠõŠŞ>ŸÅzß‹<V5ÙîZéïâÔvªÈÄ‚İÃD°©ÀÚ'§sğåšõµW±ğ~³y9&[››¥ßÍŸïÉo•?]•Ó|Dı›ì~0iÖÇXQ5£—Œ[ÎÑ)Î2oPvÊ³üWğWXXl—JÕäÒÒÖádœVhÆ~@N ÏOÄWÎ}Ê§{äòêDìb®ƒ¤Új«¨kñm½­¿"/+V±by,|¢$cé¹O·zóï$øÓâÛ7ğî¥á[»MPúm¤B×SNæD¸òÎà1€£¥z=æ“âÍ#Åv†Ú?ìÇBg¸óŸæŒmT#·R:Vxñ¼%¸Õm5ıí6:[ˆÌº•¤sE0ÆNÃ‚ØäzWMåÅşök-å’œ%·}SGñ‡Å-:ÆÕ|.¡±&’k'‚CŒ U—‚zUCñ‹À¿ìç‹\Ò.l$X¥ˆJ±¹Ïpq_lx'Å¼7û?ÚÉ¦ÜM¦X}^$·¸gß!èÊ²oLv¯•|{ğbÃÇW…'ğ´ís38[‹'Ó®2;	aÊ’3Ô¦y¯~8Ì,•§£>vœ1SmÆÈ§àŸÙ›@Ö<]ep~Ó5¸™Z.'i"?ÄÎz	5ë?b}7V†o±ÛKdÎ/i&ô õ[ñƒÇOÖ¹kç„õ8õŞCmi$h—–s%üAÆgÎ¸Èê½ëë©¢±ùAÔWê'¬ÙEKí+Iû%j>GJ¾ÿ Hà™¡œÚ\)ôT?(-¦»ãßÉ
+ŞIo«Ûƒ»f¥‚pF0Ë* ‡jû6ëLŠïıdQ¸ìA¬MKáµ¢pÄ¿İS•ğ•«4õ6”T•™‡û4ÿ ÁU¾"|4¸ŠÊ]_²Óâ*­g­Çı¯h=oõ‹q‡¯Ñ¿ÙÃş
+oñcOu}&+ ïJ¸’sÉC†QøšüŞ¿ıœ¬µxÌp¬rf·&o¨ÉSøŠû[ö´ømğÏC·²›Â—k¨.5+™~Óç¸ÈÈÂuè íé^•òØá­†‚W>ÖÒ5«mOŠêÒA,®å`ÈüjÍPğö­cªiéö	"x|¡¥_®ôî®yï@¢Š É¦mö €8?OZãş;ücÓ>|<¹ñ¬XÁ‘ÛE6$¹WXâ‰GrÌİ¹šğÚKâÿ i¿‰óü1øi6…áİ2q‹<\‡bÀù¬mØreU+¸!İ¹•IQ»<Õñp¦šZË·SÌÇftğé«^ZY-İöü¦|?ã-'Å7w°é·ö—Òé²ˆ.Ö	VO³HFï-ğ~WÚU¶pÊqÈ­\W#ğcàÖ‰ğáÎá­m¦é‘Ôd™¹-#·RÌÄ’}I®WWñ~½ñkÅ·ú_‡µCáŸh“Kín8’{Ëë•<V‚Eh•co‘äu“.$@‹³uSœ¡j›ş£—á«V…êZ-oÙ›=c`ô•G ü«ÇŸÂÍ‡Ñ~+k©Eó*Ş\Z_ApŞ’Á°6ÓÜDÑFÒ|!ø“}ã'Ôt­rÒ-3Åªj±J^Q÷yW02a”+àU£‘1šÊu9røŒ©ÁÍ]¥äÓûŸO3kOøŸáıoÅº–m©Ú¶¹¤.ì‚\B¯°à”lğãå'ŒäÖF$œ×Š~×Ÿ²•·Ç;Oèú¹ğ‡|2m+_…¼³ûÍÄrĞ±ÿ ¾IÈêÊÜ¯…?lıgáŸÂ+¹~*hshş%ğ­İœÁKAyi4éö…»¶XÁ|¸Bv‘Œ.õâ'	¸ÖÛ£è|Çö“¡ZtñQåê]íäÏ¤±Mò³éL[´½·XY^)::œ«©B)ÌxëWæ{qš–«cøÅñsDøàÿ íÍy¯¾Æn¡²Hìlf¾¹ši¤Xã8!V‘Ø³I•óF“ûQüGğğ§|E¤ø÷Ä>ñm–·¨ëºt>·µÿ „6˜â„Å˜.äi–U‘aušáÒ9
+ #iêàª(½ıŸ4k]Ù5¶£â½#FÕ´»¿±¬zä…Òi¶öÛîôíBQ{yg+oµpRL†~Ú²µÏˆÿ `†÷·ßuÿ ˆ7¿´Ÿˆ:eş•¡xÖÚ(<;ÿ %in|ëKH„³ï±U½¼iåæXÚ)6)½%t•¥ş5şÙú¿‰<Kñ#Ä^ñw‹</àï…~ğş£5¸ğ€šK‹ıGQÔ ¹ŠöÊò¯	¶ŠÚÒ_&mäeœå¾d#Ô~~Ör§‡¾ §-£µÖ>Æ×ÓÜiW&×Äº_Ù’æ-OO‰×|‘6÷„ªË1ÁWo+øŒŞ'ø¹ûişÑtoëº>©âß	Åq¡2ÃáÛ‹{+á+L×³±#Qi!_õO]ì_ğƒAÒ~%üDÖ´‰õİ[E‹T—BğõÆ»¯^k—_a„Eó$—r4‚İïâ51“ìfBìV<ñ4¹a ®RÔ¿àª¿téÚŞïOÖí.á%'·’ûHgÇŞF)|ÊH=Ô•=‰×áßÚÅÿ ³W‡>ø—â7‹õXüJğÌº®©kqlš=ğÌ±Y´?gİéeÌyğªŸ¼brŞ?®[hôÏÙ®oécãí[¼ñş“=Í†±v–·ú]”oµ¸‹Í1. ì^d±F¦=åÇiwàíwTğ¿ˆ´ŸhÅŸÃûğßÁû«7¿ğ¼zšfs4“ß(’Åc·³c/˜C´¤FY‚îW‡%‘I³×~~ŞpøóÆ:Dv¶Ò¼MzödzŒ­5=r2£Şéñ[Æè…ÁŠiÌkÌË[omñ“Çš®¯ñ7Áğ¯Š4İÿ ÄšÕµíúÛÅ¨Md°YÜÜ…òKó¼rƒ a¾eñÙ»ÂZ]—ÆÙîòËÃÚ'‡u¿xÅº×ˆ®4ä•$Õ¥²¿Òm+†yei‚¶£$äy%FŒ*J#yJß
+|?áï‚_¶.ã(“Ã¾·ñ6µ£j ×oô{[4ºû%ÃÉl‘oŞë•g’l¢8Ü˜ØÜqÂÓU”Y­ô¹­ğ‹öÏñ'í}ğëÂ^×¼cã¿Nòş[½.yíd´³Şğ!·K‘äÜMÛI2,ó›S&“|däø'öêñ¯Æ†çÄ/ Aá	éÚN£6‚lµ¹uE¨JE¿Ùn®ílRÔÊ›<§ò.cw“Ğ ßLı‹ï¼Y¢~Ğß´/®³m­¥êŞ)²ê}î•x¢Ñ£™íbµìì%»Il•1¹d‡É¿beş¿ñd³Ò`{
+x+WH¬äÕ]t¹af™4‡şĞ½»p–‡jşV?*äc¢X:+V‰öºŸgüJı¦ü	ğ·Ä#J×üKa¥ßy+;Ç)o‘[;7RØb à¶Ò@!MyËük?´'ÄKİ/Àş>’ÇGğß†¯¼Gy{¡ZZßM4ÖòÂ©k*ÜÆëµ’FÀMŒJ1ßéí«àuh´rËÁ¯j’¯Øï®í.5u˜£xìH™şf|K±–0!wdøì©ûhøOGø­ã8tËMj{¹<!y¦\é¾MoÅYI4¶¦Û¤e-j‘†åÉK‘š¼¼IsIJ«JÇ½| ı´âñïÃOÅk¥^|Bø‹¨iv÷Î‰à«u•leòCÜÊÏs,qÅ
+9*<ÉC¹(ˆ®ììkŸ´5ç¢øeÃÁ`×ß<Cw [~Òæì§´Óµéá¹„lš'Mšİ³óE!Üc|b¾Iğo„®¾'ü4‹]Ò¿á2ºÔím´K}ÃUÔ´N„¤¦êéä…£IvmµagŞwäWÔòxKğíû-iÚ>–º>?ÔfÑ3l²xGÄ²LÏ&XÉ#HÎï#ÌÎI$œÖ04~±N)nÍaRN.LäuÚÓÇrü ñ÷Œ­4ß†?føm&¡¥[ëZ•ÕÍıÌ²ÉoÅ4¶6ê«öˆö.A)»ãàÔ?¿h¯|ñŠxj}WÂŞ,qáë/O«ÅáíFÓ¬/d¹ŠÙ®#‡Î‰{;D‘oòÎ#"¼’m_Nğÿ ìQûQŞ,¬1ÙË¢ÜD·:¤Ì-£×.¶„Ú[!’bUŒ§Ÿ=tß·‚®í¾;Ú$VqÓşøcL0‹È¾0x®µW{7ûı½¨H–EeóbgÍÔĞ€zrË°ª-(oêbëT{Øÿ u‚¾$ø…¢|CÕôİ_ş{ÛWÑtK˜Mó_GAj,Uî$kòÄagùñmUbñ§1ñ[ö¿–Ãá?Š%ğ¯¾7\ø-*æM¾ø¬$×«˜‹éÁB™6ƒ–QüWyâoé8ı©~>i:ŞŸa«é7º“Å•ì	qop§F³$<n
+°Ïb+á_ˆ±Ã?üøuy¤|:ğ£©üGğ†»â}f	|3¡¥­œ:dÖpÜIo!°yãyüL±«íSSaÎïêe^¬^œ¯¹¿¶¨©ÅŸ]øÃZñ/ì±ñ¼3âsñ›Çúöe®A¬[|;½Ö„7s\]E-ŠË¢iæ$0Ço2Ì¡ÏÚc Nİ¯üWÕ^ğõ·Š<âïÛxÒ9Ã×ZÔQ¨¾1Ç$Ío4hìö·^LrL!™UŒJr|ÈåŠ?Ÿ?à¡ü=ñ+ãf—wáM3Ä6>øSáí_R}rÃJÔ"³†òïTE’Ş+»;†k©>ÂÂFÈR#€qóôOƒß²OÃ/ÙOö‘ø‡£xSÁÓ´ÿ Ãb°kòhZu–£—Ï=Ômqo[ ¼;sºiSî"“y¦	Nª¢î­ép¥Z´¥ÈsZÇíÓâ-'ÄšÖ›?‚ôØdĞõiô©’uñ3IÆ&'‘í´)­É–# E4 $Ñå³šÒ—Æş7ğ7ìíáÏ‹×^-m^ëÅ!¾±o	İh·Ë¤ÙZ$×^Lvæêk4qEé.P£°‘¸ŠŸ~(éŞÑ<mâxq4ïüRğ¥®áa¨YEu#Ko,¦Z[y-î"…e¤Eæ¡‘…šf<0òÊ|E…’İ†»¢ˆÙ‡‡tLq¸ãş@85èà2|?²R©y­~fÅUŒù[>Ãğÿ ÅßX|Gğµ¹ö3¨xÊ#ª§†í<'ªÛ¥’(¼‹SºHVWŒ´Fâ9má*'UC7ÇOŠ:ŸÂŸxŠ}GÇşğŒVºCjµ×l¼Í#Ämqb'Œ‰ã¾ó2‹šZ9T¬¤Ì>;ñÿ ÃŸÏñ:ëDğß„|/£øGÃş}'XVÒ5›÷yg’Æ³¤w2´rD‡&ĞÆ¡	Ú¼Åÿ …~Ğ|a¬øÅ~KX|E3øÖËÅé­º[[İ@o4ıq^Qö»3qqi
+ù°Ê‚;ÑhÄ([†ym¯{	E([ï5x‡ì›7~/x‡âÏÀ4'½Ö¼1vuÍ k:‡ÛcÓ%[+¥x"–ÖÆ9u7Î´iFrJà´EAmë[/áÿ ‰Bÿ ÇZœş<ğÂi> †«VX ´Óìmwsÿ 	Ÿ´}„G8ÖR%fÙ¼üdı¨>øÏÂ6ú.âMEşËøy'ˆtMwÓ´–³¶†å¢¶†¹ d±’Hâ·k7BÛTˆÁ1—²ğ×í7ğSÁº×ãĞüKá½G[Òtİ/_ÖüMáı'KÔ¤‚Õ¤´·IÒØ-È…®nKªó66‡´ò|_9#ˆ«Õœö¥ñ¦ó_øIàÏéVöúßî´Koí›'•4™uKˆ-áóáFBì²\F¦4eÉ8İkñ¿‰~!|>ñ¨±¼Ô5}:K‰5KMS_ñG‡"Ñ¾h‚Å¤xïY¾Ú2*™¦ÌSù±ù{2k#ÃR'àÇ‡t}GJºÒ4„6gÅoÎ!D}ÖÆöMVÎÂÚ×!·Ü]évÁ@†Ù2®±æ1¸ğŒÿ iO|DÕgo_A>¥}¨Ùé×/ëms!e—X–åæ7K	Û$$ˆ©eòå3‡óòÌ§*oÛC«·¡­J•¬Ïtğÿ ş#~ÖwŸ	4­CÅGLÓ®nífñ¥ÇÂóq¦¯‘™ZMBElÑ¦Üq|Í†2áœlü#øÛcãßzµ;›3NÖm~×oy)6Ö÷¶Ìçì÷J’ñ,ñùr,NK¨+À‘Àü!ø…¯íğßuÏ„ÿ ôÈü[…4ÍgRğ]Âj5İí½¼Àn$•lc‘›l†U/$™¬mFÎÇÀÿ ³–­àÿ kñxïHø]acaà_XX=¦³wäµ•­œlåâ¸"O.#,LĞºÜ ¹_n9®[†§ìı’µŞ¤Æ¬ßÄÍ¯„ß5ßü=ø/â¯x§Ä~#°ø©ğÚÇÆZˆ¸Ñá'P¼ÒDµ·6V¨â!æ]àO½öDŸ9dv7 ñŠ¼IàŸüLÓõŸA¥h?´ïØèÓøy?³ot–´Ón.ï¼·µ[âáînâÛÃÛÄ€ú÷üQÑü=àø‹ºŸÃ»›MÎÒòî9ÖÓMÔ´á(µ¼‘Œq—p…&Ş q,²¬>[†%>iñƒ´ïÚ“ö¢„^
+ğ¾ mâÖ´Tº{}6ïC†ÒÎæ[ÛÃ¶mÒ].§n‰ä¬A—2™¡,;*eôaQé¾dûFÏkğŸÄùõÏZé:Ï„¼aà½GSÒÆ¹¦Aâ¶mJÄ¦hö;í(Z1$2ìš/6?24Ş¹é¼wà_şiŸuÍká…Óø;QĞ¬.må¾ˆ\6‘upÒ½î›m}–7vàEk!pòÆX®É¤@«¯¯kæq´¡J»§t%vVºëPIĞT÷G8ªò5E92	*¬ıªÔ•ZAšî¥QZÇeØŠQŒ~5Jq†«swª“×£JG8Ü¬ãNä`U¹ªNr‚½*sØà­T˜üÕRg8š·7Şª’.@ö¯R“¹äU‰¸ª²U‡5ZF¯F‹îyµ£Ø‚CQNäRJp*)~|W¥pµĞKUU™Ûñ¨%í]cšQ¢£İFêŞç7+Šl«éD¹¤1¡öøâ2tÏá]o‡msh¼~•ÎYE´f»
+¼p¢oûµÇŒŸ-=¼4UîÏOøwg”N=;W¡ÅjU×	à=JİBa…zÜ.¡·®H¯ËóU/hæÏ¹Ë¹yE¨l·§¦=kÄ#>X7µt1j$|W?¬Í—%·¯ã^]6ïs×D£s9äXÇ`jh/5ÏëW¥op=*î‡r$o˜äã5êN•áÌ…
+É—‡íMÛ«
+òk¡2¼W;¡\ı™HÏ¥tÖl%>¢¾wÜ]ÏS¹†9¤'ƒIŒÁQZ¶ËŸÆ§6ûÖ¸~±%ª;½‰ŒŞBK‡Ñ­jÄŠ½E9 İ÷EJÄÔz0tlcÏÙğéM€‡˜.:ÔÚœş\¸ ñP@T¶wõ­näŒ-büv»½j˜<¡AÔ–$ÿ X3YÚ†±çÿ ü)FŒÛºDº‰¸pµ›=Æ=j›Ã¹¬ùî¶Iü+Ğ¥I½Äê¤^{­¢©Ü^äUCvs×5ÓäWT(ºÈ•îÉji¹ÍTir{Ñæıkd{Tô-›œÓD€•TÍZU›'øªù"W2.EFW"˜$ã­?uZVØ’"™4Óo“Rì£Ë5£b/'ØRùÃò©Dd³°‘GZ‡4Œ,g?Š£ò¤?Àß•k@?½O•êyÑF:ÛHOÜ"löõ­Rwj£Ë
+=¢¼Çò«–Ğ|½åK;Nœ)¬';•±aMÕfz£…Oz»¹õ¬v7.[Û„Ç½OåàTq•üjlf¹%'r,Û òóéHc=¸«>V=)Dª}©ºDQAõüjhíêÌ6¹?J+\Ö.©v)}—ıê&µâ´…¨ÇzŠx28Ÿ8¹Q”¶ƒwzYF3VÂòj¥ÔGË'Ò¶æL‹É2“Ò£¹‘D}ê2Øªò¹jŞ)-ˆä³ túÊŸ€=*)|µĞ•ÆÙnI÷ÅUì°Ç9ªÒI´õªòMšÖ1»9çRÄÓ]5Vk;ÔRN[¥Ui¹ÿ ëWd)™);“Í!ÔK$™¨¤bk¢4í«'mYıêMÔfŠÔ®ìIQ–Í?u38 9‘fŠv3rHPØ£u%\¤¹†i"–Šfev„ç½0D^¤OsSˆóÛô«¹eO²³‡ò¦¼Y=?JÖŠÜ0ç?…Odè¼Ör­ü@µ0¾ÇƒÓ¿f®–
+4ÄeMN|"ÊŸ*gëY}zšêoõfõ9(í±œÓÿ ä×OyáÙQ†#ÅQŸHšÉN+hâàú’Æ/ö{ÕjÛOeaÅ\û#tÕ»{xúÒu•‚Äv:yoñ­İM`VïU-#Uûkõ‡Ç¥pbª9+ F…ş‚›0+-m
+IWî5}ğpOsT`rÍ×ó®~ÒŞù½ËÑ7–*ÜS5-ÀØ0jÖ™râ†¬êA¶tS4ÖrG9Ú–6-Ş¡¸CQµàíšçt{)£NÖğ	tZtñ\€sŠã¡”;w­½İb|†9>õÉ‰¥h]Å£§M49ä‘Jmö*¥¤¬£’N}jì2o¯¥ÎêrR|££%jP}¢Ô£ÙíVvdf¢-à
+Áhîi*iÁÅõ>Oı¦~Ëm¨øPãœğy…xÕ§ú4»ß8N£ú­xfßZ³xç[pã#¥x×Å¿ÙÊÇW‹ıİbp§<ıã_§ä|YRT*Ÿœæœ0ÔX#Á¢ÜéF@€zV³¥¬qoÆÓüëÕ“ÀSèÇìsÁ÷FA®[Ç^û»\c¨¯±ÀfqOuŸŠÀÔ§ÓcÍ¥‡8Æ*)aÛ•nx¶¯F`Á«êc+oQˆÿ ëUŠ¯Ò¬Vñ1aEUˆ(¢Š (¢Š (¢Š (¢Š (¢Š (£4PEPEPA¢Š a„J±÷úÓ¨¤lƒò£`ô•- 9¦°zÊ ©Ãf ¨ÅQ–­íÌ;xÉ¬ktÏ\×IáUòİ }k‹;@èÃÆóÔô/Yfê<Jõ½+NãJòÏ\"\'>•êúeò<µ~qœ96Ï·Ëà½™£mfÀªÚå¬pBw¼ôrÚeşø“®J­tÙpù¨Éó#èÕUiÖ3’@úÔÑßÆ:ÖV¼ÊcÂ·â*¦—x#àœ×±1”9™<Br±Ùi.×[qßô®®ÂĞù*Zå¼;*Glk¯Ò®’\sÃWÏcôwG¯Ióh=´Ã ÈíGöcJzcÜÕø['¡üªÂD
+óYGTt{3]ªçb·Ò›†~`ßwÛ=+y CÍ)4Ö*£Ñ‡³F$Ö?d¿ãH²y«W÷‘¼¥GÌTsÅPWÈ«çrV"Ö4-íÄƒ¥EwŠ…½Khò_ğª—š¬d}ãùUB•FôD¹$6bQ¹—ô—:’âı+:ïPB8Ò»©Ò}IöˆœÜáª	®Ş*£^ o¿úUv½R>ø®Êt.dê–ä¸ŞÜ“Pı£hã5J[¯Ÿ‚iZ]©Ş·TVäº‰nY7„ÓLÛª‹ÜüÔ‹sÏ9«äˆœ®[İÍ>8wúÕqr1SDı*íe¡Ï¯é®qU£ŸëVUÄ•õ‡¢74õåhÛKM°âÔQTû ü¨Ø=åKEdtŠ­«êöşÒî/o%[{kHšid~4Q–$ö 
+üømÿ ãø§ñ]ñ_‰¬´¿·“YšßÃö×–Ï×–i€’nrX‘Îìe±œÕ9%».å-Ö?xÏNğ'‡/5^ò;IÓa{‹»¹ßlVñª–fcéÚ¿2oø)Î¥ñ¤ÜxkÂr]hş
+xŞ+— ÛŞø€½X|ĞAŒü£çppØZòOÚöõñgí¶RxÆúÏBÒì¼£›dÍöyòU]Ës$§=X•QÀçæ¯Ÿ¿h!ÿ „×_ÕæŸûjÆÖÖ[’úk­û”¤”l8!ÀÁ¯—Ì3©¹{*ß©ô¸,¡(ûjîÈ¥â/ˆ‡‰ ZÂ!µX;Â6XÏı¯n¹ÀÏÓÖ»_ÙçÁq¾°ùK«ˆ¬šg¶»Ôˆ’aæœíVÆà8Àè0Jò­â•‡öbHÖ0ËªŞ+]E¡ZÂZ4˜`Ï´rÇ$ã¿s^ıû.ü?ñu­æ«â@ö7ŒK•®üyîÉ%?‡Zòià¦¥Í=ÏBXõÉKcÒ ğä*§ü+•øÕád¹øk¨«€?Õÿ sûÅö¯I[ £¥Gqf³&×Uu=CŠï§V¼•y“>ÿ „ßVÑMÔPê±Mj[EF—|eR1rxÊŸÎºıâ¯Ë£m:I»…+À2ÆöéÓòô÷ŠşxWÅ¶û.´-?>cÌ$0·˜Ë´¾Sqg®8ï\¡ûh/"É§_êšk§’6nYãÄKµFg‘×šõkâpµcË8jyÊ–%5ìåø˜Z§Â“.›´H"Ç–¸Â¦:`Çá^)â?èş·¿ğíˆdĞuYFV¸›-ŒI,7œÇNxÇjû*æÇ,>_Ò¾Mı±ÿ f-wâOoµ(ôÛï³5œëĞa¶ï‹fÒ ­+ÆÁà#ˆ¥+“ÅÕÃBôÕÌ}#Åšoƒ/¢ŸTÕá’ÈòvîqÉ…};àÏÛá×y:üVİ/£kr>¤¿­~i?²Ç‰õ}]¢Ò®u(¥\	>Ô­n°ˆ#ÇÎâ?÷{¯Ø›Äzn¥¦ı¯K¹–‹R.e‡÷Š¤ã¯~~µÑõ†—,es9ã'_âV>Ì´ÔmµxD–3Ûêã>m¬É2bTšhÜ¬sÅ~=‹ßü"ø‹«ÛÛ_kú$‘ŞÍn’Koò ğ#Ş¾Ôı‡>9x×ÆzµÅ¾¿®Ë­ÛAc4ÑÅ,j]äT%Apqë[I&}¤Ê!l×·ü½Ûy28ñgÂ_ÚÚ×Åğ=Ş©¤ÜY\xâşM2Ş8ám*ûùõ(pAéõ¯¥¿gŸ>ñ%ÌòXêp°¿m.3+¶á€z“Ûé]tw1¯{h}ñğ¡„ˆ¬8ÈçŞ»Â1^cğf÷Î…0ÀôÎCé^¨¬¯é^´ÑäOF.Áè?*FL‚EQ‘ğ'ü·âö‘mğâÃO¼*¶Ú­Î¡,q¾í6ë ˆ¼åˆ~aŠô/ÙÊßÅ>øwñGâ°¼Kù#è>²Œˆôµ•Œqˆáè×“»ªƒ!ó™´Y€ñÚ?ãö¹kûdx·ÁZ‡ìuOKâaá]Rî5•tY.¬ì!’o-²¬p«¯`dflçëßøN×ÁúÇÂM#Î¸šÆÇ[tó.æi^æ_ìÛÂWn]ÙÁrÌr\§ó8U¸Úµàïf•¼Ö‡Épş;<­^Rn0éçøìşó„ıª>9x‹à'Á{ÿ xãÅğ‹œôïxzk‰¦™ÁÙ—(ÁÈÚÅ¤T»fãùÿ áâí}m—­ë¥î•ö‡’m&Ù¾ÇdÆYÌÓ3ÄŠ¢II™ó;åµo¹.kÙ¿à¬-—âGí­àÿ »ùZ‡´´¾HÌñÂ>Õs+o!šh¾`°Æ3’óÁÍ}yû;øEøğ×Y½µ†Ş( ógšŞ¹kh†FG’ƒä¤b"@ŠÎ É¯6µ*¹†a:mBÍõ¿äSàó7ğíÊT£<F#Şâ­«òÛÍ­nûŸx—ş	âC‚[{O³Ëöh†d1ÈÌK•p@Oxóß¹ßüqøƒûüZÓ§ñ&»ã]GÂvğ:é>ÑjÚ4¹WW7/å`­æ´±!\ÒŸ~ÒÚ6¯âí^ÆçR°‘oµ˜l|;ö'óÎ«–—>d~^w 3;4ƒäUÆ[¼cş
+ağÃTğRë–Ëeoq¼ÈìòÅ	‚á¤tÉÚ|’DàûÜ|´c²JxzXÀÍ©Eœ|-âŠÎ«,»6§B¥ã¢W^£ìzÖ—âMsÁ¾µñv›âŸˆŞ	¾µ[ÉV{Xÿ ´a¶q“5»Bˆ³ª¯Ìa1ù…Tív}±¿É_·ÏÀïü=ğ5Íß¯®5¿„ş"UÔæÓ#e»có™m-³ç€ƒbîa´èŸğF_ˆO}ğÄş¹¸Iàğ~¹-­”€Æ|»ibY¶‚ŒË·y”€°É®«ÅÕußØªÃXğœÿ eñ7…Vm_ÂóÂ~w´»Ak°czKg±<²v“³#]ÕÒÆ`Ô’jéËÒÚ3ñÿ ¸aS†+Sã£+)-‹WÕm·ßs¶ÿ ‚xÚ_~ÉŞQruK]"26$¸€<‘@ç?ŞXIü+Ùg9<WÇ?ğL¯z·Çÿ ‰_594ÛME²Ót›;-:ÛıM€F¼o-1Œ.æ“€Uvcö$êN+¿YUÃBQÛó>s†ñ¯—SœÒÓîÒç~Ş_4Ï[|5‡X—ÉÑÇ‹¡×µiFÚYi×«LS?2ùÖ–Ññ“¾xÀa_%|qøAí=à/†·~ø#aãŸ|/ñ¿â?| ñN£j. ÔµÛŸ¶I<†èªµ¦û›»ˆeErá"E>jÇ÷×Å¾ø¹«hw¾$Ñm5yü;1¸°3†+ïŠA•Q$Éµà‰¸dR)|QıŸüñšx.<KáÍ3R¿³VK]CÊòõ@ÙÜ!¹LMlœìaœó^„*(Ô£sã#Ä´·ü.	ük}ğïÆ^ ñÉ…á´[í>ôoÂ¨Ziö¿h†¸İÜßOteXã)
+Ì6Ë'¦üğ>™ğ÷öÏğæ«¦|;Ö>Iã/ëZ¦¹¥_êÜ¼„—ú_î£ò¦”-ºˆg
+C~oîS|óªúEçì'à‰w<ŸñqüEÿ ÉÕÔ|1ı¼-ğ^îöçA´ÔMö£Q\ßjZ½æ«{$qä¤^}Ü²È"RÌÊ¶‚ìqÍF#[*gÄ>)ı™-¿kÙSÂ¯ÿ õ•Í—‚<e®G¨êêóÜ[µ-Ia©Xæ5Ò–i¼åW%«ı¡üc¡Ëğ¿öS7ø}ö˜<+ÛÚë:Ïˆ´Í:S&Ùfµ“W³„¡fmŸkšFy Uˆ<Ê¾ëğ?ìİáo†>2¸×ô‹MA5	-&°¶ãVº¸³Ò­æ™fš+KwÅl²H‰#‘CmŒª&,èÿ üáæ×ZËÂ~´o’u£—Úä©SöŒ(ó¾Vaóç†#½s<g({#Ä~xw\ğ‡ÇÙ·M×4[YµøQão¶éÚu³Akbòjşu8å–gNlm#°n85ç¿õ7Ğüá½ko‡u[
+|×õVÒ5inSûF&Ñ5{]‘‹kK™7(¾†nbÛ±>ğ,€ı;ğãö|ğïÁíNæ÷HÕÅõÔ)gö­SZ½Õ%·¶O¹m	¹–O"ÿ QB@bsZ|,ğİ·î¼W‡´(¼S}ÚÜë+aßÜB£jÆó…ó à)lX¼|TÜìZ¦ùl|‹á­Kş„¾Öü%â7Ä'ğÂ7øc¦ÛèÍ,òÇâ[© SÅ¹F±†Şi¥FD‘cqòî*+SÃ1ı¯ö<øû©irxÑü}¦izUÇˆõÉ5gº»Šæd»hÙ®'d,ïämbªº²¤<+û?xKÂŸuoXé~N³¬JòKp×H¶ûÕD†‰Ù¨i
+½‚–É•uû*x)¾$\ø™¬õqyw|š¤¶±ëwÑéw±„ŞI§$ÂÉ®2Š|ã	_›Œ¿µ¼Ë •-O7ı¨ş$izïˆ¼I¢x‹XÓü;àŸxz?ë
+÷V¡âÉ¤kˆ­tëH³–C<™
+£ù¯,0*’Í7ğÃßÍû2şÈŞ+ğ™â·ÔüğCƒN½Ò´ÑªÅ¦j+‡Ú-î­Ìá–(^	THŒA^0Éõ¦³àİ/_Ô¬¯oôËË½-Ì¶SÏn¯%£AhØŒ¡ ‘‘ƒ‚kÏõÙÀ—W²Íiiâí¼ó[è~%ÔôkW•Ø³ÉäZ\GöbK0@X’NI¨Ãæ0¥WZ”[•Ï—¼Gğš_ƒ>øÓã…„7€>%ëş Ò¯µ=Ræ*óÁ÷ÒÆú­¶©C#µ„“ÜÅ¨1ÜKháÛvßiğ[øÏâÏşxûJ‚ÏS×şø¯RÕ4åÖî&Ò£ñ¶Ö4{{©JÃ+Äg³½ïo•÷Š/ÊcÑ¼û3x+áæ»µg£5÷ˆ`‰â‡TÕï®u[ëd|‡Hî.¤–UR¡A†B€z
+ëÕş×ZãÅæ_¤­fmKíf|sã¯×­|-Õu 7…~+=kâ]áÑlôµÑ--n–âòá$¶HG“37ÙáûG'šëƒ i9>3ø’ÿ ãßÄ]&‰ã	ş#üBvÕ|e£ö_ìm5#KkX™Ä@ÈÉ·rªÆÿ gk½²º/?GkŸ <%¯|L‡Å×ºa½Ö H|¶šâVµÃ¸EpmKÂ+mYÊB€qW> ü:Ò¾&ø]t­bŞ(.c¼µŞê[;»ãmÉ4²KªIÄ‘º°Üpy©s>Uë¯ÌÉY<ïÚßãS şÓÒU†FCÓ®?
+ùŸÇWÓiÿ |'hú~®“|+ø7ãí#Ä…ì&†+;»«kxRYb™¥Îå×ÊfcÎ@eÏÕ>	ø{¤ü0ÑŸ¤År!’C<ÓİİÍ{ww!US$×3Ë3íE¤v8P3W5½×Äz=Í…ì]YŞBöÓÃ*îIcu*ÈÃº•$é\•s4ªNQ“ÜÑP¼YóíEá=Uÿ kË­*êó[ƒÁÃá€tïaZGy{»ê>%U!xÚI#ƒáUÊ>Ëá‰_~'xæÎßW²Ğ<SªÚ0êº}Æu<i–Ñ4¯o:$±‘&UY&vàŠØğoÃ-7À·³ÚK©İŞ_$pKu¨jŞÌÖñoX!+³,Q¤’@p2Xå™Ù·®H0˜ÈÜË)èß_Ìşu;6öñ•(ÆÉ´üÍ(Ğå—3?<5/‰şøïZôhõ™ Õ¡›Ã·7^%ñ¦‘zXÙ›hmÿ ²­§¶ÅnÎ Vx€VÂÂèâY=×ö‰ı¢Æ¡û4øö‚Òué¿<U¯Ík4šœŞ4ÔôDÕ¦ÖÑ¬RE˜ã„´of±1’Só;z”²‡€tøR+MöÊÚ!¶{MfúÖhú£Š9‚$j 
+ª  *«~Ë^	Q&l5¢ÎO?ğ‘ê_Oùïé^Å."¥(ò·dqË/“×˜òï‡,>(ø£À?ïôR{«¼â/hÕôë+Eî„–’î¾²‰^&]°<Ğ”Q<ø;“ËòyÏÚ›á,~8ıšhŸÌÕ5ø{J¿Õ/R}L>iâ¸³µÁ~]–×·6Ò¼Vêæ8miZOu·ı™¼k$Úv¥0†EGq¬Ş]BÅNWtrÊèÀpF+CÄ?ü'âÁâYôX'Öm’IävÚÏ	s¯|·’/6_-ÙKGæ¾Ò76|ú¹Õ%ˆxWª±·Õ‚Ïı£.Sâ§Å7Ô>·Å£á«{x 7wx‘R™P¸‰·tü# ƒ+lªåYÕœ6kOöKğw‹>*øâƒø§Åğ¯‰<}e{â}NËVš- íÚZ)®|AyÍ2³Æ¨®6üÌ™÷)î~rXç<ú×â_€^ñ¯¨İNºœ)¯F°ëV–:¥Í…¦¾«¿oÛa‚DKŒÇï7pw¥Å1Ú¬>á<½_İgøÏá'‹ÿ hOxÄV–v…ttKI®ì­¯ãÑÄrq0GYtûäİ[c$¢¬N¥‰f#oû(~Ç^ø‡ûfxoÃ:ÏÂ'ÅZ'‡µ™á"6¶:]Ö§Ë.—<Êo|¿Ù¤ÊEÄL#3œM$Oƒ$@§ØùbI;FŸ»×§æk’ñWÂ};Ä>)‹Ä÷:·‡üM´–I­h—Ï§ßµ»í/nóG†h˜ªœò²†\0¼ü&x©Nõ~±rÃ]Xğ[¿…"øÕñ&óUM>ã\ø{¢ëz†—¤ø#UñÒØxn+;;ë‹d†=6×DÙE²]ïĞòH³ÛGğ‡ÅÒYÚk½Âi¥ø„k^“oyq­Ûi¶Í+÷	°‚ä‹Èbhö$‘Æ„˜Ôêşğå—ƒ|7c¤i°]7N…`¶‹vã€™ Ë1$’jw·çµcˆÎkÔÕ¬Ñ?UázOR
+şËz–£k«øŸ_ñÁ«.Úg¿Ôõ+ÉÍ¼«°rD†'´®ÊŠ¢FwTËWKà{Àñü×>h^øã¨n4ñuµ‘½ĞôXæÔ%¼:²È…åÅÍÔ@ÆBÄÓk¤qÃ.x_û*ÓL–_]èvv)¥G¤Üø“P›N1€!±kf˜Ã%¤cpX$VŒo8^ü!:9ğÇö#iv£ùÛì-n†ØÄ~^6í ·â½GŸQŒœáÜ·¿èsÊ‡S9×Å_
+|qaàxNÓÃ—Òi’^iÒéZ¬úMÔ0Iõw)·zs5´Hw ¬ÇŠÙ¸›+Á®oÁ?4?‡zÕæ£¥Ç¨y÷pEfwª]_-­´EÚ8-üéa…ZIET#¹5¿p<¥¯ˆ§:—¤¬‰åhIKJ¯#Ò¼¿7z¯4¿/z¸O©”•‚Y°;Ô3N6÷ª÷^¡–æ»iË±ÅUl5T–\ô’Üb¡šà^•9Xà’GÉª“6sR»nLÕYó^•9ub)É'­T•úu©®\†ª’7½J2¹åÖ¤r=Wy2O%Va€+Ó£+3ÎªˆæÉÇ5„®9©¥8ÍœW¥|ĞÛ©½iS­+ŒWTds´CEšÚç;‰&3Oı¿JtQyªõ¦ó”f¡ÔHÏÙ•áB‡šëü!¢Mr¡¤Såÿ dXh²ó%w‰â¶C ;}+ÌÇâ¹ahøZ›k¦N¾ƒŞº›]*HöÍró\*ã£ŸjùŠÔ#Z\Ò>›Ü™Ò\x¢E<ø©.±-×dË1nôí>M³e‰>µƒÂRÈô§Rñ±£$zæŸ¥nKÅõ•H¢
+á†sYÊ6VÖ¬ìt©L=;×q¢Ú“j¸Î=+ğ½½Î¡*äã ×§èö­mn†+ãó9$ìw	S¹$pZ.'`Z¹ö|/z©rÆ[Ò¼dï¡ê)Üh¸Ç­X´¼WdŞj!q+>ã^hå®ˆQ”¶	UV6µè¢6ÌÁ×5Èêz©‡H?CIªkò\ÄC
+Áf?Ä:õ°˜gï}lDVˆ¾u6”Ä/ãQK6 ıçëY³±zˆ£'?¯CÙ_cU/©¦u,u÷ª÷WÃŞ³ÌÄşµE<Ù­£‡hÏ—MØÍ#ÜîZÍó­a=ëuLf[3sÔÒyŞæ òÛÔQå·¨£Ù¡s–ŒØïOR[¡ª*HïV`n´4c)=‰„Ä
+°¯“UŠí©óR/¥ÉÔäT°®â+7ÎoZ³jìG5/R‹Ş@÷§©ÛPo>¦çÔ×8®Oºšî}j5s»©©ÑrƒøÔ¶RÔq8£ìÆL`cğ©@…XˆV74Q*¥Œõ2[àãV£u÷§ÃlÖ|ÌÙ"’Úrx?•Y†ÓæèV¡´ûÖ…­€~Æ¹êVåĞ¢¤6ûGCùTÿ fnÈß•hÃ§qÀ5n=”ppË®h ÌQg”#ğ«Vö[HÈı8­?±àüÂ†€(”±6ŒJÉo´w§yXõ«B,RÛY{b¹<ˆ6S%‹#µ\Xwv¦KJ~ĞÎÆT¶¸<U{˜v¦h]0CŞªÜº²VğÙ™‹v›òFcŠ×»@XÖEÇZô);‰ìTİøıj´’“S9À^Jôaœµ7ĞdšŠJ$jWÆ:Öê9¤®„’-İ0*«Çô«µÎ8­vØÌ¦æ‰)fù›I%l¢D4T„
+2t­NiäH¤pie|I…¹2­b1ÿ Z§¨MÄj>l/Ö“ûNßş{'ç[$dëEjÙ= dÔPŞÅpØGV>€Ô¨ÃwZvdªğî?Éã½7eH&M¿ëó¦Ku/ŞZ‹6?mn%½¾áıjm¡+>ãVáÅTÿ „‚9ïôªTj5{ÓÅÁ3¤´ÛÚµ´kØ£½Møük—ÓõT–3‡ÇãYš·‹WNŸ‡ä{Ö0U*û–qôÑíúcÃr#Øîô­	,“oİ¯ğ7Å&]Ub2±ÏAziø€±Ä7sÇÖ¾w—V¥Pôp¹¥9{¡©Ã¶|™¬éàÜ¿ãSÁ¬j\7ã#Ş¤tİéUI¸ÆÌîæOS{bŒ0¿‚ÃükUìüÖïøTw[!-Ïs[ªÏ`v±ŸmdfTrDm¦*sWl¯b‡ïUcSŠ[œ¡'µmi;Xçz1f—åºò½jŒ·ÙÇ?)½VØét-JæšNrqSZÜí“Ôÿ *ÄK ÇµOŞMsÎ‘J¡ÒE +P­Æç={Vlƒ¨àäU˜æİø×<£cE[[¢¿İëcJÕ¼œf¹–éW´™JNk’½;ÆÇTj\ïtÍE®XÖÌ£µqZeó"µ¯m¨HëÉÇã^%J=¸VåÔé>Ú=)EÈ~ÕÏ¥è-Ã~µvÊ÷tŠ¼óŞ¹]+PÄshk³îì?*¡©iË2ñÔÎ­FŞôÛ±òÏáR½İb:Íºgø§C	år÷ÅyÄO˜_†½÷Ä6é4‘Ëóoééå¸Ç\×ÕdØÚ±jçÃæX{Üù§ÄŞ“ObøMr·Pßr?ZöOØ—€‚	#ç:æ’OQ‘í_¯åxßk¦|+¡=náv0©åEvsŠ‡yõ¯fçD¬çwSI¼úšJ*Ìôyõ4o>¦’Š.óêhŞ}M%&ê7R²aj Ùz¶ìÛ¨İHŸ0§Ï¥0Hã+ÅC¼úš7ŸSHÎâ9ëV*½N4Po>¦¦'Ş}MÏ©¤¢– .óêhŞ}M%€±EV€!äTˆ5+ÎŞ„*ı¿JÀ‰Iÿ õT‘Â[±©"ˆHz~B­ÛÚî(êk)ÍEj\bÛ!H¼µîk¡ğ–÷Ñy¹ıŞp­TƒA™Ü®»ÁúsZDªë€;W‘ÄÇôp´›‘»áı=mÈbOØiş"û5¸ Cšå‡îWƒÖˆ§#¹¯”­IVw>»îG”ë[ÅoÎ#U'ÖşÕ&I$ûÖ'Ÿ»½Hæ×7Ô©®‡s­ucFI7*‘•º´°6@«@¬xàšÉÅ%nF÷¹Òér0³O¥vŞÓÌğƒ:×áøeÔ ƒ^‘àı:kPeà_/›ZÚîWZ›pÙãÖ’âO#®G +P^ì8&¾v.ç¦@³×5bÒö0ÿ ?æk:şåb€óÍf¦¥ä·ŞÇÖ·'-…s ÔÌE´9ï\¦³v •ˆ<3Kªëq‡Qô5Î_ê&wo›‚{W¡ƒÂÊüÒ0­V=ÒjÆEûëùÔFõ±Ë©úÇQƒLóCæ9ükØöV8'W™šmzsËUæ¼ù:Ê¨™õ¨L öı+hÑÖäûRÁ¼ùÏ#ñ¨Zï‘’áU&`*(ØİSH=¡¤.ŠStSÍ¨²"S¹kÏOOÒ•eF8ÇéU7R£Ôr¢ìZ"¬†ÅRFùjmçÔÖ[n}|‘m©ÄËe˜õ8à“Ÿ¦iµâßğPÿ ~Ï_±ÄÜYŞ_Çk¥ÉkåZ¸I7N< ÁLÎG5õG¢{\wñMøİ$ì8lş´õœ2ƒü'½'úímãMògğïŠş!éVpLË	‹V™<Œu n÷—üÏş
+-â/~ØZw…¼qñ7ÇºÍ¦«YØh÷@ÜÇ5Ãğ¯#ª2sARİ r)h¢´$±L’PxàœÂ³<mã'á¿…ïõ½vúßKÒ4«g»¼¼¸mÛÄƒ,Ìİõí^Aâÿ Úwàÿ Ç?İhSxëOŠÇTVG[—³}¹Wf
+@8ÜI»¶|¯ÿ sÿ ‚”xSEøI­xM˜ê¶Zäo¦êÒ[K‰¯ü²[[÷
+À•y}	Uİ?~!|t›I6wº…ÄÖlaû‡ôm#t"Ùr¡#B0£#,Ø<ô¯ÒÛ»ş	àşø³Ç>
+ø—}âZÛ«ék5İµÒ,Ò8HÊ…ÉT\±!{g0~ıÿ c¿ü#ñbÜê¯‹ükyÍNú1qäHª¼¥</Ì89Èââ”å;ÖÛ±ïQ%M:gÈßÿ i¯ˆÚÇíáÿ kL¡©ÚZ9¹´tTW+ÕYqù×ßŸ¾Ëñ7Ãvš¥µ¼¶íx^s2ü‰2ß÷ĞéÏOÂŞ|YbÀašd$É Œgé^‹ãißt'»Ôf1ˆ”õ‡‘ú
+óª(¦šZê£”yN#à×ì­áo„š¥ö«ciöfü§™upÀˆ&ÅX—…PãëÒ»Ë}ZÛRÕ¦´†xæ¹·]ò„mÛ>¦¼CâÆ-KÄV2È.†‹¦M’Šb&I è %ºõlu®—ö[ÓûGX¿{;˜#xcA-Ë†–brrFNÑÓŠJ¤¦ïÚîcËñ;>Ç«˜Hë3Åºì^ğåÖ©<SMš†t…C;dã€H­n/-Óó®ân™sªø&şÒÎâá¤iÔüÀÿ Jµº3”¹bßcš³ı¢¼!w
+µÆ¡6˜IÆ/m¤‹œgÚGNzÖ¶™ñFÖ™…ı­Ö3ÌSÆùôÀyÇ«Æõo
+jÖZ¥æ—|­îù¢ßƒåÈÆ~•“eáı>yàóìÖ	~Ïİğˆ›!¹'8=ëÔ©—EFğ¨pRÇ¹;8BË<wò0>Äá¿ï“ÏéY%r,ş\‚9Ï§ùãò­ëËHï „:+/–=|ùñŸYñŸ‡ş!\ÇáİYÍ”9±½eXÏ–XlŒQÔW•O:“å†ç£,Dai›šœfmRWc½Ën%¹$úıkÜ!R–Öø8ÄCí_Ş5ı§~"ÙFëu ClÁŞ3%—Şr«¸sŠê¼	ûL|S²—M+«ı²Úö2éíªÊ@ œàşµ>Î­)Zq¬Bª÷]Ïµ5ßXx1©ØÙj cê›§O¼sşøCáŸk¿Ú>c¥İT½¼{ƒÁù3¶¾BÑÿ à­ş#Ñüa{¤øƒÁºEĞ°¹{v–ÒêH$l{V½çà?íÃ¢|xñ=·‡µ»éşîôGˆ}dÑvÑC^×öp‡IĞ<-¦éš„‘EáÍtk>eÂ	%˜å£ÈÚ ;ÛòÙ|5ø_¨hÑkqÃootn¼Wµe,	Š"À;6pdA<Òøgâ†üK§5í®¯iöt¼{îØıú±SO½*ôk1MvN$`ãr‡ÉB3œİk¢.Ì™ê}yû+j2[êšÇ˜dòä»-Ç ©PxüI…}şUòÇÀ/y>XÜ»sÇÒ¾¥µ2>ª+ÕÃ»£ÈÄ+L¹Hÿ pãÒ–ô®ƒüËø«ñ«AÑş)øµõ2[o‹–ZµŸ„ŸP(;İ<Ş>ûÔ\³Ib‰8å|ÄØpM~€|Jğ¿Ä¯	¶šÒ=¼›ãšŞê2¶S#xòŞªÀAÆÁ5ò¿íû%øoâíyáÛêÚvŸ­Ku§Üëšeñ1RÒ)ÕVxGu
+±ºƒò«)8;w{—ì}ûA¿Çï‡úÃ_¬PëŞ×/ôBP¾Qwò¾QÛÉ1Œ÷*ÕóÙljG8U²méçmnüõ>C l&cVŒšN÷‹ïm]üõ×½hïÙïâ¯Æ¯ÚOhšÇü#ñC¡^İé·M¬öÅœËO*Àó¼²¬e
+ğº’øÈíş|oıªü/­ÙÍ/ÃÏ·4§x5Ô ûPDâfÂ#£ÈdUÚs÷‡Õ³K¦á}wG*!ÔtOj©wÀ1ù÷’İÄN?¿Ä2gÒP;W|^øı¦~ÆşÕ´OøGÇúŞ‹¨^Ş^I¬Xi¿lÓäŠâY%)#†!kûÖ0ä’°«—Â6*’æw—©ûüx§Œ2zx:Uù,y´vèÖ«~ºŞ»ñ.ßÀşÔ¼Má? ¥Æ·âÓ”Kghº¬Ò&Qãyã’7T5|»â}{öºø±¦ßh^+ğ_‡®-îÖGA£İÅmsh»@Â—‘² xÉ'k|ãæª×¿ğV_º¿ƒ<£G£xòå<'qhöM²ns
+F$cÏûgkèßÙÆ³|cñÕï,<ã/Ù_‡iá$ÓÒÑ®D‰/ óL«ƒ`³Æ€\tã/İãZ¥
+ß%·ôîqáğ¹ßAÖÄåtÓm5)¿z.ße_şğÿ ØözñÇÃ³âŸxÊÑ|/oâéWY»’;™%»Õ,‘RŞKH¿xâ/™“Í1˜,ê+2?©l?ø¦cÿ 5ˆû#iºóÙ˜¾O²ËeátÇİ(êŒ1‚
+Œc{ÅGûLxFŞûë-R’é€EÉdŠ­èY°W×ÉoJóÛãV›ñoBøWw}ö]YÑukÿ Ì&ÇìWÅ×¹3CõßTpØIQƒ·ÙWóÿ ‚Ïãî"–6‰´gYl¶R~êü~‡Ÿ~Ã´ïŒ¿´UÜÒSCĞ’ÀøÄSY¯—£ªË¼>[Ñ´í´’†n û9“w¥|Íÿ Ëø_á_…ÿ u˜¼9~Ş!¿{Å‹W×£„ÅktŠTÃnXîx¡ÉM»Y¤b	;‚ı3ªËã?«ÆU-wØù.¥RÊ«MË]6ô_Öæ.¡®Û¾½™é¯ä·kµJ‚bT·Ì@êëÆsÍ>Hå‚y­¤…ñ’„¦	&¼‹ööø?áïüÖï5=>)îmm¢—2uü…dx—Âq_øãáóivz[ø†ïM±‚?·;,SÁ!F*7ayl½Ew¨sAsØ5İzÓDµŠYäUYæH#ù€Şîp£’?Zlóı°ü?uÜ2¿®?*ğ{â…¯ÄO:V¥6©¥ø¨Çãë]k‹_Ï¤Ú”ibßn#•Ù¥UÜ¾v±`•$ìßx×UÓ/¾8Ùèún”Òø:m=th®"Ö×Ì,dùWP£qQ×n1Y<3aí^yCL{ŠÌ¿×mlµ;3&nu	<«xÁ‘øãõ®Ãî¼m„¯õhì´ırëÀWŞ&ŸN[y¡¸ˆÀ‹!•£&B|µÄÄsÅ/ì>,„gUm7Ä7Z¯‰$³½{MöÏK¿|ÒêFe!AÛœğyâ±ËfÔömoÄú‘¸¹}‰¸ ³–
+sÉË•}t›ï³ù“XM€nxË 9Æà‘Ò¼Çö…ğõÎ¥¡hvšözv·m­Ã6’â;w;€Ñ£v”ø®gÀ)¥ø·ö™Ö¢¿ğgŠ¾|L½±¸mOV°¹{½PT?1™Ÿ•ùG³äŒòPÂ)ß›¡§3LöQp£ÿ Ö*®™¬Áâiçµo:ÚÖìØË0a„›`}¤gp;XGq^eàß‰"¹øağÇWğş¡k‹â¹nfÕ¢Ôbİ<Íæùko|¿,“ƒŸ/<|ÕÃé¿µÿ ‚ÿ ³'Å­wHÓ´á¬XüE¢ƒR_µGh«§Ú1¸nm ¨9 VrËÕí'ækí/ª>†l0õüEV‘‘[’9õ5Íø›ÅÒ_üeñ•­„“_èµÕ´Í>aş<óïİ!@FåjdcøëÀß/>'xgá$Ş,OÑõxŠóH»6
+Öğ_ÃmÄ«$Cª‡x2A2û€&YdÒ/ÚÛtvÚî·i¡iS^^M6öê]ˆéQêÊt¨îÓìşTBfÊHR2:ë^)ñ'â¹ñàŸÇ«/hº>oàøá“H¼Ó-ÚÙ¼Éd}‘É?½uƒ8÷ÙÀÜ¸ö×‹¬HÀ“lÇ3é\Øœ¯’‹©'wucHb/+X™ÍÓ,îöÿ £ê‹‹wŞ¿¼º7^3èyöª7‡ã‘ëA®?àtö> ø5§Ç¤iIg­øçWÔcKx—ís"G‡~>fù''Ş­üø‹ª|Xøº®·¦xNÕ¬|Ou¤1Òm<ˆg#.™™·.v’O;sŞ¢¾R¡dúV»±·evšÄz«Û0=£[ÆR”d8N:œû
+fwı«¢Fi,ZvµY\4‹œ®3¸tîQ\/Â?[ø~ÛãÕõÖ¨ë¶÷º0R–`ftIàm%OÑiø‰áİgövø&…¦ë^Ñõßˆ'H»]FìM<fYfc  (làÜR†KÅI=ÖŞe{kJÇu3€øÆGfj¥Î£ßEjIuq ŠQró±áGĞÎEáŸjúŸÇ¯‰¾¿ğÖ‹¦xWÃšD·úMõ¥©âÎH¥	rÈÙó<õÜã¾#aŞ°şø’KÛ-"k•µ›Pğ¦£ˆ]ö	5Öåv·i<¡6;ãw¥y¿Ù.ˆÒ¨îÿ vö;?x;Vğ×ú…‹ÚÚAÄÒ,ÑJ!?İo-˜©{uù«à’="ÂùãÛkª[ıªÒMèâxû0ÚO=ëÌôÙêçá‡>"ê>ş×ğÍ¸ÓvkpN$†Şı¶±Ù†PL9)ÏÍÏŞ\õŸ~'_ø7Oı™t´PÓ¼Y¡[Új“jm=ÖÏ!Š$lx@N2xâ»iåjÜÒ§x¾—'ÛÎÚ›6Mı± Üê–«çØZ^	fI1Ep¸ÎãÃ@ÅMá=2ëÇÑê/£Z›øô™Wr$± ‰°[;)<Ã¸®cá&‹¦Âñûû6Õu-7âmŞ‹ëÛ¯Ú…´v°2Çæ‘¼¦I;sŒö¨f_‰ÿ ğ©ìş!ëÈ|†ø‰¢iÓ19	Ü±Z»ö1cşíg‡É©K¨M½UÄñQæGA£i÷^)ğ}÷ˆlmşÓ¡é­"ÜŞ¬ñâ1Œ¶ApÜ}*½6æ;Nºx"Õ,â¿¶ù•üÈ$GùIÆ}ı+CXÑÿ áCü%ñ·ÃKya‘¼;àm__€Üe7·×áÓåHHöÎ:W?ğN.Ïâ7Á-4XkŸcÖo­Å¢»ºÑ±•Æß™Ï?1šÛÃ‘»	ke¿r#Œ¨÷6§W¶¶Äşşút¶2‘İ‚¨÷"¬ëM×‡µK‹;Ø¼‹›g1È›Õö°í•$~µç²üF¾øÉû7|:ñ·£hZ^½§ü^Óô3.‘nm¢’ßÍ.FK1ûŠwœg¹¯Y—Ç÷^3øóñÇÃ7Ú‡áÓü7a¥¥İClVøÌKo2Í’[$tÆ â¸jpòönJZô&ÊuÙÉŞ^·ZÚB’\^ßJ!·¶…wË;c8UïÔô¿âï†º÷|9.«ªéÒ[YÛ.gŠclxáÄlÛq‘õÀşõrŸ<Jmÿ l1¦Kr-n5/jvÚ;lİ©±· FİŸËYqÜóŞ¸¯~ÏZŸÂ_|GÕü3.³á½2-<n¥Ê=´Z‹ ÇaÜ£|Ÿ9èsós÷—9àğÎI¶ûl9Ô’•‘èÑxrşK³?›â+4Ô4ôB$3Ûºîa	Ú1ë‚1Ò¨™U‡ÊÁ¾•¡û7Mmá/ŸbÒ´YÇâŸ„0êZ‹®É-ß’Œ_z†pHf',9Åf~Îú§ûPødX][hš/‰<#ã§×M…²[E&‰pà7®ÜÃ$)œà)ë;ªä«™Fœµ}ÌU{»1˜%‰ëLš=Ãük{X¿‡ÄÚş£¨ÃkµİÔkˆÒ;pÄEò3´qÜšdšRIİä×ÍÎq„ÚNö5åº9;˜¶·z©$gŞµµ.\zU7‡$t®Ê2çÎJÚ;WüÕ^hş^Õ±5—Š¥=®¡®êrZ#ŠjæTé†¨&‹´%·ÉéúTR@oÒ»¡#’¤
+psÍV•sZ2Ûîÿ ëUi"éÒ½U.y•©¶ô3fuC$ÇJ½$\•±ãá^•:‡V›jÈ£$=:Ui"úV‹¨aÀéíU$+Ô¥Rç—R“[”¶nª3=*Ï—óË¯N[œSL©SıE1	5pÆ9şUX®Æé]‘Å5b*’LS`jêİÜ·/iiçL×O£i­k wÂç8Ïzæ¼9n÷Ú ö5ÜkúsÅ¢Å¿*èr¸ıkÉ¯ŠµOftÓ¢Ú¹R"cÔ3’WĞWMjÄÆ¸èršMqw‚s]¾•c¾?ñ¯;QE•ˆÈ-Ú’Ûwİ V¤zWæ¤{=ã¥y¾Ùt=XQ“ØÎf;GZt©å´ÇğÒCnçø@ü*yÓ:9u$´¿r~jßĞí¢¸•‡åÇõÏ%¹Íli­ä[÷V5µ‘ÕcĞü?¨2 cdç©­•ñ¯”%Oã^d·’ IÒ¥]A—‰5áÕËUMdÎú5,z„5óWï/çOŸÄ"höîAšó‹Oæ:ÒM@?ğ×òÈA‘¯¡Ñj· Å"ç·µcİß0?JÏ¹¹-Q	pzVôpê+@un‰'i'=j&Rjd~E2“]PÜäv ¶zşµˆëúÕ•ÄqZìCÊ}i—‘W¼aùTpqÀª¨ˆå±KÉ-ÿ Ö¦l"œdò‰Ëõ¦=üN~ğâµ2•X­21=Í>?˜ÕCt§£f­ZÌ¡¾j†^Ö-èÇıœã¡ü*EŒ¯÷©şzq‚OĞô©P¹Î>µ›™Õ
+É	Š]ÔÒØ=©cl½M‡ÎI°zÊ¥Œ`ÓWîÒ#eºÔšs–”ü´µ7ËJ[Êöˆ²Ëè?JU}£½Gæg¿äi7ÜÖ&Ë¨jXßNİÉ©ãjÌÙNå˜OÍW-Êjœ-WmWµrÖzÜ»n>aZÖˆ+6Òì+bÒß¯3ÍiîZµ‹wj·YŸJ-¡
+•$uçIqŠ°É"Ï¥E$>Â§”f“ª•ô C—*lQŠ<{UiäúÕÛ¶â¨\F[¥4dÑNó‘Y“ÏZW1ßÅT¤ÓÚ^ #ë]tÚ[˜”.¦ÊVeÀÈ­»)‚Œş•J}<Æ»éÎ+q=ŒGBª²VÜúvqY—6Œ½5éR©ç$âïr„‰QÉ8«M	qJm‹]¢2*Ó]7úU¶³*:~TÁnOj¯hŒ$´3ü°:Ô$wÍ\¸ˆöR~‚©±û=ÁV85²•Î9B}ŒkU“I”<õÍMñ1fMÇŠíu½)õ«=ª77Lšà¯ş^MrÒ™¾Rz^¶Ç–£Ôòñ7¨Ò‹ÅrJøe<ƒšdŞ11OëUmşÜØBPÍŒtÈ®3ÆWÒiSµ¾w08È¯G…£^Väâ±u ®t"ñ¹ùÔ?^•Í7Še'ïYwç.y-µX3ïä0ô42êPš<Š™VtÖ4–Ê]Û˜zsZP|Tºîx®MùêÆ–Ø³sW<)t1Xú—=#Nñ©ºêõ¹â›¸~x›r÷Çjã-¤(~ñü^Ukqóüİ«Yt÷Q¿ÖêI/¼Q}u,WéY‹â;´'÷­ùÓ¯u4go\VK6ÏZï¥…¶9jWšêuV>>¸·‡k}sÖ–ËR“ZÔ”»îö®<Ë¸÷â´4­LØÏ»ššØ(EsÇr!‰ŸÚ;;OºÓ¼B%‡;HÈé]‡‡üMys©„t‘”ñƒÚ¸Ÿø›P¹¾Vkg’ qœW©x7É–_;®+Ê×ÉfÊÊÍI•BR—2:m2á·++ZÔŠı‹r8¬øİA>ı*TŸ£WÉÊúøÊQV4>ÜŠŞ•_QÔA·*§õª]ºÓåhŒRf¼öE;Şjœçh«—csUK¥â»©È‹•d—½"MšIW&’4®´Ê±4Dæ§†LzÕx¬Û2ƒÍg.âê^¶Ë{}kF 
+täUw UÈfšã¨µ.İK0A•«6ì‘sŠ«Àcš–Úã9ık†¢g]3zÎ@¨*ËİaqY6×`f¬Mrª>öá«FçI¥i.ÙiÙMó©æ¹ËK¸%«FÂûtÊµÁR‘­9YT;×5,òî€sÚ²à¸Ø:Ô²]ûş•ÈàÓ:½¢jÅ-N=ãÂxºË~ÿ bk½¾¹V®Å³•ß×©şµìå>g2Z»OãÜ¿Ô×œkğïÏû¦½+Æ2†…ëÍõÙ>÷û¦¿PÉúc~6q—5D¶êÒ¿_2ëY¡¼ºû´ú-[ßBJBp(VÍ6@X€;ÖÒvÜÍ\E›Ì”"«;€UÈ´k¹åŞ_Êº¯„Ÿ.5ï$·²@ƒÏÒ¾€‡áŒ6ê~>ö95ò¹‡Ğ¡SÙ£İÁåS¯cå ^çş=¤üª+Í>kÄ±²{‘_U¯Â;dnmÔş*Oà§lÊö«¸ô8®8q–/Ş5«N1æGËx#¡üª,Wñ«á³øê"”†AœóÇ¥yêe»××`ñtñ4Uh=óÒR„ùZ-•ãŠ€1˜Q”u4å®»¡Yµt-fŠWfaB±ıj3J#¨Zi‚wå°i å…C)ÁëH²l£ÌÖİŒ£?J€jjHƒ¿şù§5Ò°àb’•ö#’wØD9¡iŠÙ&¬@ çŠv/e¨İçÔÑ¼úšJ)j!¥I©#8¦Óâ‚‘wO`½k¦ğöŠ$™e`
+šäaŠIçHÓ;˜à
+ô›gø}‹3d¯¼|ÇÉî÷=5-H]ó9ÚÃ ô­S$
+¿Å\¥š³\…œ×máÍ?ÉS[¿âb´‰ßƒ^ş„ÍRšµÇxèOáGØvöı+Ë…T~¹—±½ò©ì÷­±ÿ ²ß•3ìùşùU¹¦¬tò46ÒäƒëëZúC­ÌÛHüë1,Ët~vÊ…·×{[C¢Ï…Êin`ÃÚºtñ€o¾vÓ5æV·ÒÚ¶U°jyui.ÏÌOá^\´~ó=¬zd>5\ıá­XŸÄqÏà×˜Ùßî#ï~}kV×QÚœ½pË,„OFtÎ«PÕU‡w…¨İ–Ï$~5Tİ“ÜÔLå«JxhÇbjÔ¾ÄW]»Ô)S¨İQ²í®¸Ûc›™<Š¬ÀµZ¤Ø=å[hÌˆ/–«È3ÓŠ¿Š¯qÑ‘Z-	’3åBE28N{Ô÷.ô¨ãºEÏÌ¿n•ÌeZ1VdÊ»:óKİ*¼—i!áÇø¦ÁïJÆJ¼o¸ôŒš’+rMJµb»IŞµ§Tjé ,;EJ#ÁíQ™qÚ¤Snãç>¿®wâŸ€´o‰~Ô´E±ñ™syº}äbHn ¨ ƒÜÊº*Á¯¦=£ù¾ı§<8ÚïÅmNqğ§Hğ*Ş?ÚdĞN¨cR‘†Ø¤ÆpKc¯NkôşWğáÿ Š<_}ãDøs¨é>4ğ­¢Cı¼÷í.DáˆŠ8Õv–EŞ~oA<×†~Úú¤w¿µO®#½Ì'T¸;Íà·{œe
+u_»Õúuÿ ÅÑm´_ØëÂïo)¼GšFUï #†!@€•Q]Y£ØúNêpàÕ}[U·Ğ4é¯.æŠÚÚ/4Ò0D‰GV$ğ|ûTÿ Ál›À¾2—Eøy¢éšäV]NöWònAÌq Ü«èìqíS:Ğ§ñ»
+§?\Åÿ ‚Ğ~Ş~×¾kl§mMõ•Œê‚ÚáÍÈ®bV_àÊaÛ8ÁÀç8üóµı¡5õ3¦kJ--#œ‹U‰c`BdDãÆ½ãŸí¿á_Dø3ğçMÕMôM¬èwËÅÀ·!°°#ĞŸS_4ülÓìş)üE¸×ÚÓÄúD’Ù­¯“Û¡Õ„ˆG^ WJ‘©+©£¾.H¨¸´Ï£~üb“Ä_4í,Xëš|—hayfRV&?3€üz×ÂíBğî©{ke3jZ„<·W’±9„ƒß=+ãïØcJ¹°ı©ô§]WÄóÛ}—Quµ¼µ#bmÈB2Ì ©Ï§^3_aü2ğíÍ­Ö£,g]=Écn=¿óq5œl¢îç]ÆÚŒğª‰<Y§ÖgòÅ;öğçü$¶ÚŸ‘%Îû¦mˆ›Ş};şµOáı×›ãı1yÆçÿ ĞMzŞ§š¾ló$?å£¶1ıkšR¼ZgEº#Ä>şÌ¥–·¯ßkÇ:œò¥ -æN°e<¾£
+>ÿ õ¯Zğ÷„¬ü#d!³`tA!'%ÊädşuÏø³ãŞ…á¿28šKëŒü¾P;sß=æ)ß~"\xöæÿ Í¶6ñÛíò ûç···ç*2öQ¿2;P€ñ¨®#Î¥JyÍ|Nñ%ß„<¨ê6QÛÏuoh’vamÃ©^j$´IÉ¶mÌ›QG\ãÚ«^[Á©¦ÙâaŒbE0>µó·ÿ oK¿ Gbš¿†=Û8O³]÷P¹ÎG âº~ØöZ¦k¨K¡jBÒöÚ;˜ŒxbCœüÀV¿T­\Y”q4^—=‚àˆ±é+†ñ_Ã½#YÖeÔd[Å»|É9€ åO«ª¹½ñı²†À}ØÈú×Ÿøãã?‡´Dé×Úœ:}àBÛ';2ı~•œ%Q?İîoËJKß8=kás{0–Yå]ä”ÂÇ’TÊŒô¯GÓÿ f	İiÚ,ğÛİÚ=”+*s‚\©$Ó½|³ñsöï
+ñf¡ca¡ÛêÆX\­ÿ ™(ş/İŒã=;V·Á¯ø*}ïˆ|Ae£ëV>Ó¡â)îgšæÕ Œ€U›† ı?Zİıaë&f;S_qµãßø$‡‰üq©kzoom_S¸k–‚êÁ%X™º…e`qÇq]oìñûø‹àwì/îµ/R³·}ÆX$=60óÅ{ç‡<{¡x³O†ëI×4NŞé‘Iot}‰¨­I¬^HÁ’0UsŒ²œ~µ7“øŠLù_Åu¿ü%ñ%¤:-×¾<MLÑH/L?Éß–Ê¿6k¡ñMÎ©á/|k¹²¹¾…¢‡OÕm.’€™,‘Á²¾z×Ğğ7”F>R8ãµLª/#òæXÛ «ÊM;jT¬Õ‘ÜşÌßn®ş(êZuÃ°··Ó¬¯ Ì‡ ÉÌ1ĞrJı#Ğä:E´ q,Jãñù“à¸í4İHO¼\´b&•#
+ì‹ªO\œÙ¯Ò¯†×ãTø}¢Ü.vÍcİyAÖ½\¹´<|dlîmÒ7"–µÜp1ûb~ÈšOíkğê=.æQ§k:T†ãGÕw>6Nåh¹ à WÉŸ³Ïş*şÃÑ|H×¯íà×§“ìº»"ß¬ğøšyã¤ÄïY‘$ó?x ¶ÓÃŠıÚô¯˜¿hø&·‡~,x–øcWÔ|â»‰Ló]é¤ıšîS»÷’B
+ÿ 3å©;Ûql×‰˜àfê,V^kÎÇËg¹3_¯á!zËÎ×éétt½ÓhÍJø¡ğãÄJÔo­ÖÒo:>Úê(ÉÍ­å¸eËÄìÛ]Yw6‘ˆn—QĞ>&xÁ­¥Õ<!¡FøGšÒÂ[Ù™Nw:"7¦år|M§xnçöğ·‹<%}ñ—DÓ¥¹¹ƒQÒ$Ò.ešÿ M½‹!ÍÍˆFŠU]	oºi==Ëöÿ ‚’éŸ¬‡‡|iq¥h2³>bÉåYêà;ÏË&AÌy=2¤Œ…šÚr”hb/
+}zyGÉ¸`±‘ŒjÛ­«¥ÿ sÑmÿ bíÃ×UĞo¯4_9ßqâ%Šnu&8$\ÆPG"|ª6*¦Á‘Šºo±|PTCÀÒ7üÿ }ŠéBÿ Û·šô}v“øO·¤½³TûÅÚeÂSÏJøŸöêÿ ‚[øoÄçÀ¿üAiÒº¦³â[hÅßö:?UØò(1'
+NÍ’›â¥…ÃSu&íéÔ÷³n/OŒ¨ª[Eyú/êÈõ?_,b¶¯r×^2ø‹ãk¨í­Câ9µYÔ*/1ÚÄdÀDƒ Ég™ş}øûê?µí+¦Oâˆ~ƒít~¤ö÷ñ½íüÉ½îà²·éå¬™P_|¶Ü­´ÔzGÁOÿ ÁA|S¡Í üO½°°ğ¶—ŒZuÕ¬×:²–c,·3Ë#ªyò’¥=àl_›5õ§ìÕûxöX¶™ü?`×µÚí¸ÕoB½ä«×`` "p>U ôæ{:¸Ê¶œw¾ÿ ÖçÃÖúæ{Šö˜ˆşæñk^İ’=áïÃmá74Ïè‘ØéZ<"QØrYvfÜÌz’IïZ©(6py¨Ì;kÜtÔ*ØûÜ<#£dŒ/ˆŞµñïƒïô‹´ìM§"¼ûÄ³¤ş›¢”Öõ‹M[ÃÒ‡Óõ(¦ıìTª®1Ói*GpH5{âÇ+Ÿ†ş5Ò¬µë·V·ªXévÚ¢ÆñE%ÔëùÁJ€Î§*î+AñÕ¾µªê–oku§\iRì™/%7YFÙb	 ŸJI´i¡Áë_³æ¡â´jøÏÄ±¸°n\2ÛÏHĞ ©‚3…’kšğoÃïh~0ñí’Şë6×.¹Óná×!$‘}š]Ï¼ç'zåqĞ‚Aà×´Ëâ-ö¨z”iµ8Û4^_™¼{læ°ükñ3Kğß„/õA=•ÑÓ ‚ibûdHñG.ß)œ3 ˆÛåTs’*'R¢øQ68~Îâ_O×›ÄzÜ>0Òò°ëi.Û‡!—ÚªA? y÷£Qø7y«]i—Ú·‰uWXÒ&ZßHÊ‘N	è+ÑõJ×Lºò%»µi>ÛšJJ­ş’øÛ	P~V †ÁìŞÂ¨¶§orÒª8y º6RFŒÒ`»Ù<!O@æ¸êºïd4•ÎOâ?ÂÍ;â§ƒŸHÕD¥Tù±N¬D±ÉÁó× ŒƒëX:'ÃÛéÃNÖ>!ø§YÒÕfŞiS3¯÷e(’@rr°sÈ5è_j†şòÎ.-¤:„rËjé2´w/õ›\¹\óÏ‹eâÈg×<3jÂÑ×Ä­Îœ­ômX¡yC&Çmû¶6{¦à)År¥ˆ_
+:éõgá€z‡Ã+Ûèü1ão@ĞuÍÅÎ™„»}æLó2SÇ5^OÙîÍ´sHşĞ¾}+_¸7w6’6èÚsÆÓW*Š	ôk»ÕüNl5o¤6ëªYk3\Æf´¹†O(ÃØ%Â¬„°ÎT1Ú¬Ù˜µX'ŠêÅâ»±]NÙ…Üe®mYCyè¹ÜS9ÇzÂ_Z¹²öo©ç×À{ËıwN×m¼S®ÙxŸMƒì±jÑÎ|ö‡İ¿ 2”Œp)<mğ=ü{§Àúş½¬jšÅ¬‰-¾¨ÓùW®§*ÑË €r¸äJô‹{ˆ¯t¯¶E4Ù¾Ø7ùóÛfwùícúsT®¦Hìn®<È$i“D³!š%”hó½wämÜr1YÊX¥¸ÿ wÜóßü.Õ¾!xf]Å¾,ÖüQa·Gvêª„„Pÿ ´Ù>Mt­áénü1>Ÿ¨İÍ©5Ä>CÏ;eİq€:vãºúiH¦t’Òu·˜ÛÏäÜÇ)‚@) V%\gqô ;«—ZµùjnkJz£Îü=ğboêEÌ:î¦’øzÕì4öô{VÆmÀÇÜùG×Òµ|ààQuoi?öeÅÑ½ûºYÈÚd±*¥t:ş­†ô™ïn8‚İw9QÎ+#Oñ÷‡ÓÅº>‡©x‚ÛN×õ»$¾‚ÖâÒh­¶<^jrt¯o^3šÎ”±5® öP‹Õ™º'ÃÁáïëw¶·×PC¯ˆÚöÙ#¸hÉ1³õ5ƒ®~Ïöz¿ƒ.t»ûÙ4{‰Şí,÷*	ÛŸ1pİ×:×u6¢·>ŸV·ŠîãMµRÒÜÇní`ÙlmÇ9<UO	ëğ™jÖöÖ±ßMm7‡£ñ·XÉt!‰çxR!³şZ;$›A#*Ùù0×_Áp~Ï{˜Ğ<G¹ã_x‡O³ ÛÛİÏØéæ¿Ş“ó–éÆ*‡Äÿ „ºwÄûKqxf‚òÎEšÖòİÌwÎ¤dqó+ƒ]Bj"g8ák™”´vñG¾i ğ£“Òªêï£Mkì7öw:Lš›[\XJ%¶UœÃûĞqå©à‡n9ô²ŠÅT—5›·P¼Œæ›ÁÎ©¤=—ˆü]â?ÀÈb¿¼f÷˜Çf9=j•·ÂÙà±ğôk®êK7„È]|®ı9`"ñÓvÇ>µÜêZmÖ‘¤›ûë[Ë+,³ÜÛÉ>qŒ®F>µÒK¤jÖ÷¶Z²êŒlöR’ÛT¶mË}ÓÜqìj}¦*ZE2Ôiµ¹ÍøSÁw¹ÔÕ5K«‹=^üê·PH2²Ş0Úó~ñG¸'Šç<Sğ*=nÓY³¥í¦›¯]E{wka%"RóÎõ!H9È ñ]æ°óAàéõu³ÔŸfV¹[I<¥P¡·oÆÜm9ÎqÁçŠ­k«ÅsinÉ$¾mö›§j0Ÿ³´‹‹È÷Æ…€*­Ÿ”d|İ»Ö
+8ç.d˜Z­s™Ô>jš–¯«__x›XÔ.õÍ3ûş[‰şkëo˜„~1¹ºâ5‡ğãQĞ5]
+öj+sá½?û'M”Í½E°ãî`céë]æ¹aqáİ*;íFÊ÷O´™‚¤·VÏ
+»€n çÚ—RĞ¯ôÁÚtëû_4Ï·x·ƒÜnòëíYÕ­Œ‚æ“viÒ[3Í“àaOdÅ«ŞÃ¦Á«®½kn¬vZß/:»±î=«JÏÁ›ã½sşJKı^µÕ]œí(Æx~=Ï­v
+»j/ ÿ ÅËğ§ˆo¬m¯¥¸Ğ<I.‚ÑGÊÖŞãÌsÿ ?ü ¨¥‰ÅÖMS»·O"§BÜÌà¾'|$Óş&Y[­ÉÚêÎUšÖîÚCöÒ)]|ÊÀŒ‚Gj}÷…5ßèré¾(ñ‡‰|Udê"¿¼gD@É^Ãœ3e¹<ó]Æ™¥\ëš.„^ÆóNÔõ	¯î,ï#íf‘Ìñ3HX.ÅùCn|¸sR\x:ğj’ÙŸ²‰b³‰f»‰#k]ááËòÔNx®…Oh¦ˆ“¦úaÂÍvÎÿ Ãz™âÍ^ËTğ}²Øhó£ÚÚ*”û>ÃG‚>V£ŠÔøaâ;­]ñÎ©seâûÿ ˆ>3³M*ÿ R¸hLû&ö;ÕP«y»ò|¼ Ã&½İÚêÿ dqlØÿ ´|ß´Æ 6¤€'ówlòÉ<6i÷údö—SÃs%­ŠÙ[Gwq=ÕäP[Ã¬Dlev	‡l…9Ãã84,F>Ù=‰Q£Õ˜–ú<ˆ‹ÀUQŒg¦*Áƒiæ¶,4†MbÚàÅk¨hÚÕ®‚mn/ …§xÄˆ—åˆt
+:¹<QPE¥ÉwûªŒi’‹{Œc©m˜şö§¸¯*¶½;sG}N˜ºofqş&µÛ2‘Ş±ä‹®ÇTÒ–ú-§†ìŞ•ÏO­éº‚ïõûûcW¶†úM6×OÑà‰®®äÏ)’VT²¯ñO~WV~ÍicÎÄÆòĞÏtŞ*³Ú™8>Õ±à«ïüWÔïÃ—w¯h<6¾ H¯ÌV×zk”†kk¢~Ddß¸¸m¸Î9­H>ŞéšïÙîšÂ4ÈjOr÷‘TµÈs9o/Ë$ã!ºæ½Ğ«O§ÜrY3“A™ˆÂš§¨ésiï‰be÷Å{-·€¯.5©,cK7h¯Xıª ‚	xŠ`å¶”cÀ E6o >­cæ¼šqÿ CmDBnâ½¨àÏå–Şbÿ l cXÒ­ŠŒîàÅ*ksÅ¬´yu9vÄ5Zÿ Bº³ŸËh> f½2÷À÷~ğİÖ¿voªj6¹Š7òlv]°’Ö¶o;±óWsâ?‡i¾+»°ŠM:u°
+nn¦–bˆ±*™Ÿ
+ÌA:ñÓ×Tñ8¨şñGCáa±óŒÚ%Âmİ	ã¥uø-}­^G-ÂªZÉÖ½wş_öüš…«ÁiºL‹ÚÉ2DÖìË½A$ó/#‘SiV‹¦Ú¬1äFk‹šâI£|>[MKšGâÏSé¿è¥÷ <^%¯è>ÔÚÚê‰áˆùèkêïëö~'ø±qá[“öcı’5®È na·HÈè4Ãô¬Öğ>‡ñ6/E«yvÉáO,Å)qûé°­8 ÿ 
+	móéæ×¡“æXÊqŒä®ßÉnqæ™m:—åĞùXÛ`t?•BbÅz×ÅÏÙçQğ^—u©ZÃæÚXÆ'¼O1|ë(˜²I;ÑN:°«?:¶Ÿáßêş ´şËƒAÓ ¾>]ü/$3Ë,j‘\[©2B7g•AÇ¨Àûì1V<QñòÊĞv<ÿ ÊúTCô®ÇÆ<Gàí-ï/l#¶òEÚCqÓéæbBxÑ‹ÂX° :‚O)éğ;ZƒÅ~°ÔÒÑ5ïEá×=RÎacrÇt±K‰v¬ëHDLC³.ÅRÇëS©Üó%ÄMéqv%µƒİK±q5Ñø‡áN­£ë:5¬pÃ:x‡P}+J’è'KÙÒO(®ôvPwŒ|Äzô­ø\h¦v¿B%†Vj3q0Ê‘øÒÅã]:~æ¬ç†jüêÃ<àá£"Ë&Yº’{šİñEºßéä‚97‡/àñW´_[7“q­K Yäâ;Xâ¥šV>‹7Î+œ×ş2ü;Öí5‹iü_áı[F„]YË¯C
+Ùëñ‰60„ÄìÑÉ¸†Ù!å{pvù§^¥_i$z´°ïÙ©-‹¾´‚Ò1Ïß5ÓéWĞ˜ÆÖÂø³Á~-ğ7†/u][Mû¦š‰-ò´ñ´ú|o÷xUŒ«d`È«]¿ÂøU¯ÿ ´,l¢]>e‚÷ş&–Çû8Y|Iˆ‚ä<›T‚9ù—=U°sšİFSŒœy×Er›zÓÖx€ëúW5¤xWÅZ©­@¶6Ñÿ Â7t¶Z“]jVöËm3¨hĞ—¸#¹µ§¢è:¥Õõí´âÒÆm2ği÷Bşò+D†åƒ2Á¾FUi)!T’FByurú‘zğ¯SìÅš[«òÅK©”Üt¬#Ãş!Öuëë8á¶µ¸²¾:cÃw}³Iv6³ÆÇ™&$Bg!×ûÃ=Ÿ†<)¨jÚ º[	vÍ$VÏsw>Ha!Hƒ°Vcá?Ju!ªG£†…Z‘æhÆ·Ñ·#ÔÕø4GuP zÖ¿‡lŸÄ¾Óï¼¯°ùÚM¶§9½ºc&Œ0“ÌV("fİ°³GP½+bÛGk	µ[™l­¥Ñã‚[ç¸ºŠ²mşS33µŒl¤WJµ¶±Ü¨»jsK¤2¨ÍGq¦”=ë¦×tyô}NK[¨LÄpÈqÓ#ŒäU{‹Pğ`˜ô®GŠš|²ºüQn†®ÂåG5£k K7D?Z¿oàénGÜ"±*â5§	ôF>ß0Tc»on¶UØww÷¬xöİ™ ¯½a]6÷*p¨¢İŒñ&ÃCL ®_Uñ<šEç“6C©ç5>7YåDõ¯n8yr)ÇcÍx›nu¨àÓã‡5VÅàWÎA«ğ°éŞ¸«]3¶2æÆ=¾W¸ƒrÕù"#Vdùj)ÊîÂóg3®Z¶2=ëÊè_	Ü“ÅkøŸUÙ6ĞGy®oÄRwds_C†£ÍÇÏcçï6‹wšØé…«+Æ:S7‹E´#Ì;O½r:Gw·Ò¯øŠØ\Ùú:vÇNö<…‹š5ÛÇ)nwnÍ#üFW#æé^y{¨ı‘NsÏJÌUç¯ë]ôòªm^Ä¼Î¢ZÇgñ6‡%ÀüzÔq|FG¸zò9u"ü¬EFÚŒ±H¤9¢Y,Æ;­{õ‡Š£¹¾*-OÅ‰gC×i~,¹´ ùŒ~µ=ÏŒ¤‘6»u®oìNÈgµz'Ä‘s)ZÙğÿ ‰¿¶‰wqœf¼FKŸ´s¿ó5Ğø+ÄÇJ»ù=iWÉ³Ğè¡›óË•³Û­§.¢­ˆÏW¤øíç¹Úz}k®Òõ±s~•ò•ğ•)K•£êğ˜Ên)\Òˆm4ø²\{Õ8îVOºÙúP—^S“øWàÎ¿kèÍ»xğsW"V±-uhÏëJ;å0ÙÏ¡®
+Ğ—SHTRzÚZÚ´íõ®{KÔbıïÂº1ÖS×Ş¼¼EÖçm"ìfœSH8`j.­pÑØ°M0ÎÔO.Ñ÷³ô¨ìÕ©›Øº.Ğö£}QóÅ=/lZ[Í®¥£îµÁ»Ò'½ZƒÎ÷4õ$FmóN6V”ÈKŞôõ&È¥-¦óÓôª²iÛ«_bŸZ„…÷¤ªjKF-Æš#ëŠ«{¥GkqÒº/²ÇuŒjcáø®Á­¾±É©‹¢ŞÇšİªÊùÔClšì¼EàÈ£°–KuÃqŠâ¼1áİEu9Œåä›rîØ+Ô¡‹ŒátÌeBQÜ¶ÚÊŸÀš@FGâk¦‚İÓ§ZtÖyåı(xÉDævG7ıbŸçY—Ş:¬Çj…o\ô®ÜYƒØ–!·ûÛA©YŒÖ«q«=ÎwÃ¾m.Ï‰êO4ÍSIÆÀ?
+Ô×|qi£[°/Œw®6ÿ âîŸvDqÜF®Çï+L-]Wím¹Å‹©„ƒå™ÊxêY´ã&=ñ^Aâ}5õYUêzô?Š~;[ËÆ>äû×²ñieÎGL×èù4%İ£âs	Â¤š§±Î_²°Ü)—-æVe”<¬Ø,§¦J§4¡M}<6Ç‹È^ñLQåP²mj6mõ©Äô›±<rT“Íõüj²½ÿ Zq“x¤W´˜¯=4!zdƒæ©£`ÓØWç!òy­;In×Ïsµz€+kÁz]¦¥& 6x&ºK?è÷Måı¡A'ÔW™ŠÇ(şîHÚ•;‘h>>´²¸H-Óé„®çEÕ…Ñ RG8î+_†ZF”†TzÕÄÔ­¬!
+¯à`×ÍâcÒıÚgÒ`±>Å+3¸ƒRTsS¾¯	Qób¼âG ÈŸ>ÀÕï„aûæÄ²™Ë¡êk.¬õ'ŸxÜ¤Q5ğT5Ài_hp¹m½k^ÏÄi ¹à÷ô¬jeÓ§+”ó
+sFü—~kw¤dóøÖtz¼(~õlZ2NŠË†È¬¥E©ÑJº›²*ËbF8ı*1m[©¦½Ä*çj¤ËséYıbÑ‹jæ9CP*\óZ7Vò:Õ_³dãùĞ§s[¶˜†íVÖmËÅUKb=y«PÚHz+V.Q_”[$ŠsÇZ±¤cƒùSmté%•WcsZPxz~>Zã©:k©ÕJ-jW‚á›#šİ\ÕËL¿Âjİ¦… ™+šU©Ú×7 µ‹/ãZhVE5rbQÇ=ıªhì}kÎ­Q\qƒ%‚rW‘ŠW¸$q‘OH6ñ¢h8í\ÎKsMLûû’};W)â9/ÑÊzšèµ©
+FŞÃŠã/uÉ­$ ½^¶$”ÏÕÜO7ñí­Å’°+Nk™ğÏÃ‹Ÿ‰Z›Y[Èbm¹f«Òüskı¯¤¶AŞ9¥ı<$ÖŞ&åş(Áôá«ë¾½ì°R©>^j©ˆ´ö(ø[ö9‚Ïo™æÇ÷ˆ Õ‰_²Å£é8Ò¢N¤±;@Ü?
+úZ1Y>n½ê+Í
+)ãÀö¯—¥Å¸Uç”´>Š¿àİ;ÓÜøÅŸ/<2-½zŒV½´±H†UÂäs_Y|tğoØmK­ŸÚ]‰«Í5ÿ ƒGWğ¿›öi"8ÈÀé_¥à8è©ÕİŸ	‹É*B¥ ‹à/Å£â+qe“¸ÆB	?¼{äşUí6Vw &%JğÙXü	s,+…WûÎO5ô.—¯Ã¬c¿8â'Ë‰”éGCêòšNTYbËLÜ§rÓçÑGÁÁ­[H‡dÙOñ¯™úÜûgG	”hùÛöÉÒY¼3/!ÜôéÛë_/XEºÕCpÿ Ä¤Gé_¡~4ğŒ>"Òä·™7FÃ?¥|]ñóÁW~	ñlŠĞ‘}Æƒ_«pfqMá¾©QëÜüŸ?Ë*ª®tã¡ÆH™¥!waWtÏkÚìXtûƒè@ë[ÚÁm~şTgµG‚™Ş+ëñY®‚÷¦®yl²¬åfaÚøTÕ4Xï£³•a“8VoğıjÆ¯ğ·Vğîš—2[Jèùáy#şºúãÁ²>‚	"UÀÎÖAk¥»ø}e«ØùÄ¦>qÕğ•¸êQŸ*Lú:|0ù9™ğEŸ6©z°B¤ËıÃÁ­¯|2Õü5r]Y¿–Ë¸:ƒƒúWÑ^1ıš-ì5ô¾³Ş†<Pa«ÒßÂK©xu"»µI!V ÖØ®5å«ÓØpá­O†cğ–¥-—ŸööÅy®¯á¯ìó¯|M·/h#·ˆ¶İÏ÷¸ôà××öô«Í'ì³ZE:0L“áß‚í~ÚÉ§ÒnR:\xŞ;¯V“…5fÏW	ÃTÔùªsaû'i£ÃmlÑ!»=%(ëŒ×Î_>ju9<ÛY¥¶İş°1>p3õ$Wè¼ë°VşXxûK–ÒéG“:íluàä~G¼,«‹18ZÜÕİãÔîÌ¸rJ7Ã-OÎñl±·ãOó6ÿ …}%ñö=¶Ñ´–ºÒ26gp8ôâ¾o¼´—Ho³]FÑ]FpêİG¡¯×òŒ÷˜Óæ şGçSˆÃ|hˆµ&ê3µB÷h¯jçˆ¦É(Dy'UU-šCÒº_†š:j7èÒ}Ô<“\˜Êî'(˜WÎì\ğWƒæ¸»IY?İ?Ö½W´I4À§Œ.V½ñ-†‚Ş\MNÕ…â/‰­@3Ö¾]ªø™«£èpÎœ îÉ­4¸ ¹WÜ˜õÑi:ºHFìf¼¢_JœsRXxºæ	·d°=uWË*TVft+Óƒ»g¸Û\G´ğ}*A*HŞ¿…yM—Ä¡Ş=@®‡Oñ—›püzò«eu)«£Ó†cOtÎŞTQÅg¿×5ÉÍy7—l|ÇôÚøV×P¿‡3[<[q‚GŞ¯'İóLõ°“•eqË¥ÈÊ6©­OÌéÑGÔÖå’şPãoõ«Ø¼#¨üyU1íìz
+™‚š_¿Â£ºÑÌêë¡•7Rÿ f‰cïÅGÖe»4K±ÍEbğ8Î
+» `£?ZÕ]
+I…'Ò­YøRyù?JÂxÄ¾#¦¨öFJÓ«©Òü\ÉT¼Mğêí -i&Ã×µŒ1”Ü¬Í%N£è`I(‡­3vEax²şû@e”Ş=*Œ:h€/ƒìkÕÍsCcÉ–'–MH™XÔÑÁæv¬Í%ú‡C¸u$VÅ€ØFkš¢pv;¨78ó48íùÔsÃ¹xÅhËmœUkˆö/jÍM·aÕV0µ›m–Ö¹–‹2[ó®‡Ä×¾Lj7 ½r÷÷å``…YsÚ½ü>hêx¸Çî‰{¨Ae÷d%»âúô¶poröÏzâã’âçZÚU€«£Ô#ûn–©("@85İ,<co3ÂúÄÑm<pyıhÿ …€Ñ±\Ë5£:»· óYcU
+ÇşuéÓÊ©É\Éæua±ë~?YdÛ¿ó«|BHº¿ë^Bu7ß•cPÜŞÜçó¢Y57±+9®}Sû~ÿ Á\>~À¾$³Ğu[{ÿ ø¢êÜ]¾•bÁ$¶¶f
+³¹aŒg <ş_5şÍÿ ğq4>/İèš·ƒKÓ/u˜ °¹’ô²Ú4‹™I•åò3ÜWÆ·†£?íëñ½<­,ÖÆ‹´Öò¬D”b0öÇlôòÅıQø%ñÃO¦k7“jWÄÈ’¬X>üaP3d‘˜$1Íxl×ˆ—%'©û\zQæ©#ïOú¼SükñoÙu6I¨]ˆ%[÷U•Ü«åb1ŒîûëÁ=ëÕ®à±Ú×ìåğoHğG…t]#íV7péP^µÈ2‡*YÌ‘a@Bçfvy¯ ›Ä7ºªÍxò­ÅÔq³“uqe+ÿ !æ,8¯Ÿ[ösñÿ ÇŸ‰ÿ u
+Ía“ı§s¢È¬Æ7FUÜ¼àúõ®Êõ9Q„¡.‡ì¿ì©ñçEÿ ‚·şÌ÷¾ñ†«©Zê+ÿ ÄîM"_°[Ş1yÑ$0•6(b +œ+âOü±øcâO}Š6¸Óç»’{›ŸŞMrˆìªÅ¹ã vÏzùëÀ_ş$|/Õ´-"KDøCM-/Ùô»õ†F“ ‡‰I!°ªşôGü&²ÿ gk_iš÷ı%Sì»¢ÛäŒîÿ ´AÏS^=vê4z8jw¿SÅ!ı“uá¢Î°^iìgtdeFÙ»AÈ?/5Æ/€×Çá›¥iZmöÂÜ£M"  ¬Xôç?áUlşx§HğÌ6ÑjQBÿ iŒÌÌ6Æ`¯8ÅVı¨µè_thüö‹ûÛYŒ·ros E‹çÛë“Ó>µÉRŒÛJ×;!(¶Ù¥û|3ñ/ƒ?hM>çRµ‚x4×šE›xº\œä=«èŸ†r_\\_\ÜİI”…$™¾l¤`À¯‘?àß|qâÚ÷ş›MBÚÇşË³æİÇå t(€!b2Ç9Ş™¯®|!ã?Yğö¶-"û(],Æ²\\†yNB…àcŸÒ‡FwÕX˜IJ*kfWø]8ŸâŸ×å.ßøá§şÔZ{k7 ¸Ü4’ï19]ÀìôúWoñj×àıÈ×ï­înã´R«#-#¶ î8ëšá>$~ßxÚæm<+eµa7w,Å9êB¿)Qs!ÛFŒ¤ù–ÆÎ™.«¯hš§Ùçû3ÚÏäF¶ñm%D¥A'nK×ñë^Åû>ù>ğö«q«2iïqzÎ†ã÷FDÀîØŸ~şõñÎ»ûTxÎı¤û.¥k¥¤¬Y£Óms\©sÏ½pçˆµ]ùú…ıíüÌpÒ\NÒ¾=IbMw¹Z—³¦’2ÇÏÍ9}ÇŞ¾7ıº¼àÃ¦ÜkZa‚MÛ§àÈ1×fBõüy¬O~Ø¾ ñÿ ƒïtí;Å\] XŞ{Àr*ÁOojøÄ7q¦šUdUfûËß^Ç­s÷KÑóDùë´ƒXFçd²úmPüqøzÿ ÛFmÄŞŸû=d’êÊn£@?Ş99ÅvÚ?ƒ5=À:~˜±#Ïi§ÛÛâŞê"ªÉØçú
+øSR‚8°Áw µfj({ô†Úãd€•İ¸€lÛ“^ºÆVj×<<FQ†¤¹ÔØx5‹5µ„ı¢˜×8oa^ûAèÖZïŒu%¹´·¹Ø„ó&ˆ:!(T|ÇÓè1_úÇïhWyÖµå°ÁDÔ%Lc§½ëcş—ÅÚµÆŸ?‰µ§PŒÇäKqæ$ õ$¾pztëŸjå£g.c:²§RL÷_Ù¿öz7>¹¹‡NÒmín¥T\+åÛ)ä7<ó´uÇ±ğöËÆÈòbÌ‘^$×ÃhU¤RF b8ßoşÂ¾>Õüoğê]ZêK™ì5)-aœ±4b8Ê†>Ùõîk°ı¢<yqğÛÁ:¦µis%¬hmc”õ&5uRNÊä+v8 ŒW}_~:GrNçÄŸ´Åğçíâ+rbs$Oû¬7F	éÈê+Şÿ cMOY?4 uİaôów<_l“Ë•IämÎÀç>µı¬<ûIßE¢jöFËH¼¾»¿Öîã·]YXF Z Ê HÜÒwÀ®ßÇ?¼9áMÀ—_t/ÁšÆ©oj5İoL>MËò>Î¤åÎñÖlğG^kÊå{Ê²g¥xßö†ñO„|9ñšâÖXZ÷ÂôPØ4º5µv@FÒ§æÆp:{×OâÚGÄø…â{K]>Ö÷NÑ¼!‰ìÆââr™1“Œ…öéLø¥¤xF=Å°Kgi%ş¹§I¨^Û5ÃFš›C–È“$eqØ‚¾ø(‹­‘/î-4kR]2MPº‘ûe—ü²MŠ«¦q¸`ôìnëÑ‰ú[ğ³ö‹›Å¾/ğö“%¢Aı¹á•ñÎ­÷’~øÇZıtıŸn>×ğOÂÒo	4Ëv;‚¿¿foŒ_¼JŞÖbñ4:N©¦ipøNÒÒöM°Ş<ƒ~ØKÒ•?.üÍ~İ~Éóı<#îVM:5ÁôğãŠíÀi&?0åvåw="œ
+ÂÔ>#hz>»o¦İê¶6—÷hÏÎ¨òÆìsÆáùÔ£Ç:UÍÓÁôMmdFÉ½SÎ±¬ó89¦¢‡~µ^	Öxƒƒ¸Ò¬[p@öGñ—Á	½ğÍÖ©ãBÔôİ:'¸¸’ûMìDŠ2NÒ¬ONÀšùÀ~ñoí7ñ"ÿ Nğ—¡øğŞĞoµìì5½f6Æb(¦0Ê;”Kpµ÷}ÌBUÇN)#´DÇÈœtÂôí\8œ:ÒN_??™ãã2zX‰E½õI-~{yÿ ìøMuàÈ´h<)e§gÁ©Z£££‹Œ™tûÌG·5âmñöuø»“ãÿ Gñ³Á—8>$±ğâ]jÖq¨lÊ¨K²€IêÏŒ†$ì¯¸E¹”È­Á9Âç×çÒ³«–ÓvtıÖ¿­IÄdXyòÊŠäq¶Ê÷]š{˜Ş²Ò­ô[gÒí ·±™h–+%HaBàcò­ÿ ş½Oå¨è vÇ¥.Ğ;WZ‚KD{4©Æ•"´‘ì¤¹M¨*ÄŠj§;-}ÍúcûMéwŞĞnmm§º:W‰´FtÉäCy’\*šæ<Gà×ñWÆÅsc%Æ›âY[Û;E¾&–#rÄ6s‚¨G¸ö¯löGNj©;tèsœw¬%+óG­şİá¿é÷ŞñD§…¼57‡ç€Ø/ÙVqh-„¾˜1…;p¬yÔ`×3{á;¿ü$ñn…s¥kÅÙğßöe¥¦· Ãş›*¢€¿Ú1”Á•;FXñ–^‡ëÇ%Gãş}j”(ì>lçß ü«'ZQÖ%¨ÜùŞXæÔ~)øUÓ´cì6Ò†·§µÅ¿”ÚN¹m‘'š™Ïİ‘[vx0¯ ¨õ?ê‘Gà_x_UkBÎæØAùâ¼¹¶†æDbˆ¾R(ÇÍ°¶N+èYT N1Óß?Î¨KÓÇæ¹êâêô/ÙğïÂ–¾ñ'‡t7IÔ¥ğÍÓë·,÷:s[,İ¤kB"KEPÀ’T–bJó“ƒğ×@Oê>Ó¦Ğ5øEü_©_(K2ĞÍk{o"£Æà€6—Ø8ÏĞ÷6Ê„r0xíP<d’}ò~½3ùW4ñµP{çÏxbçáş»¤YÅ¥_[Xèş,Ö®Ú;kÜ¤7Z\BS  Èã>™¨4ï	]Åoğ®ài¶ú–à¹</s+@ŞtRÿ f}œ}Ï<ç¯¾3^ıvc/9tªïHõÉ5Êñµw.4ğÿ ˆn|w¦Åy&‘«i¾"´ğëhWz{xnÉ%iR™u)™íŸBƒ»GŠª5ï†:ıµÅŒ5û˜´ë;k(îôˆ,õí%âd/R2©p£i1æ6,vnÈİŸ}ß+‚2Û€:OĞ~B‰¡-“üG©õéşò2Í*ÉêiNŠ8O…'‹[µÖãíz¥ÕõØhï¯ü3‘~a
+3ÛÄB\É¨£ƒëŠÜñNŸy©è0i÷`¼‘1ûwygéZRFG‡ zu?Ôşu^w.kÏÅW•i{InuÂZ_&×ï~ê0ø€éÚÕÎÇ+Ÿb¶jÀãåÀäãÏ­q¼_g£Şè¶úoí5?‡PÂ÷Â^&²{½VÀˆğ`¶+ ‚NÆYU@ÇëòÇ…ç½PƒÃ60İ	’ÊÍ&Q´H!PÀuÆqšTs	S»”SlŠ”9Ï5øuñwÉĞüwo¨økC½ğ­Õ¶§k­XjW´†W`ĞEm46÷@Ëø îËòŒÈ·:…‹YN-ïäøOı†±ª¼J—Ë©ùËrwç+Ø.´—Ìû%·˜Ç%„c$ôëP¦ıŞL['vÁiÏ:›ÑE
+8T·<ÏXø‰%§‹/­uİ$ø&Ó]ğÍş“©k¨]İ$SJ`x¼ÂÛŒ+ˆ¤MÈ¤şôôÅ`¿ˆ­´Ï¦’¾*ş×{o†WÚÛ¢IŸuÚêqÈ‘/˜ªÇ+*–+=ñ^¿£ÛŞñ<Kşúçüõ?A†l¢Qm¡T_º¡FNß€ü…*YÔ¡^DÂÅìqwß´wÿ ‰õî©§ë×«â"ş[}¾ÒmnŞ	”ÜM¨iò)Š)0Xo¾] qYöş/Ò|/âhõh>!^ëVº†©}©´ímIcr‹4ŞlHĞÌÎÑÇå/lƒBMÊÌ0[X0à†zæ©ë^°»±{²@©(Ãa ãüÿ *™gÒ–ÑÃXãtR[ü'ñUßŠI]á¬pÜøst­qªyö“Gªlò:Å‰ıÑäàÉÓüao‡áøMëDÖ–I”©>[YHÆìCïwú×o¡xVÚŞ.gP­µ»Jw´.vÆ¤ıÕ8QÇ&­Ç¢Z#äÚÛúÿ «¿JÎ§?…COøCûÇiñ1>|Bñş©«ß_êú\6Ñuûx
+IpVØ\İ™¡LE2£¶+¯ğ—N¯kâ+}wÁz´:®±ı¥o…m©K3'9in§xásQ·^j6‰dÄ£EÇû#ÛüåIc¤[i©¶ÖG@ŠÊ±­Î¦Ñ”´0Tù”Š¾—ÄÚ7Ú­oõQÒÜ·”©wd2s>sßoN\ï‚t·ŸÂ^?Ğf»ñ6…qwãI5»y´İBK4šŞM6Öİ,l27Fço#€z×jNi“Ü÷õï^Lswk|¹á`Ï8ğŸÄ‰t/
+èZ‹ôßëZ]×†n¼9¬_4_İZ\ÿ hˆÔ°yâxÊ9ÉÂzœhø2?@Ğ­<#ik­\xnËÁ—šM¥åõ§”×’ÏÌˆñïr±ùQI?*ã ®©Àóïıïö¹Ï?4¿hØ0rr ëØWlø‡ãË4±ÏıŸNçœxÆòx7Áz&ªhú„&¡àK/Í|úzÄ:=å¥ôó§™i/Û¼R§ÌÇ”¸–î¿âÖ‡XÓàŠëÄ¶ğŒÚèğHşÓ¯4[ï.V‘ ¸ÒcE)ïqÇİvÜÜší²8û½=¹Ïóæ¬Å&å~S‘ìzV¿ë%{[•Ëé}ñMÓ<emñ+ÃúV‹ªèx‚ïL×ü15½#şĞ‚×Ê "3Èª’NF+×5ù/t-2æëDÿ „ZÖ ‡]×¬ØğêsÁœ„>MŠ ç®êæ<QáË_imc}Ii#uVÚwAõÏ9«ÚmŒ:] †+óó1bO©'©®VwV­	S’÷Ÿ_!¬Œ“‰_Â³ëú]Å§{¢êv ³BßÙ)ØË³Óœ`Œt®/Àş+³ø]u¯xWÅ¶úäEŞµ&· ëv6rêQÁçD‹5´Ñ¡Şø••”ó6qŸCÈ¦”®R1Œxï\s)Ó•Úºµ­ä9a ö9)%Ò5j°Ûh·Öö:·ƒNo®-ü¶Ô.MÌr‘4A™"RªB§'w·3áıKMÓü)á/WĞ®Œ–¾‡@³¼½Ñ†­igyëÉ$RYHÚ3ÆaµJz„¶è[pUÜH$ÎGâõÛOˆkE[•y.Æ?P¦r³ë0xşF;;][Q{iúkİ&šâÖy$%àŒù0©Än¨ƒ 
+§ğ»ÅV1iPÚh×Z×ü"óèwvIáX¤º†şK ¦y573ìûÕö$@d2nU Šëã˜	èW¡»ÿ :´/0†o”î=­hø›ÍÏerV™å¿mô_Ÿõ©.<'â
+`Ëf–â8MÂÀ†[±!W€ìoİ„Şpr£Šé<añÃÅZçŒ-&ÓõK]/âÕ¦¹g©x:^:ê8LXMk.NF¬€c.ÀãİŒW@œŸ½ŒÔ¾vz¶qÓ'¥ø›6¢µÔ)™:7ˆÄÿ Š­î­uGWÔ´Û»ÔmíÑÚ(,9òáE2®xUz¬Ù]x¯Ãş,šâÃTÑåÑgÚÏi¨ékrñ1òÈHØSÏ$Õï¶y}	¸¥H®9ük
+¹­z•=«Ü`—Âq¿musâÿ 6—Äw—¾Xt»…L¨¼†úˆÇ·1i~ ê·Ş<·½—FĞ¯ôáâ/êÑ¼7çÉÖo.¬æ‘d cgú0A×1ƒ^ƒm}½1“ƒÛ5,$nÏğ}ëL6uZŒ9#°Ö3ÖGâ­~Ëâ†£ã/øoCÖôßx‹Â—%Ö—¦ù0E,í	c-Æò'	åM‹Î‡šâüy«é×ºßÄ¯xÃŞ+_xÿ E³/¦^X-c¹¶»áã–ãÌ&RÁYQ•0Ëb½õnĞ»=3Å<…xÈÂá€Vu ?JôpüUZœ¹œU»˜¼±;8;.ühı¡ôoéÿ 5
+Ã¨xÈ["ÃÁú~‡ªØªÌ’L'Ôü·{‰.bendœŠ£ãO¾ñBø{\1ê6Ö´oè¾#mbOÃ¤ë6¶·k$‰tÑöp4P2 üuğËÅÑîÒó–UÉ5ÊŸÙ†ÂI74÷½@ôô8Ã(§[İ>k€Æ/‡©Â|
+Ô#ø{¡|H¿µ±½¼ğ¦“­{ÀzÍÅŸÙCjwÖóÙİÛ„|†ò—lû;Z"N3ÃißüAá]BôAáó …íå²ÕôÄ¿¶efFªÄaÆÒÿ m½k¹ñ?ìšşµšóK¹á$s4¼÷Î2@éü+ÿ |Jó+¥hä(T£)åHé_K€ÇPÅ¥*.çÍfQÄÂJsVqüF\üNÕ>üfğçÄ8ô¯íxôùåÔ4›-şÕgs°OQ‚!e.ƒ#ˆ2 Øñï‹¾Şü>ñ,ÿ „§ÅšÕİ™M&ÏSÒgÒSH“rÈ$–rÿ ¾—åV0Pääœc0ÜFyÁÏ5b,±É9 c5ì.ÇÂ¥(ò¤×•Í‹¼ã«O‹^9ğªø¢_|Qğ¤ÚÖ‹¨iF´çXä”Ëqæœ¨B±˜—€q¸f©ühñÖ™ãcö–š„íñRßL“LY-NËƒkqq/ï3Â•FM¹ôéUæ‹œtğÖ¤¶Â¢®8L ;tÇä?!Z{$ÑÛu·±ÙøÓYğ?Çï‚?F¹{®hš&·â?éğ\E£=ä°]Aáøâ`öáÕ°2í9Æãèj¿‹h?	øÏÄ3’çEÔtbÿ ^³»ÒuÏCâ‰/4Ûk{hÖ(çsoéx¥o2EÛûÑóqÆÏáë=>şê{8ü±¨lk€82ç8ÉÅYÑcK}N< 2Ù8ã&ŸÕ Ö§\sÚÎ+W¹ì¾øÕ¥x‡ã‡‰5øIâĞüCâK}péz·†"Õô½Y"ó lÖ7€£)“Ìòñ¶21[>ñV—¥İ›;Í7_şÆµ¹Õ.¿áÔôXõSpe*Ú~ ¥d¶É_–}¸Ï/ø7igcd¦	L‡€ûº¯®ŞéšCÍ×<¦¾0ÇTwMl±Âc%R’¹ç>ñE‹ø(xcÄº&²Ú.µàJ{Û}9¯†¡c‘È³B¥w)2¤cî9>£¢ZøƒÁ8ğ¹Òµk1¼áıK–ş1ç_.œ·»l
+åî…'¨ÏZíÊ Û9ãë×ó©Ôùª;œW/×*nıªdşÕ·¼ 9K¤’ÛH²´•gŒ«‰b·D|çı¥5¬€àãô¬ëÜzšÓ³™†,ûµäbªóK[•
+wfÎ‰:¢àŒÖõ¤È€qúW1e Åj[\ç×“ˆWz°‰¼&Ÿ/Ä\ò3øT³îÇZÓ¶ˆMŒ~µÁ7ÊÍÔÑìy'Æ¿„ëâ’Ú![I :åôO‚÷6F3rÀ²Œğ3_B^é¡Ê›×Ö¹5Ò¯#Ö6ÉuÉôÅ{˜|ö¥:Æ'-|¦\Ñ9È¼(öºzª: ¶3At2§µéÑèöò`çÅR¼ğoŸ.áÒ²†cÏñUc‰™Lh	úÖF­x±±UôíÚ»]{Á³Ám¸a€=}+Ïu€mnÚ7¯OR3©¡Á‹¦áyÿ n¤±İyç5F×Z7qaˆ\úš½ãùQc›qÇ=ëÎ.5ÆN"oÎ¿AÀQöĞø,N.^Ñ£½µ¼K[­ÌÊ±¨|G¨Ä‘ók‘k†Òõ—–÷÷·Ğg­Kâ=TßZ¨îÆ»#¨ê#‚US+ø‚ınîqEşu˜™Í>•sc^²J1±ÇRzŠöÔŠwu­;Y"·¶ í'½dß·™9+ÓÚ‹˜±ë)ZRÆ«‰i­‰ö¥äf5*³œÇÒªÇ.ßZ–ö‘Éüë2ã.Ws«ğ¦¢iwlƒƒšô][Ô/™Œ×ŒÛê_cpŞµ½¢xVU;»ò+çñøhœ’=|.c(=Ol†Xtø÷y™ö°õÈo
+£Ş°dñÅ¬6ÿ +“'LzVDóK¬K½_gü¯
+†_­æzrÍ›µœx®X›œ×ià½yux±Ÿœ
+ó½"ÜßìÜ8Üt>ÒgÑo‰!{`õ®\~•¹;(æSŠ=9-E¥©•˜qÏÖ Ñ¾&CÏ—•æ¾(ø•y§†·Yàgµsv>*¡&ÒÃ¾Úóèä*¬´ùÔs–›>´ñ¥¹~sÛ4·ãIĞãÙÍx–ñ4À6Së]§‡¼aceŞ|gÔ×—‰É}èî†uİ¤´¨İùëZKr%·?Ş5ÏéšÍ­ú†@ÀôÅjG'ÉÁúò%I­Ñë,l\®Y¸¹ò!fô¬üVí&VŒü[%„%!I_ûß-s¾ÔoukÇ-Ú u®ÊX4©óÈâ¯Š©}AÓõ¹ö+Ö¦şÛ—ûµWO?iF9ŸzºÚvTc5ÀÒ;(Éò¦ÇZßÉtÜÊ´!·¯áQiÚX†1êzšµ`Ú:T®?iÇZŠdÅK´Ôr‚fttn0Â¯D~AU \F=jUÎ:ÖUWè>dŞ¿Î³ïàò†@ãéZ©úŠîÏÍ„Œ~b•7m[Rpº<ËÅ¾+ûàŠ‡ñ\·Œ>7\xL''ï^•ªü/¶Õ/¼ò
+·lv5çÿ gy<I«Ç'˜Ëœ°‡ü+ê²üNÖ¨¶<Yàëøoâ†¥­éêë'µtLº†¥{…|‚º/øÏNÒ#£|sµ &¶#Ğ‘W
+zW'F5²‚:pøy_Ş<ÇÆ^›[€ªDÙ"¼ÚïöwÕ^üJ‘¸@säWÓ±é §ò«còá[a¸‚µòÁbò:U¥ÌÏšôÏÙÊÿ U¸*ãiîXÿ õ«VÛö|èÓÒw1l`
+÷é NÀ
+«sgçÀP®sÅiş²b$õ0©“aıŸ"ZŸ.xïáÄ‘x`Iib±IÉcå…'ôú×^Îæ 'O*tb¬=1_xëMgGkPDD”íï^â/Ø²]KSyÓPù\çy'ò¯¬È8£M¸âecç1ü=U®jHùİ'Ş(„œu®£âÁ}KáÎ¬âei­ÿ …zW+o&îªÃê+ôXª8ˆ*”]Ññp“¥7ßR(É¨±Š•Nhdİ‹Y™‡Ò§]-€5½ó[jiuweÆÚÊnKb¡n¥½"èÙ]ĞkA.ÊEo3æ'±¬1rI©‚FyÇ½a*wÕ•©Jk¦EÁ“¯bj©¨²±7ãÒ±ãg­wÉqŞ¥PŠÙñÜéd” àš¿t…Ü9Åd	NFAõ«¶ºÁóc¦jåOMı­Î—ÃQù6ŒÏòî<{Ö´WJ‡Çç\=×ˆ%Â€>QĞf•5ù¨ıkÎ
+m¹3®;’)#Ğ"»Êıíßv k÷Q±¶ç¸®á&­m{âDú5t,8'zúgFğµ­²,–Öñ¢ú*ü«âsÜK ıš>Ë%¥R»¼Gi^[k`»y#–ÇZ–Ç'ÿ ªµ`Äkóœr2¶+â¾·Q;ŸsK	ÆÓ9;¿«ÊH\ÖtŞU“î`úâ½#‰ÇJdšz3ç¼3Åj)a’Øà ğŸ—(-óLUûm Dßwô®¼i±·ÿ ª¢»±/ô¢xéËBU¦^›£ÆüÜÖ¤Jx¨`cT¦M¢¹Üå-ÁEl>(3Ÿ»K$;=)‘Ëõ¢IsëQfiÈ’¸ÜQŠjŸš§(u©ÊÆ‘²!Jî§²í¨°*¥+½o0[é\‡öjÜ_«ĞbºŞí8õ5”·HşÕîaSöHùükıáƒâ(<«’K«ÖM'Uy
+p+¢³±Óõów'FµF–Ê—Í…À0+zµy©{>†téİÜë´ß³Ä‡>µ¢—Á†k–²¸ZĞİ§—ø¯µĞöèÕŠ™KÅ¶‘ŞLO»ØÊHQA³¦¨¼aâÅS•QÆ°¢ñvçùW«†£USHáÄªr•ÈüGáh÷·@¹ç b·|Ù­¹ÀªÖú¨¹HwJ“ì“îµmŠs.YngJ”cğÖŸ8ÈÍj„Ê×=¥İn
+]£‚£=+æjÃ”ú¼×³³!–Ã§^µäß~ÿ Â{=¶ÑòÆÅ˜Œ=ëØäPİúU²¬¿<*­	óÓ9ñ¸*U6Gàï‡vşÒ!`ÎÕä:Ö¡£"Ú0H#Ví…·-ö“RMh
+ık¢xÊµ'Í&p,®”uGŸÁc$ÓãÀ àÚºıÙí­vÈ9üê	ô•µ»ó‚ıqVíœóEJ’–áYò¡'‰dL2æ«ÜFÌ›Gİî=kN8UÖ«Éo·¥e}NŸfŒ™DĞcjäP‘HOB?¼à9¥}¨Şµw†—}à
+³ÇÊ*8JZp€Öo]Ñ‡|±ê!2àŒ«z×Ïÿ ´wÀ!¯¬Ú†Ÿeİ¨ÜJ ¯¡1“I5¶ôÃ†àç½z^eSUU¢yÆUõ½ÎxoPğ½ÀŠæÔ«¸Ïİ&³#VN]HÏ­}íãïƒZo-NødÆµæ“~Ä¶Z„,¯w"±äµúfğò¥|FŒø<WN.ÔÖ§Ëyü?ZŸHñ<º$rG JyÇ¶Æ½çÆÿ °ÕÍ•æéW†Y—$£½şy¯ Öü1wá­^kKåòf¶ÙÃn+éòìëVƒ»>nYV&„Ügq|×§q-{ÔQÜ²¶2MEå¿yúUˆàÆ	ëŞ½•µHáIAò—æLâ’NimÍWSc>{¡w˜ÏÍV¢Õ$|~5Ä{Ğcõ¨-O—/¯Ö°²{›aîçc¾ø{{#jĞù)—x×Òº.ª³xv/8~ùG$w¯ø#efãÍ.<ÒÜç°¯aEh#À?)éŠüÏˆ½úÜ§è™Cµ;3Q/DŒqšKÁYb÷É<šE”³u¯4-¹ì î5j4+Yvï”ûÙ>•©lî!bv5d¢µ:)GSSJ—g^krÂuÀ¬9cÀ
+rkJÎp¤s^N'Şw=ltÌV1Qœ¤ªÛ—‚«ZË3ZÖ’)ßÖ¼š×OCuçñOÀëã“ÊÄ‰§¿şªò=;àí¬Ù‘SËy?á_M\ÚyÑşÈëºeÜWƒš3ÔckÕÁçiÃÙßCÎÄå
+Ræ‰Çh¾m"ÃjÇƒŞ‘tù£—”?Jïôı7Ï‡÷ÀƒÚ‹¯ƒ”'ó­¿µ\µ‘½„yYÂ¼r"eŸ©İ¨í]Æ±ài^ßåb~‡Âø“M:Z`îëÎ{W^	ÔÜÇEÆ78oLÛ# ô®FËZóåÚØ•×xÒæ²'G¼—S×~ÉzÂ¸{WèfÎéğY¦"Tçtv±Ê±Ï»#q©uà,™·=ëÎ£×fy²Îß@zUûl#Ö½
+˜)»#Å–-Íj'‰õ-¿Ê~vã=ëŸ‹<u©%ÉDKŠö©BÑ±Í)ÜywmRßJx:ê@­-CŸ3’zU]bôÜ] U1I;Ë”ƒÓÿ áÁMÿ Ekÿ -şë¯;ø§ÿ ÈIñ+Ä¶ºˆøälZÊ8’ÿ „7Ì1”mÅûròN;qŠ(¯‹¡”a(Ëšœ,ı_ùŸ¼UÌ1cÉRW^ˆõ¿øq‘kÿ ´·Å9L¾b>F‡2ƒ‚¤äÜÛyíÏO\Ÿƒ¿ğ@Ù~ØëÃñ~i¿¶õ»½aŒ>¼ö#ÇÚ›;@wôQ^‡$os’rsV‘×ÛÁuØù¿ã—v9ÿ „dä~wd~•`ÿ ÁÙ©ø’ÄÇ@ÿ îš(¬¾­KùKö³îW?ğEÈÏüÔDÿ Âwÿ ºj#ÿ TÁBàäcÃ½şÑEV§Ø~Ú}ÊsÁ>ÔÌ&ø™‰¸²¯ü#?pûv}(ø!Ü2G°üHŒ¦1´øhcòûO°ü¨¢œ¨S–­­5³oø!µ­Ü>\ÿ "¸Lƒ¶O†:ÜÕ;ÿ ø w‡µ%ı÷Œ4ç~Î|.¹ù3ET£Ø¿­UşbÏüİá[°<ÏØœtÇ†€ÿ Ûš¯'ü»á'éãEÈ ÿ Å69şŞh¢ŸÕ)v­Öşb+/ø7_Ãm¬pÛxê+x¢9Q†Ôõ&ä’=«+Ä¿ğmW„|OwçËã÷‰ùùbğøÑVàE}V—`úİoæg?¬Á­ÕcoÄİBÚHŸr<ZĞÿ ¤ò+Ôÿ àÑ/ŞÍ±|iñB6¡şÀGô ÜsE_W¦º,EI|LÃ½ÿ ƒ<ô‹™QÓö‚Ö¢)ÔÂ%Áëõ¬û¯ø3	§VOÚ6ı1…Cà„`9'Ÿôî{~TQOØC±—3=Çömÿ ƒo%ıŸ~Şx}¾6Ë¬}ªúKÑp<$-ÊîU]…~ØùÆŞ¹zV¯Æÿ ø7¾1øïG$Ód¸6íÉğšNĞ4.èuÙëé×QWÉ^NƒS’w<VÃş7×tg¿k/ÚrXN­$r_—ø~öÑÊ$Ÿñ0B:WK¥ÿ Á°ş-ƒÅPë·ÿ ´õÎ¯¬ÀØæïÀk'•xÒ6Ôj8ÂñéEŸÕéÚÖ´‘İ~Ğ_ğnÇÇ*Ì7Æ“¢j–^dkyiáG"XJ¼NŸoÏ9<÷¼4Á°^\¨¾ı¡®'´èñEà‘ìÿ o8?ğE¾­K°:’{³Õ¾ÿ Á±šgÃïiZó|T²¾ºÑ•mí‘¼V8á òß&,I2cè à¸şşÌ5ø%ğLğ-—ôP4u0Ú_Ûxaâh¡ç	±ï$“»>œQEThÂ.ñBs“Üòûßø%uö©ãS¯Ş|K¸¿ÔnËx÷z;KöÉ_©oôˆ¸Ç­zÇÃÙGPğ-û\Ïâ¨/¤w,ŞV-ü¬(¢µ°›¹êºF&˜›ZçÍÿ €cúšÑ=”QJÈ.…»ãéIåï(¢ÈAåïA?ŠŠ(²Æı›ı¯Ò³µúQECæb}ÿ ô¨ßKßüøíQÊƒ‘K¡y£ıf?à5ğÀòÛóOş½T:0{ æc…Iÿ —üsÿ ¯Q¿ƒKÿ ËÏşCÿ ëÑECÃS{¡ª’[¿‹øúÇı²ÿ ëÔOğ÷zÿ Ççãåõè¢¥àè½×æW¶Ÿrøe¼ÿ ÇïşAÿ ìª6øUŸùÿ Èı•T<¼?oS¹|!ÿ /ÿ ùÿ ²¨ÛàŞæ#ÿ ’ÿ ı•Tÿ fá¿—ñæŞ§r&ø'»şb_ù-ÿ ÙSànæ)ÿ ’ßıTdá?—ñæ?¬ÔîBß ·Ì[ÿ %û:¿g ßóÿ É_şÎŠ*±ğoì~/üÇõª½Èäı7ÿ Ì_ÿ %?û:ŒşÍßõÇıºötQSı‰‚şOÅÿ ˜ş¹[¿ä$ÿ ³Wøcôçÿ ÙÔGöbãşCù'ÿ ÙÑE/ì,ò~/üÇõÚİÿ !û.n?òÿ É/şÙMÿ †XçşC¿ù%ÿ Û(¢—öù?şaõÚİÿ "9e/3şcØÿ ·şÙQËû%™GüŒù#ÿ Û(¢§ı^Ëÿ çßã/ó®ÖïùÃ üßò0ÿ ä‡ÿ l¥ÿ †Cÿ ©‡ÿ $?ûeT¾Ëôÿ ˜}v·È?á‘?êaÿ ÉşÙHd/ú˜±ÿ nı²Š)«™wüûüeşe}~¿ó~Oødÿ CşHöÊiıXÿ ÌÉÿ ’ı¶Š(ÿ Vòßù÷øËüÇı£ˆşoÁ‘ü1¯ıLŸùOÿ í´ØÓ?ó1ÿ å?ÿ ¶QEêŞ[ÿ >ÿ ˜hb?›ğ_äğÆŸõ1ÿ å?ÿ ¶S‡ìsù˜ÿ òCÿ ¶QE/õk-ÿ ŸŒ¿Ì?´qÍø/òß±öïù˜¿òCÿ ¶R¯ì‚TÈÅÿ ’ı²Š*_åş]äÒÿ 1ÿ ib›ğ_ä/ü2ıL?ù!ÿ Û(ÿ †Bÿ ©‡ÿ $?ûeRÿ U²¿ùõÿ “KüÅı£ˆşoÁû –ò1ä‡ÿ l¦ŸØğŸù˜ÿ òCÿ ¶QEê¶Wÿ >¿òi˜aˆ{Ëğ_äFß±¶OüŒùOÿ í´¿ğÆäù?òŸÿ Ûh¢õ[+ÿ Ÿ_ù4¿Ì_^¯üß‚Ÿ±áOù˜ÿ òCÿ ¶RØüù˜óÿ nı²Š(ÿ U²¿ùõÿ “KüÃëÕÿ ›ò'ìx_şf<Ü?ÿ ¶P¿±ÙşF?ü§ÿ öÊ(ªÿ VrÏù÷øËüÉúånÿ ‘f?Ù,§üÌ?ù#ÿ Û*tı–
+ÿ Ì{ÿ $¿ûeRÿ V2Çÿ .¿òi˜ş»[¿äH¿²ñ_ùÿ ä—ÿ l§¯ìÊWşcù'ÿ Û(¢õ_,ÿ Ÿ_ù4¿ÌOYîÇÙ§óÿ É?şÎœ¿³fßùŒçşÜÿ û:(¥ş«eóëÿ &—ù‡Öê÷ü…?³nå#ûgƒÔ}ƒÿ ×–xßş	‘§x¶ôÏ‰ŞÂFåŠéÛòïè¢ŠëÂd¸<,¹èG•úËüÎLD#]Zª¹‚?à”{‡ÏãÅ?MûqH?à”ùÿ ò‰ÿ İQ^ÄjJ:&yRÈ°2wtÿ şcş	8]¿äÿ Êÿ tT©ÿ ¤Ø?ä|ü±?û¢Š+O¬TîGú»—ÿ Ï¿Æ_æ+Á)w.?á=ÿ Ê'ÿ tTqÿ Á'v>ïøO›#¦4Lcÿ &(¢¬Õµ®5ÃÙzwTÿ ™Õøş	ã7ƒ&g5æìÿ Ÿ/ù×hÿ ²VôÇü$÷ûÿ l¢Šójà(T—4ã¯«;éà¨ÓV‚üÊ’şÆÆFÏü$˜ÿ ¸~ö¥Y¶ı‘„m> -ïöíJ(¨şÍÃZÜ¿‹ÿ 3eFd_Ò?eØtÉ·6®eö6˜ÿ ÙëRo€Ê¸şÑ#éoÿ ÙQEa,“'yCñæZŠ[Çìã¶MÃYü>Éÿ ÙÔñ~ÏŞ^?âoŸûuÿ ìè¢¥äX¼?şe&ÖÅ¸¾yDÄÏ§ı;ÿ öUzßáO?ãÿ ?öÃÿ ²¢ŠÍğæ\÷§øËüÊU$¶'ÿ …oÇü~ÿ äşÊ›qğÏí8ÍçNòû*(¨\3–­©ş2ÿ 2ş±S¹]~…9ûyÿ ¿?ı•J¿Bøıÿ È?ı•Sÿ V²ßù÷øËüÅíçÜGøTqöŞ;şç¯ş=\—‹e;dÕşÊì-7ãÿ Q]rL)sS…Ÿ«ÿ 3*Ÿ¼V™ç!ÿ ‚pÜø‚R_ÇeTÿ ö>ö½cÃ«qÿ 3ßşQ?û¢Š+Ú§^tÕ¡¡äK!ÀÉİÃñæ'ü:¯œÿ ÂyÏıû}*ÿ Á+¶ƒÿ ç_ú‚ÿ öú(­>¹[¿äCáÜ½ÿ Ë¿Æ_æ/ü:»ş§¿ü¢ÿ öú?áÕßõ=ÿ åÿ ·ÑE[«ßò%ğŞ\÷§øËüÇø%¡ó=ÿ åÿ ·Òø%æzÿ Ê/ÿ o¢Š>·W¿äêŞ[ÿ >ÿ ˜Ÿğêñÿ CÈÿ Á'ÿ o£ş^?èyø$ÿ íôQOëµ»şBÿ V²ßù÷øËüÄ?ğJòGüŸùEÿ îŠQÿ ± ÿ È÷ÿ ”Oşè¢Š_\­ßòõk-ÿ ŸŒ¿Ìyÿ ‚[dsã¯ü¢ÿ öú–×ş	z-¤İÿ 	¾ïoìlíz(©úÍ]®RáÌ¹mOñ—ù—ÇüaCgşü¤öêWÿ ‚nnxÑ‡ıÂ¿ûuV.MêÊÿ Wòõÿ .ÿ ™gBÿ ‚w>‰{æÿ ÂhÒq¿ÙXÿ ÚÕÒ7ìi9ˆ/ü%Cÿ ÙŸı¶Š+P§)sIjj²\VPü_ùœÕçü¾{ûÃ,6Î‡û#§şG©í¿àŸgP?á/ÏıÂ¿ûuV–V±?Øxß“ñæHßğOİßó6å/ÿ ·SŸö&£ÅÄzìÎŸùŠ*=”;ûüŸ‹ÿ 3oÃŸ±¼¾P?á(óqÿ PìíS[°şÍ×0#Ä?‡Ø¿ûeW%L¯Sâ‡ævGF*É~,¾ß EÌ[n5D›¶~Éƒÿ ¡Ôp~ÎĞÚgÊÔBg®-zÿ ãôQX,¶‡ã/ó5ö0ìYƒàJÀä%ÿ ’ßı•Xp?ä#ÿ ’ÿ ı•T¼ƒ ÷§øËüÊåKbTøE°ø˜tÿ ¦ı•;ş.?æ ïÇÿ eEêæ]ÿ >ÿ ™BÂ¤ÿ ¨‡ş@ÿ ì©áïùˆäşÊŠ(ÿ Wrïù÷øËüÊRhzü(Ûÿ /ßùÿ ²§/ÂÌË÷ş@ÿ ì¨¢“á¼¹ïOñ—ù”ªÍlÉSá®Ãÿ ¿ùÿ ²§‡@øûÿ È_ız(©ÿ Vrßù÷øËüÍ>·VÖ¸ÏøV¿ôùÿ û*ŠãáRÜ/7¼úù?ı•Qş¬å«jù4¿Ì—^£İ‘Çğ—ËşĞéÿ L?û*™>ÿ —ßüƒÿ ÙQE?õk-ßÙş2ÿ 1{iïqßğ¬‡üşäş½6O†ÇüãşØÿ öTQOı[Ë¿çßã/ó«7»"ÿ …NIÿ ‡ş@ÿ ì©ãáXòıÿ û*(£ıZËçßã/ó%I¡‡á"‘ÿ ß‘ÿ ÙU{ßƒ-uUÕ<³ØıŸ8ÿ Ç¨¢šáÌ¹Ë¿Æ_æ›’³9göAÄW¯uß=0B¯Ø~éúù•çş&ÿ ‚dZkš‡ŸoâÓgê¿Ù[óÿ ‘…W­†¡?ğtù³Ë«”`ê;Îù¿ó3ü·?ó=åÿ ·Òø%næ{ÿ Ê/ÿ o¢Šîúİnÿ ‘Ëş­å¿óïñ—ù’ø%?æzÿ Ê/ÿ o¥oø%¶æyÿ Ê/ÿ o¢Š>·Uõü…ş­e¿óïñ—ù‡ü:Ûó=åÿ ·Òÿ Ã®êyÿ Ê/ÿ o¢Š_Z«Ü?Õ¬·ş}ş2ÿ 1Ãş	r?èy?ø&ÿ íôïøuèÿ ¡Üà—ÿ ·ÑEZ«ÜêŞ[ÿ >ÿ ˜×ÿ ‚]îÿ ™ã÷ÿ íô'üïgüÏÿ ¸7ÿ o¢Š>µW¸«YoüûüeşcÛş	€şgqÿ ‚oşßIÿ ¾çşGü£öú(¤ñU^ì?Õ¼·ş}ş2ÿ 2ş‡ÿ ÛmQI×Æ¡öœ•:>3ÿ ‘ëÖ´š:&¾.Tvû_ı©Eçbğ41?Çÿ ÈïÃåØzÂ¾oüË—¿ğÿ ÈP)1kÿ ÙÕx¾OÈk#ş½?û:(¯?ı^ËÒ·³üeşgo‘rƒmçSİÿ nøÿ ÙªuøOùˆäşÊŠ)«™sÿ —Œ¿Ì®fá7ı?ãşØöTÙ>oòÿ Èı•Sÿ Wrÿ ù÷øËüÇí$Eÿ 
+góÿ ÉşÊšÿ ÷ÿ ÌOÿ %ÿ û*(§ş¯à?çßã/ó3~mÿ ˜—şKÿ öT¿ğ¦sÿ 1ü—ÿ ì¨¢õÿ >ÿ ˜ùäÆ¿Á]ãşBXÿ ·şÊ™Á#gûS?öíÿ ÙQEêş_ÿ >ÿ ™<Í’ŸƒDù	ä¿ÿ eU®¾¼ë…ÕöÛ®öz(£ı^Ë×ü»ü_ùˆÃÔ¿eÉµÏˆ¶ÿ Ûö¥g\şÇ×ÀÈ<U·=ÿ ³ºäZ(®Êyv–1ÓæsO	JNò_‹,xöImïøŒÜù±Ûÿ µiÉû5–'ŞÜÿ ÓŸÿ gEÊ°²|Îú¿ó)a©­—æ6?Ù¦X¤Êëÿ ‡Øºÿ äJ|¿³„Ò¦?·ñÿ n_ı²Š*²0ŸÉø¿ó«Síù˜÷Ÿ²^Ë¸øß`ÿ í”ÕıJŸùÿ òŸÿ Û(¢¶Y~+(şaõj}‹V¿²s[ÌÃ»şÜûe]OÙœ¨ÿ ßşIÿ ötQYË*ÂËxş/üËö0]+?€íh kîÇı:ã?øıiÁğ©¡ˆ/ö†qßÈÿ ì¨¢¹¥ÃÙ|¾*Œ¿ÌŞ%…’Â±8ÿ ÿ üƒÿ ÙTMğ£xÿ ‡ş@ÿ ì¨¢£ı[Ë¿çßã/ó)×¨÷aÂ,ÿ È@Ÿûaÿ ÙT²|02&>ß'ÿ ²¢Šêæ]ÿ >ÿ ˜Y¾¥{„Fsÿ !Û¿ÿ eNO„ìƒşB+ÿ €ßı•Pøs.{Óüeşd]O…%?æ!ÿ ?û*Sğ«#ş?¿òÿ eE«¹wüûüeşe{I7ÁìôÔqÿ l?û*gü)ƒ»?Úù/ÿ ÙQE?õw/ÿ ŸŒ¿Ì\òz'Áı£şB?ùÿ ²©£øU³ş_óÿ lû*(¥ş®eßóïñ—ùT’ØQğ³Ÿøşÿ È?ı•+|.Ü?ãûÿ  ÿ öTQGú¹—Ï¿Æ_æW·Ÿr3ğŸ'ş?ÿ (?û*wü*Ÿú~ÿ Èı•Tÿ «YoüûüeşdûI=Do„û¿åÿ ÿ  öUæ_¿`#âº³K«5Çe[=ûyûãÒŠ+§“`ğÓç¡Ÿø¥şfhÂªå¨®yÚÿ Á(¼¬„ñöĞOı ûàE(ÿ ‚RqÏò‰ÿ İQ^ü1ÕãU-|3–ÉŞT¿˜Óÿ ¡ËÈıÿ ”Oşè§/üoüÏ¿ùDÿ îŠ(ªşĞÄ7àˆÿ U²¿ùõÿ “KüÉü«#şGÏü¢÷EDà”;ü½ûhŸıÑE]¯üß‘¤xo.ÃOñ—ùšŞÿ ‚gKáA&_<ˆ§ı_ö>Üÿ äzôx¿dÃº¡ñv÷ûÿ l¢ŠókáiV—=Ewó=
+Y~’´#o›ÿ 2½Ïìyç<G·şÜ3ÿ µ)Öß±ğˆş!/éşƒŒäJ(¬ÿ ³ğí[—ñæmì)®…ËÙ>)wd¿ÖÓÿ ³­öøÛÚõH¯Ùÿ û*(®ydØ9oÅÿ ™¢‚[_öo‹y)ª•ÿ ·nŸøıHŸ³æÏù‹çşİû:(©şÃÀÿ 'âÿ Ì¥¦ÅË‚@çTİÿ nßı•[ƒá7’Gú~qÿ L?û*(¬¥Ã¹t·§øËüÍY-‹_ğ­şL}³ÿ  ÿ öTƒášÿ @ÿ Ûş½T«9güûÿ É¥şeıf§r	~«¾Eîßo#ÿ ²§Çğ·Ëñûÿ û*(¦øg-{Óüeşdûy÷ß
+ƒË÷çÿ eX~&ıœ­üF‡:”Ç¸¶ÏşÍEt¸{/¦ù¡Nß9™•Gí¦yÇ‰?àŸrø…ÏüV~J6ÿ dîú8W.à•Ù?ò=ÿ åÿ ·ÑE{´*JŒyiè*¶I‚«­H_æÿ Ìü»ó=ÿ åÿ ·Ò¿üÄºãş¿ü¢ÿ öú(­¾¹[¿äcş®eßóïñ—ùŒoø%^@ÿ Šó÷ÿ îŠXÿ à•¥ü™ÿ ¸/ÿ tQE?®Öïùı[Ë¿çßã/ó&ş	q°Èõÿ ”oşßMø%¦÷Ïü'_ùEÿ íôQKëuo{şAş­åßóïñ—ùŸÿÙ
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/portal.layout.css
+
+@charset "utf-8";
+
+body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, form, fieldset, input, p, blockquote, th, td { margin: 0px; padding: 0px; }
+
+#div_OuterEdge { }
+
+#div_banner_tp { background-image: url("../images/portal/banner_tp.jpg"); background-repeat: no-repeat; background-position: left top; height: 100px; }
+
+#div_banner { background-image: url("../images/portal/banner.jpg"); background-repeat: no-repeat; background-position: left top; height: 100px; }
+
+#div_menu { background-image: url("../images/portal/menu.png"); background-repeat: repeat-x; height: 41px; text-decoration: none; }
+
+#div_content { background-color: rgb(175, 222, 243); width: 100%; height: 100%; }
+
+#div_left_bt { width: 152px; padding: 10px; float: left; }
+
+#div_right_content { padding: 0px; position: relative; float: left; width: 80%; }
+
+#div_foot { height: 50px; clear: both; text-align: center; padding-top: 15px; }
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_down_r.png
+
+‰PNG
+
+   IHDR         ®ÒLØ   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   ŸIDATxÚÌÏ=
+Â@†áwÖ½„s	‹à]r+s¤`¡­7°²µRØ–fwÆ"k~üé]XæùÄÌŒà~ƒËì
+UãÇûg0k'†˜A›Ä6Sû%vÜ~BUà9ÆËl€ÇÅ~©€i‚ØŒAC}ô0Ë»“=1LÀ)ìV	Da¾LQ©`Y‹'ËÛğıú­Ç°`YËëû ”f?¤ˆC³Ñ    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_down_c.png
+
+‰PNG
+
+   IHDR         ([{õ   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   DIDATxÚ¤Ë1€@ ÁÍOL Ã
+p@…>_ €jçŠ‹ªBÃ¢Ö	QÇ†tîHíAzn¤~DGš—o 2Ã9ù|“    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_down_l.png
+
+‰PNG
+
+   IHDR         ®ÒLØ   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   šIDATxÚÌ±Â@ç-š0 Ó½P€Pm‘AFH4à÷İ¼1Ù9+m4w£Ee.]Òõ,=RŒ’¤Œ‘ü;°¤Ôğn@‚Ae®!Õ€Í~¸Ãí4 ä€õ6¶XıÎµfğºkÇ-dæZV“QİC§+–0_Ap‚$¨¦ûzĞ‚w¾^ ô_Q²Mò†    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_mid_r.png
+
+‰PNG
+
+   IHDR         ô?:	   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   &IDATxÚbüÿÿ?ÃŸ?ŸŞ3<¾ÇğÿÃ†t&    ÿÿ Ug›µ»’"    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_mid_l.png
+
+‰PNG
+
+   IHDR         ô?:	   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF   'IDATxÚbø_/ùÿü¦ÿNüûêÿïßÿÿÿgbÀ     ÿÿ ­—y èNS    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_top_r.png
+
+‰PNG
+
+   IHDR      *   ¢*   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF  IDATxÚ|”½MÄ@…¿»	hƒ®BÊàº€2p$ "„wBÑ‚wìY¿µ|¬´’µoæ½7?²ÅíY °=r,Şƒ‡›ùe
+<°=šóñŸ;6÷5Æq¾Ÿ…î<œˆ ¦»¹›2Ç¯İ˜ôct{ıìq1CYÉ0#@œ *E€"+ÕÅ€ˆ¯êõ*^N‰I½¨Ü¤%Ğ.5ÄU×‰+)
+Œ¬«WŞğGœ¨<Œ¬«G·ÉqÓ	ÆÂU$U§âE Gİ˜µ™×í•Èµv¥*Kd¥%®Ÿ‡×±£eÚBO`(°o“ìF½?o2sõˆÿ³¢¿ûlIklÎ¸¼^¬ş ô\\ñ7 Ëwˆ
+Bd¬    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_top_c.png
+
+‰PNG
+
+   IHDR  Ğ   *   dôWß   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF  ªIDATxÚìİMÙ]Çñßy¨Ûv·=­I$Ï fAlX E¼¢BbÃ–—v¬‘Ø#!4JP‚²c!E "Á&–(Ò8Ò À±İ»ŸnsXÔã­:§n]Û3É\?‹ruUİªSçº7¿ú÷¿LúÎC       €×cÒO>šn»u‡y       à ^ÿó¯íêK+{¢ä˜        åU…võL
+WºÙ(9ÅÄÔ        °V« J’t³‘¥Î       €xIºÿûzúí†[µ$]o”Œd˜         Öğ2QÏ¾¿­7™{½Q4ô–       `QK™/}SÏ¾/I&êV­+éÚËXEf	       €=F{“¶7LÔíIº42^†Ş2        ,ñ’”jß.›:÷fıö\¥+§ömª‡úÕ®OAÆ¶<&éóúv]‰       ¼¼R-iX>ın»§Ù²‘$İ8E{øÉ_á#±ûàg§e\óƒRÜ¿üÌÅnÒ>‡Û7Òº4üM%æ$ï       šÏo¾ÿí6yOµªZ’¶wd7’ƒ¬Ë¬Ä iX™ˆ‹)úÌ»ÙJArNáõªÎ®¼‚7Y*nç32óbl}h¨½¦YPéœæĞkñë      à˜ù|äşéw‡íµT]JR¼¯dä7ívë†•>|o³£åë‹AÕfX–RşƒLbåe­âŠ0İØÏêË1¹«/§Ü«ôŸØÒ9GÛCàw	      À[Î/Å¯ïü‘ÔÕš_j+¥2’ñÓbu»/t'×FJ³ªç¾n}¹z½Éôû¥1KXO¢jç†eI¦ôûõªİ?Ÿ¾êÍ‚7Õ’>ìsf–è-      ày[ÌyŸ4¬»(]jûDz yÙJ5“Ù[c>Ä£”ë1â­R\vÏ.PëÇé|Ñ(«Sï&£ßé¬²øà!¾‰<İ¬ëÌ²Ğ[æu¢ö˜–Æ³sƒó#Ë»       à‹Ï+İ•Î¥rë¾¡ğCIrA.J^7ï¶»NN´­×%ÚÓ“¶ÿÎcúå-©–é^ôÚ¯´§tÓe{‰51÷(5¶ZzQøPù*£p9™â®áÚ“…lz|Ïãõ¥ñ›ÕÓ2¿n<ğöËc      €ãâuò¾bĞöE1soÒöîé\)|Ef#cµÙÏ=Ï|£j9/I¡–¤ê¤]YË–’VtoïMõJ|+ÕQ•WèÌŞÜfsürõysÊ…lzÚ%)ÎÎØDğÓ¾êİumIóı£i™İ`š|U¹•npŞÒ§ÔÈòK      à8y)}M/şKÛs”¬¿!ÿCIºÒ9IeÜ4iİ©€î¢î¾şÚI®èç+ËİÀÇI}Ó“½]îVÖ›…2êB”ñK‡y§ä«î5°³Ô¸ò•êíèŠ{#äûİgî=ÊÙn~ëÄıh6–‹ô³]õG£V·a´›µêÍÌÛ×$êÜ      '“şıo$éåKÅG{2÷±kI¤‡ò·fR¦WXÚ;‰}û4vï«8'ù{ÖÊfåñ æ+ŞûÒWårçñT4wÔoYº‘Io™Åy«£´¯Æ|»âM\5åb}Kà      à8yÕçò÷tv¦ú=IÒùRRœş@æÍçT?‘¤ú¡6wvSÔy¤[ê£2-ïÎãÇÖµ*¿³¬»´]VÚæJì‡½AÆuË:?†Ò°Û£Æİá5é#_g3ûÏÓöÔ¹	ßh³?¬;¹Ù×RFQ²™Àİ™é3€á¿
+É;      €£bÒÿ\Õò÷$©>×å'JOÖ†¡Îëúì‡òåÂø>ÒÍÆÚM¢mf9n*T¾œ%Å“Ğ_µŞ¥€;É˜}=O–û´Î\y7MŞcnãtHã'Ù#£İ.vÆ_™³Û¨heo9í¾FuR orC}µ÷µ      À¯6¯í§ÒÇÒr§r§ºı¶[mŸ/Å¬á[rÿ IéF'OƒâoÉßÅ«}´†Bï,g¤.OŸ$İÆaî<‘w~ÊO_I:»î†ç*ßû«Ì¯µjÌû·ØYı{³´RÓGÍÁM×õ&vÏ4„é*ÄÛ]f©à½õıòœwÕ÷±–õÃ2ÃÈ&Éy°Ü²fœ¶ÛX|z1şÒ      àX˜ôÏßR´ªŞQõÜ©$…m?Ş“¹ïœc£xOé7åOÛyO	s’Ô¾•´_æÅ|ŸVl~LiTÙ«ïiä’Ö^t~¡¸/1×(:ÏŸ0­šz±‚~œÉïMŞãºù_Ë¥=‘:;      €ãâå’\Px&]I¿İÖ¹ëéc…gråTôæµù$éZá‰j'ûUÙ3i·+zŒ²6“27Ñüx)Í¶tÛû·g›f;İÕjÒPe~¤ºÖğãŒ~ü¦Ğ…¸{\˜Ÿ½åä¼B.×îëÓST0åTİìë3ÓM^
+rûş4	ûx9ìšû£}¯K²]Oñß
+Ìÿf¾	Ü      “şå›İªUø’ª÷äîIR8×ö¹g«Š©%]{m~MæC¥“ıgÛíêîŞ)ìG›*¬gUó©
+ïŒ9N¯Óª¡f×%…º˜¼‡¸4QÓK„ñ÷9³µù¹š·q7IÉ(…âGF.|­ÙíŞ á—      ÀqòÃjŠrÏ´•TÉ¶±ûöJæÅP>wõm|$I'µâÿêå½¿ÿ²ãÂö¡z]CÎ=mÈ>d{@wd)^zıiúö'í&×ã³ÚÙ–õÕÙiõBÓÍöà/°©sW¶L!mo¢ö&^oo?+);¥åÄ¿4ÿó	}ÔŞ>¨ Â      ÀQñÓìê….?Ñ¯I’?Óå]m.–Rã&mo>k^èô…/ËmÖ]½{¡h¯Oo›­i·ÌîIÎ›aœV©‡R§u5ï…aÖQ’lÊŸdRT«Ñûªöæ<á&?¼qaû¸¼=y«ä\·Lù´=;Kã±Å8<fHû¾£5'—òÕúıw—ºÖ?„       €/¯[“ôóBŞ+\È*yİş²ôTşbÏiÎÿD÷ş^’.¯¤ÒƒÅ£ÃĞé;í;Û®
+:v=[²/MU!aÏŠâ‡MùcÚ±¤é9ÇÁ½)„Ó}=ÿÍV›ª-`‡ì¦nsv'©Îµ_·;èI2Òv+_©Şªª2Ñ¿}Ä¨ÓK=^vúØôwd†oÇdZégÎc»ıÇï      €#ä3ÛªZõSù’—¤­Ïµ£IÛ%¹+U—Å’ë6¢½QsÑÎß®9p›¬6„!okágy{Š³÷—¦rç÷Ô)è&é.2ùúnÒö“¤›î6ç/¤]_ù
+s[9)¶K_¸…åü¥ktM”q«ZÂŒŸO8»ª%=       |1å¢ôúJé¹Òû2µTÉ|Ez–{‹hÁåÿ©šµq7]gÓåÙ¯ÖW$òºÎÉ%–Óvi©}Ê¼¢|¼Ë¹bX>¤íÕíó2ó«d‡Ñ¶WİÃ€mPå´ÓïváÆchñršŞtºŸ¼f¶X’ı€l‡œDw       GÅg’â§+É4õÚ}F¼˜Ÿÿ©îı$Y¯êöÎ®qã3ªŸo2—JÉçq±íß:‰¡»~5¶tArRóÒÑåÆëAÖj[¬Û/Ô¶GIÚ8)¶K—ÚîùÓ”ßòÚÄÙunCa»¤¦É{·œÜBŸ×ÏKø›@¼˜ÑRÚŞNòì?ƒµšÉ~düí4c6üö      8*^vã†Jïée÷cz9fâşßë×§³¾ğ“óï¾´·²÷¿÷]ºTŞÇÓq‡İ•°Tmİäì¥®N£çÜaã„½__Sàât`¦ü©–æÇH1ä£ö~¥IüÇ3™)·/ yìü¦RÊÄ÷Dí       Q¡;û/œnuëÕ‹Î·õzç¾š×‚†}o1UWónK1n9mÏ¶^ÉÖ€§q¾»]}#µ*ßUµ/4?‰m™ütäuñóTº.ÜfÛ§Ù»{•d\1dŸÏÏrÛô¾ÕOş°Å½¿ÓfeÍËli&      àå:³‡ù;’Tß¨~!w½çOÿ¬]‰•ê»ºØürn¥òné Sp¶!m_Ğ5¥™tÀi’è×WJÛß¸¦¶ıM       ŞJ&=ú¥ŸF=ê²æ_÷ú=£{ëš€üLúOé	C        oYEóséQ­O£îZİuú]«{åOÿõ•şø–Ş•$=–~õ+¥\Ût        ™I?lW/L[¢şøF’î:}İé«Òi!=¿0’tšÚ•EıÜ2¡       €·SWá~aôø´ı¯®õ·Ú½çIÿ‘ôs[|»&        Ç®«pÿoéÇf'mÿuma.Œ~õ´«s       à­ä%é‘Ñ¿ÍjÛKÆµíŒ~uaõ‚™       ¼ÕLú§¿d        xM&}ç!³        Àkú   ÿÿ ‰ÆàÅ?LĞ    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/images/portal/ContentEdge_top_l.png
+
+‰PNG
+
+   IHDR      *   ¢*   	pHYs     šœ  
+MiCCPPhotoshop ICC profile  xÚSwX“÷>ß÷eVBØğ±—l "#¬ÈY¢’ a„@Å…ˆ
+VœHUÄ‚Õ
+Hˆâ (¸gAŠˆZ‹U\8îÜ§µ}zïííû×û¼çœçüÎyÏ€&‘æ¢j 9R…<:ØOHÄÉ½€Hà æËÂgÅ  ğyx~t°?ü¯o  pÕ.$ÇáÿƒºP&W  ‘ à"çR È.TÈ È °S³d
+ ”  ly|B" ª ìôI> Ø©“Ü Ø¢©  ™(G$@» `UR,ÀÂ  ¬@".À®€Y¶2G€½ vX@` €™B,Ì  8 CÍ L 0Ò¿à©_p…¸H ÀË•Í—KÒ3¸•Ğwòğàâ!âÂl±Ba)f	ä"œ—›#HçLÎ  ùÑÁş8?çæäáæfçlïôÅ¢şkğo">!ñßş¼Œ NÏïÚ_ååÖpÇ°u¿k©[ ÚV hßù]3Û	 Z
+Ğzù‹y8ü@¡PÈ<
+í%b¡½0ã‹>ÿ3áoà‹~öü@şÛzğ qš@™­À£ƒıqanv®RçËB1n÷ç#şÇ…ı)Ñâ4±\,ŠñX‰¸P"MÇy¹R‘D!É•âé2ñ–ı	“w ¬†OÀN¶µËlÀ~î‹XÒv @~ó-Œ‘ g42y÷  “¿ù@+ Í—¤ã  ¼è\¨”LÆ  D *°AÁ¬ÀœÁ¼ÀaD@$À<Bä€
+¡–ATÀ:Øµ° šá´Á18çà\ëp`Â¼†	AÈa!:ˆbØ"Î™"aH4’€¤ éˆQ"ÅÈr¤©Bj‘]H#ò-r9\@úÛÈ 2ŠüŠ¼G1”²QÔu@¹¨ŠÆ sÑt4]€–¢kÑ´=€¶¢§ÑKèut }Šc€Ñ1fŒÙa\Œ‡E`‰X&ÇcåX5V5cX7vÀaï$‹€ì^„Âl‚GXLXC¨%ì#´ºW	ƒ„1Â'"“¨O´%zùÄxb:±XF¬&î!!%^'_“H$É’äN
+!%2IIkHÛH-¤S¤>ÒiœL&ëmÉŞä²€¬ —‘·O’ûÉÃä·:ÅˆâL	¢$R¤”J5e?å¥Ÿ2B™ ªQÍ©Ôªˆ:ŸZIm vP/S‡©4uš%Í›CË¤-£ÕĞšigi÷h/étº	İƒE—Ğ—Òkèéçéƒôw†ƒÇHb(k{§·/™L¦Ó—™ÈT0×2™g˜˜oUX*ö*|‘Ê•:•V•~•çªTUsU?ÕyªT«U«^V}¦FU³Pã©	Ô«Õ©U»©6®ÎRwRPÏQ_£¾_ı‚úc²†…F †H£Tc·Æ!Æ2eñXBÖrVë,k˜Mb[²ùìLvûv/{LSCsªf¬f‘fæqÍÆ±àğ9ÙœJÎ!ÎÎ{--?-±Öj­f­~­7ÚzÚ¾ÚbírííëÚïup@,õ:m:÷u	º6ºQº…ºÛuÏê>Ócëyé	õÊõéİÑGõmô£õêïÖïÑ7046l18cğÌcèk˜i¸Ñğ„á¨Ëhº‘Äh£ÑI£'¸&î‡gã5x>f¬ob¬4ŞeÜk<abi2Û¤Ä¤Åä¾)Í”kšfºÑ´ÓtÌÌÈ,Ü¬Ø¬Éì9Õœka¾Ù¼Ûü…¥EœÅJ‹6‹Ç–Ú–|Ë–M–÷¬˜V>VyVõV×¬IÖ\ë,ëmÖWlPW››:›Ë¶¨­›­Äv›mßâ)Ò)õSnÚ1ìüì
+ìšìí9öaö%ömöÏÌÖ;t;|rtuÌvlp¼ë¤á4Ã©Ä©ÃéWgg¡só5¦KË—v—Sm§Š§nŸzË•åîºÒµÓõ£›»›Ü­ÙmÔİÌ=Å}«ûM.›É]Ã=ïAôğ÷XâqÌã§›§Âóç/^v^Y^û½O³œ&Ö0mÈÛÄ[à½Ë{`:>=eúÎé>Æ>ŸzŸ‡¾¦¾"ß=¾#~Ö~™~üû;úËıø¿áyòñN`Áå½³k™¥5»/>B	Yr“oÀòùc3Üg,šÑÊZú0Ì&LÖ†Ïß~o¦ùLéÌ¶ˆàGlˆ¸i™ù})*2ª.êQ´Stqt÷,Ö¬äYûg½ñ©Œ¹;Ûj¶rvg¬jlRlcì›¸€¸ª¸x‡øEñ—t$	í‰äÄØÄ=‰ãsçlš3œäšT–tc®åÜ¢¹æéÎËw<Y5Y|8…˜—²?åƒ BP/Oå§nMò„›…OE¾¢¢Q±·¸J<’æV•ö8İ;}Cúh†OFuÆ3	OR+y‘’¹#óMVDÖŞ¬ÏÙqÙ-9”œ”œ£Ri–´+×0·(·Of++“äyæmÊ“‡Ê÷ä#ùsóÛl…LÑ£´R®PL/¨+x[[x¸H½HZÔ3ßfşêù#‚|½°P¸°³Ø¸xYñà"¿E»#‹Sw.1]RºdxiğÒ}ËhË²–ıPâXRUòjyÜòRƒÒ¥¥C+‚W4•©”ÉËn®ôZ¹ca•dUïj—Õ[V*•_¬p¬¨®ø°F¸æâWN_Õ|õymÚÚŞJ·ÊíëHë¤ën¬÷Y¿¯J½jAÕĞ†ğ­ñå_mJŞt¡zjõÍ´ÍÊÍ5a5í[Ì¶¬Ûò¡6£öz]ËVı­«·¾Ù&ÚÖ¿İw{óƒ;Şï”ì¼µ+xWk½E}õnÒî‚İbº¿æ~İ¸GwOÅ{¥{öEïëjtolÜ¯¿¿²	mR6H:på›€oÚ›íšwµpZ*ÂAåÁ'ß¦|{ãPè¡ÎÃÜÃÍß™·õëHy+Ò:¿u¬-£m =¡½ïèŒ£^G¾·ÿ~ï1ãcuÇ5W (=ñùä‚“ã§d§N?=Ô™Üy÷Lü™k]Q]½gCÏ?tîL·_÷ÉóŞç]ğ¼pô"÷bÛ%·K­=®=G~pıáH¯[oëe÷ËíW<®tôMë;ÑïÓújÀÕs×ø×.]Ÿy½ïÆì·n&İ¸%ºõøvöíw
+îLÜ]zx¯ü¾Úıêúê´ş±eÀmàø`À`ÏÃYï	‡ş”ÿÓ‡áÒGÌGÕ#F#½òdÎ“á§²§ÏÊ~Vÿyës«çßıâûKÏXüØğù‹Ï¿®y©órï«©¯:Ç#Ç¼Îy=ñ¦ü­ÎÛ}ï¸ïºßÇ½™(ü@şPóÑúcÇ§ĞO÷>ç|şü/÷„óû%ÒŸ3    cHRM  z%  €ƒ  ùÿ  €é  u0  ê`  :˜  o’_ÅF  (IDATxÚt”±NÃ0@ß9.¨-¨RAbã_úW0°öOø
+àè”©3©@Óøœ¶çÈñäøİİ;­ˆª’¬Çğİ æ‹ç‹#s6
+€7k|Rbı
+NaıÜ–:DkmØIşùÂñ4q¶}ÊD3À¥ù8hêŒC† ÛujÀä-ìVİŸ€HG.cİÂÖfÔßñ«ÃpfÀï
+vpşÒ ­à§„]b»ò°…¿v_F¾oG*¨WˆBhâ¾ÙPØ!ÖVŞ7vU(rchrY>¹AÕR2À+9y¡=w.}éëJ5z²ò2¯¤w$ŸÀtiå¦ËLÆÕ;œIœÁe@p’Sù>\ù”Äˆ>Ì:€¸ş 	l–Â’z    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/portal.style.css
+
+@charset "utf-8";
+
+.div_menu_txt { font-size: 15px; font-weight: bolder; color: rgb(255, 255, 255); text-decoration: none; float: right; margin: 10px 10px 0px 0px; }
+
+.div_menu_txt a { color: rgb(255, 255, 255); text-decoration: none; }
+
+.ContentEdge_top_l { background-image: url("../images/portal/ContentEdge_top_l.png"); background-repeat: no-repeat; background-position: left top; height: 42px; width: 6px; }
+
+.ContentEdge_top_c { background-image: url("../images/portal/ContentEdge_top_c.png"); background-repeat: no-repeat; font-size: 15px; color: rgb(70, 70, 70); text-indent: 40px; font-weight: bold; background-position: left top; }
+
+.ContentEdge_top_r { background-image: url("../images/portal/ContentEdge_top_r.png"); background-repeat: no-repeat; background-position: left top; width: 6px; }
+
+.ContentEdge_mid_l { background-image: url("../images/portal/ContentEdge_mid_l.png"); background-repeat: repeat-y; }
+
+.ContentEdge_mid_c { background-color: rgb(255, 255, 255); font-size: 14px; color: rgb(51, 51, 51); text-decoration: none; line-height: 24px; }
+
+.ContentEdge_mid_r { background-image: url("../images/portal/ContentEdge_mid_r.png"); background-repeat: repeat-y; }
+
+.ContentEdge_down_l { background-image: url("../images/portal/ContentEdge_down_l.png"); background-repeat: no-repeat; background-position: left top; height: 20px; width: 6px; }
+
+.ContentEdge_down_c { background-image: url("../images/portal/ContentEdge_down_c.png"); background-repeat: repeat-x; }
+
+.ContentEdge_down_r { background-image: url("../images/portal/ContentEdge_down_r.png"); background-repeat: no-repeat; background-position: left top; }
+
+.left_bt_on { font-size: 15px; color: rgb(70, 70, 70); text-decoration: none; background-image: url("../images/portal/bt_left_on.gif"); background-repeat: no-repeat; background-position: center center; height: 42px; width: 152px; border-width: medium; border-style: none; margin: 0px 0px 5px; font-weight: bold; letter-spacing: 2px; cursor: pointer; }
+
+.left_bt_off { font-size: 15px; color: rgb(70, 70, 70); text-decoration: none; background-image: url("../images/portal/bt_left_off.gif"); background-repeat: no-repeat; background-position: center center; height: 42px; width: 152px; border-width: medium; border-style: none; margin-bottom: 5px; font-weight: bold; letter-spacing: 2px; cursor: pointer; }
+
+.left_bt_checked { cursor: default; }
+
+.bt_01a { font-size: 14px; color: rgb(70, 70, 70); text-decoration: none; background-image: url("../images/portal/bt_01a.gif"); background-repeat: no-repeat; background-position: center center; height: 25px; width: 80px; border-width: medium; border-style: none; letter-spacing: 2px; }
+
+.bt_01b { font-size: 14px; color: rgb(70, 70, 70); text-decoration: none; background-image: url("../images/portal/bt_01b.gif"); background-repeat: no-repeat; background-position: center center; height: 25px; width: 50px; border-width: medium; border-style: none; letter-spacing: 2px; }
+
+.txt_blue { font-size: 15px; color: rgb(51, 153, 255); text-decoration: none; background-color: rgb(255, 255, 255); font-weight: bold; }
+
+.txt_list_a { font-size: 14px; color: rgb(51, 51, 51); text-decoration: none; border-bottom: 1px dotted rgb(153, 153, 153); }
+
+.txt_list_b { font-size: 14px; color: rgb(51, 51, 51); text-decoration: none; border-bottom-color: rgb(155, 155, 155); border-right-color: rgb(155, 155, 155); border-left-color: rgb(204, 204, 204); text-indent: 10px; display: table; list-style-image: url("../images/portal/dot.gif"); background-image: url("../images/portal/list_b.gif"); background-repeat: repeat-x; background-position: center bottom; }
+
+.txt_copyright { font-size: 13px; color: rgb(51, 102, 204); border-right-width: 0px; border-bottom-width: 0px; border-left-width: 0px; line-height: 24px; }
+
+.txt_orange { font-size: 14px; color: rgb(255, 102, 0); }
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/themes/humanity/images/ui-bg_glass_70_ede4d4_1x400.png
+
+‰PNG
+
+   IHDR        °ªAÏ   bKGDÿÿÿÿÿÿ	X÷Ü   	pHYs   H   H FÉk>   IDATHÇcøôçMõƒWL£Ô(5JR£Í©ßd~yÅğNá©ÁU_&†"†5Œ‚LŒõŒû˜z/1ú21.eüÎÔÍğáùËèÛ˜71r3­dbÜÈÈÅ´’‰aãÆ.ˆ’.†/ºï\bø²ó½ØS†¯Úï>SdøZşÁøÙu&^a¹ÁáéQj”¥F©£ i¢3&‰–é   %tEXtdate:create 2015-02-12T11:14:31-08:00ö«À2   %tEXtdate:modify 2015-02-12T11:14:31-08:00‡öx    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/themes/humanity/images/ui-bg_inset-soft_100_f4f0ec_1x100.png
+
+‰PNG
+
+   IHDR      d   ˜Şt   bKGDÿÿÿÿÿÿ	X÷Ü   	pHYs   H   H FÉk>   ÑIDAT(ÏíĞ¡KQÀñï=t"†¡Ãhœ²Ë%EÛYÓlÿÛÂ`øXdmåŒ"‚I4ù,“·İíİ{¿wïfğ0‹ÁôéŒÉó4U ğÏÏ`×g“¦¢Å.GØîìaò}ÖL‘e}9}G"ı–í!·E;{Et1ÌÏpûf5+.è	îË®é-ÊSÛ×/”÷²Ptğ5¹.ş\ÄÜàİ•İ¤Zt#›P”²C5(y¢û%·­‚ˆ˜ù±¿sŸŠ(ˆ+Ôiü‰¬_ãú{[”Ñ';J   %tEXtdate:create 2015-02-12T11:14:31-08:00ö«À2   %tEXtdate:modify 2015-02-12T11:14:31-08:00‡öx    IEND®B`‚
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://ad1.tshcmc.edu.vn/portfolio/css/themes/humanity/jquery-ui.min.css
+
+@charset "utf-8";
+
+.ui-helper-hidden { display: none; }
+
+.ui-helper-hidden-accessible { border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; width: 1px; }
+
+.ui-helper-reset { margin: 0px; padding: 0px; border: 0px; outline: 0px; line-height: 1.3; text-decoration: none; font-size: 100%; list-style: none; }
+
+.ui-helper-clearfix::before, .ui-helper-clearfix::after { content: ""; display: table; border-collapse: collapse; }
+
+.ui-helper-clearfix::after { clear: both; }
+
+.ui-helper-clearfix { min-height: 0px; }
+
+.ui-helper-zfix { width: 100%; height: 100%; top: 0px; left: 0px; position: absolute; opacity: 0; }
+
+.ui-front { z-index: 100; }
+
+.ui-state-disabled { cursor: default !important; }
+
+.ui-icon { display: block; text-indent: -99999px; overflow: hidden; background-repeat: no-repeat; }
+
+.ui-widget-overlay { position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; }
+
+.ui-accordion .ui-accordion-header { display: block; cursor: pointer; position: relative; margin: 2px 0px 0px; padding: 0.5em 0.5em 0.5em 0.7em; min-height: 0px; font-size: 100%; }
+
+.ui-accordion .ui-accordion-icons { padding-left: 2.2em; }
+
+.ui-accordion .ui-accordion-icons .ui-accordion-icons { padding-left: 2.2em; }
+
+.ui-accordion .ui-accordion-header .ui-accordion-header-icon { position: absolute; left: 0.5em; top: 50%; margin-top: -8px; }
+
+.ui-accordion .ui-accordion-content { padding: 1em 2.2em; border-top: 0px; overflow: auto; }
+
+.ui-autocomplete { position: absolute; top: 0px; left: 0px; cursor: default; }
+
+.ui-button { display: inline-block; position: relative; padding: 0px; line-height: normal; margin-right: 0.1em; cursor: pointer; vertical-align: middle; text-align: center; overflow: visible; }
+
+.ui-button, .ui-button:link, .ui-button:visited, .ui-button:hover, .ui-button:active { text-decoration: none; }
+
+.ui-button-icon-only { width: 2.2em; }
+
+button.ui-button-icon-only { width: 2.4em; }
+
+.ui-button-icons-only { width: 3.4em; }
+
+button.ui-button-icons-only { width: 3.7em; }
+
+.ui-button .ui-button-text { display: block; line-height: normal; }
+
+.ui-button-text-only .ui-button-text { padding: 0.4em 1em; }
+
+.ui-button-icon-only .ui-button-text, .ui-button-icons-only .ui-button-text { padding: 0.4em; text-indent: -1e+07px; }
+
+.ui-button-text-icon-primary .ui-button-text, .ui-button-text-icons .ui-button-text { padding: 0.4em 1em 0.4em 2.1em; }
+
+.ui-button-text-icon-secondary .ui-button-text, .ui-button-text-icons .ui-button-text { padding: 0.4em 2.1em 0.4em 1em; }
+
+.ui-button-text-icons .ui-button-text { padding-left: 2.1em; padding-right: 2.1em; }
+
+input.ui-button { padding: 0.4em 1em; }
+
+.ui-button-icon-only .ui-icon, .ui-button-text-icon-primary .ui-icon, .ui-button-text-icon-secondary .ui-icon, .ui-button-text-icons .ui-icon, .ui-button-icons-only .ui-icon { position: absolute; top: 50%; margin-top: -8px; }
+
+.ui-button-icon-only .ui-icon { left: 50%; margin-left: -8px; }
+
+.ui-button-text-icon-primary .ui-button-icon-primary, .ui-button-text-icons .ui-button-icon-primary, .ui-button-icons-only .ui-button-icon-primary { left: 0.5em; }
+
+.ui-button-text-icon-secondary .ui-button-icon-secondary, .ui-button-text-icons .ui-button-icon-secondary, .ui-button-icons-only .ui-button-icon-secondary { right: 0.5em; }
+
+.ui-buttonset { margin-right: 7px; }
+
+.ui-buttonset .ui-button { margin-left: 0px; margin-right: -0.3em; }
+
+.ui-datepicker { width: 17em; padding: 0.2em 0.2em 0px; display: none; }
+
+.ui-datepicker .ui-datepicker-header { position: relative; padding: 0.2em 0px; }
+
+.ui-datepicker .ui-datepicker-prev, .ui-datepicker .ui-datepicker-next { position: absolute; top: 2px; width: 1.8em; height: 1.8em; }
+
+.ui-datepicker .ui-datepicker-prev-hover, .ui-datepicker .ui-datepicker-next-hover { top: 1px; }
+
+.ui-datepicker .ui-datepicker-prev { left: 2px; }
+
+.ui-datepicker .ui-datepicker-next { right: 2px; }
+
+.ui-datepicker .ui-datepicker-prev-hover { left: 1px; }
+
+.ui-datepicker .ui-datepicker-next-hover { right: 1px; }
+
+.ui-datepicker .ui-datepicker-prev span, .ui-datepicker .ui-datepicker-next span { display: block; position: absolute; left: 50%; margin-left: -8px; top: 50%; margin-top: -8px; }
+
+.ui-datepicker .ui-datepicker-title { margin: 0px 2.3em; line-height: 1.8em; text-align: center; }
+
+.ui-datepicker .ui-datepicker-title select { font-size: 1em; margin: 1px 0px; }
+
+.ui-datepicker select.ui-datepicker-month, .ui-datepicker select.ui-datepicker-year { width: 45%; }
+
+.ui-datepicker table { width: 100%; font-size: 0.9em; border-collapse: collapse; margin: 0px 0px 0.4em; }
+
+.ui-datepicker th { padding: 0.7em 0.3em; text-align: center; font-weight: bold; border: 0px; }
+
+.ui-datepicker td { border: 0px; padding: 1px; }
+
+.ui-datepicker td span, .ui-datepicker td a { display: block; padding: 0.2em; text-align: right; text-decoration: none; }
+
+.ui-datepicker .ui-datepicker-buttonpane { background-image: none; margin: 0.7em 0px 0px; padding: 0px 0.2em; border-left: 0px; border-right: 0px; border-bottom: 0px; }
+
+.ui-datepicker .ui-datepicker-buttonpane button { float: right; margin: 0.5em 0.2em 0.4em; cursor: pointer; padding: 0.2em 0.6em 0.3em; width: auto; overflow: visible; }
+
+.ui-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current { float: left; }
+
+.ui-datepicker.ui-datepicker-multi { width: auto; }
+
+.ui-datepicker-multi .ui-datepicker-group { float: left; }
+
+.ui-datepicker-multi .ui-datepicker-group table { width: 95%; margin: 0px auto 0.4em; }
+
+.ui-datepicker-multi-2 .ui-datepicker-group { width: 50%; }
+
+.ui-datepicker-multi-3 .ui-datepicker-group { width: 33.3%; }
+
+.ui-datepicker-multi-4 .ui-datepicker-group { width: 25%; }
+
+.ui-datepicker-multi .ui-datepicker-group-last .ui-datepicker-header, .ui-datepicker-multi .ui-datepicker-group-middle .ui-datepicker-header { border-left-width: 0px; }
+
+.ui-datepicker-multi .ui-datepicker-buttonpane { clear: left; }
+
+.ui-datepicker-row-break { clear: both; width: 100%; font-size: 0px; }
+
+.ui-datepicker-rtl { direction: rtl; }
+
+.ui-datepicker-rtl .ui-datepicker-prev { right: 2px; left: auto; }
+
+.ui-datepicker-rtl .ui-datepicker-next { left: 2px; right: auto; }
+
+.ui-datepicker-rtl .ui-datepicker-prev:hover { right: 1px; left: auto; }
+
+.ui-datepicker-rtl .ui-datepicker-next:hover { left: 1px; right: auto; }
+
+.ui-datepicker-rtl .ui-datepicker-buttonpane { clear: right; }
+
+.ui-datepicker-rtl .ui-datepicker-buttonpane button { float: left; }
+
+.ui-datepicker-rtl .ui-datepicker-buttonpane button.ui-datepicker-current, .ui-datepicker-rtl .ui-datepicker-group { float: right; }
+
+.ui-datepicker-rtl .ui-datepicker-group-last .ui-datepicker-header, .ui-datepicker-rtl .ui-datepicker-group-middle .ui-datepicker-header { border-right-width: 0px; border-left-width: 1px; }
+
+.ui-dialog { overflow: hidden; position: absolute; top: 0px; left: 0px; padding: 0.2em; outline: 0px; }
+
+.ui-dialog .ui-dialog-titlebar { padding: 0.4em 1em; position: relative; }
+
+.ui-dialog .ui-dialog-title { float: left; margin: 0.1em 0px; white-space: nowrap; width: 90%; overflow: hidden; text-overflow: ellipsis; }
+
+.ui-dialog .ui-dialog-titlebar-close { position: absolute; right: 0.3em; top: 50%; width: 20px; margin: -10px 0px 0px; padding: 1px; height: 20px; }
+
+.ui-dialog .ui-dialog-content { position: relative; border: 0px; padding: 0.5em 1em; background: none; overflow: auto; }
+
+.ui-dialog .ui-dialog-buttonpane { text-align: left; border-width: 1px 0px 0px; background-image: none; margin-top: 0.5em; padding: 0.3em 1em 0.5em 0.4em; }
+
+.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset { float: right; }
+
+.ui-dialog .ui-dialog-buttonpane button { margin: 0.5em 0.4em 0.5em 0px; cursor: pointer; }
+
+.ui-dialog .ui-resizable-se { width: 12px; height: 12px; right: -5px; bottom: -5px; background-position: 16px 16px; }
+
+.ui-draggable .ui-dialog-titlebar { cursor: move; }
+
+.ui-draggable-handle { touch-action: none; }
+
+.ui-menu { list-style: none; padding: 0px; margin: 0px; display: block; outline: none; }
+
+.ui-menu .ui-menu { position: absolute; }
+
+.ui-menu .ui-menu-item { position: relative; margin: 0px; padding: 3px 1em 3px 0.4em; cursor: pointer; min-height: 0px; list-style-image: url("data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"); }
+
+.ui-menu .ui-menu-divider { margin: 5px 0px; height: 0px; font-size: 0px; line-height: 0; border-width: 1px 0px 0px; }
+
+.ui-menu .ui-state-focus, .ui-menu .ui-state-active { margin: -1px; }
+
+.ui-menu-icons { position: relative; }
+
+.ui-menu-icons .ui-menu-item { padding-left: 2em; }
+
+.ui-menu .ui-icon { position: absolute; top: 0px; bottom: 0px; left: 0.2em; margin: auto 0px; }
+
+.ui-menu .ui-menu-icon { left: auto; right: 0px; }
+
+.ui-progressbar { height: 2em; text-align: left; overflow: hidden; }
+
+.ui-progressbar .ui-progressbar-value { margin: -1px; height: 100%; }
+
+.ui-progressbar .ui-progressbar-overlay { background: url("data:image/gif;base64,R0lGODlhKAAoAIABAAAAAP///yH/C05FVFNDQVBFMi4wAwEAAAAh+QQJAQABACwAAAAAKAAoAAACkYwNqXrdC52DS06a7MFZI+4FHBCKoDeWKXqymPqGqxvJrXZbMx7Ttc+w9XgU2FB3lOyQRWET2IFGiU9m1frDVpxZZc6bfHwv4c1YXP6k1Vdy292Fb6UkuvFtXpvWSzA+HycXJHUXiGYIiMg2R6W459gnWGfHNdjIqDWVqemH2ekpObkpOlppWUqZiqr6edqqWQAAIfkECQEAAQAsAAAAACgAKAAAApSMgZnGfaqcg1E2uuzDmmHUBR8Qil95hiPKqWn3aqtLsS18y7G1SzNeowWBENtQd+T1JktP05nzPTdJZlR6vUxNWWjV+vUWhWNkWFwxl9VpZRedYcflIOLafaa28XdsH/ynlcc1uPVDZxQIR0K25+cICCmoqCe5mGhZOfeYSUh5yJcJyrkZWWpaR8doJ2o4NYq62lAAACH5BAkBAAEALAAAAAAoACgAAAKVDI4Yy22ZnINRNqosw0Bv7i1gyHUkFj7oSaWlu3ovC8GxNso5fluz3qLVhBVeT/Lz7ZTHyxL5dDalQWPVOsQWtRnuwXaFTj9jVVh8pma9JjZ4zYSj5ZOyma7uuolffh+IR5aW97cHuBUXKGKXlKjn+DiHWMcYJah4N0lYCMlJOXipGRr5qdgoSTrqWSq6WFl2ypoaUAAAIfkECQEAAQAsAAAAACgAKAAAApaEb6HLgd/iO7FNWtcFWe+ufODGjRfoiJ2akShbueb0wtI50zm02pbvwfWEMWBQ1zKGlLIhskiEPm9R6vRXxV4ZzWT2yHOGpWMyorblKlNp8HmHEb/lCXjcW7bmtXP8Xt229OVWR1fod2eWqNfHuMjXCPkIGNileOiImVmCOEmoSfn3yXlJWmoHGhqp6ilYuWYpmTqKUgAAIfkECQEAAQAsAAAAACgAKAAAApiEH6kb58biQ3FNWtMFWW3eNVcojuFGfqnZqSebuS06w5V80/X02pKe8zFwP6EFWOT1lDFk8rGERh1TTNOocQ61Hm4Xm2VexUHpzjymViHrFbiELsefVrn6XKfnt2Q9G/+Xdie499XHd2g4h7ioOGhXGJboGAnXSBnoBwKYyfioubZJ2Hn0RuRZaflZOil56Zp6iioKSXpUAAAh+QQJAQABACwAAAAAKAAoAAACkoQRqRvnxuI7kU1a1UU5bd5tnSeOZXhmn5lWK3qNTWvRdQxP8qvaC+/yaYQzXO7BMvaUEmJRd3TsiMAgswmNYrSgZdYrTX6tSHGZO73ezuAw2uxuQ+BbeZfMxsexY35+/Qe4J1inV0g4x3WHuMhIl2jXOKT2Q+VU5fgoSUI52VfZyfkJGkha6jmY+aaYdirq+lQAACH5BAkBAAEALAAAAAAoACgAAAKWBIKpYe0L3YNKToqswUlvznigd4wiR4KhZrKt9Upqip61i9E3vMvxRdHlbEFiEXfk9YARYxOZZD6VQ2pUunBmtRXo1Lf8hMVVcNl8JafV38aM2/Fu5V16Bn63r6xt97j09+MXSFi4BniGFae3hzbH9+hYBzkpuUh5aZmHuanZOZgIuvbGiNeomCnaxxap2upaCZsq+1kAACH5BAkBAAEALAAAAAAoACgAAAKXjI8By5zf4kOxTVrXNVlv1X0d8IGZGKLnNpYtm8Lr9cqVeuOSvfOW79D9aDHizNhDJidFZhNydEahOaDH6nomtJjp1tutKoNWkvA6JqfRVLHU/QUfau9l2x7G54d1fl995xcIGAdXqMfBNadoYrhH+Mg2KBlpVpbluCiXmMnZ2Sh4GBqJ+ckIOqqJ6LmKSllZmsoq6wpQAAAh+QQJAQABACwAAAAAKAAoAAAClYx/oLvoxuJDkU1a1YUZbJ59nSd2ZXhWqbRa2/gF8Gu2DY3iqs7yrq+xBYEkYvFSM8aSSObE+ZgRl1BHFZNr7pRCavZ5BW2142hY3AN/zWtsmf12p9XxxFl2lpLn1rseztfXZjdIWIf2s5dItwjYKBgo9yg5pHgzJXTEeGlZuenpyPmpGQoKOWkYmSpaSnqKileI2FAAACH5BAkBAAEALAAAAAAoACgAAAKVjB+gu+jG4kORTVrVhRlsnn2dJ3ZleFaptFrb+CXmO9OozeL5VfP99HvAWhpiUdcwkpBH3825AwYdU8xTqlLGhtCosArKMpvfa1mMRae9VvWZfeB2XfPkeLmm18lUcBj+p5dnN8jXZ3YIGEhYuOUn45aoCDkp16hl5IjYJvjWKcnoGQpqyPlpOhr3aElaqrq56Bq7VAAAOw=="); height: 100%; opacity: 0.25; }
+
+.ui-progressbar-indeterminate .ui-progressbar-value { background-image: none; }
+
+.ui-resizable { position: relative; }
+
+.ui-resizable-handle { position: absolute; font-size: 0.1px; display: block; touch-action: none; }
+
+.ui-resizable-disabled .ui-resizable-handle, .ui-resizable-autohide .ui-resizable-handle { display: none; }
+
+.ui-resizable-n { cursor: n-resize; height: 7px; width: 100%; top: -5px; left: 0px; }
+
+.ui-resizable-s { cursor: s-resize; height: 7px; width: 100%; bottom: -5px; left: 0px; }
+
+.ui-resizable-e { cursor: e-resize; width: 7px; right: -5px; top: 0px; height: 100%; }
+
+.ui-resizable-w { cursor: w-resize; width: 7px; left: -5px; top: 0px; height: 100%; }
+
+.ui-resizable-se { cursor: se-resize; width: 12px; height: 12px; right: 1px; bottom: 1px; }
+
+.ui-resizable-sw { cursor: sw-resize; width: 9px; height: 9px; left: -5px; bottom: -5px; }
+
+.ui-resizable-nw { cursor: nw-resize; width: 9px; height: 9px; left: -5px; top: -5px; }
+
+.ui-resizable-ne { cursor: ne-resize; width: 9px; height: 9px; right: -5px; top: -5px; }
+
+.ui-selectable { touch-action: none; }
+
+.ui-selectable-helper { position: absolute; z-index: 100; border: 1px dotted black; }
+
+.ui-selectmenu-menu { padding: 0px; margin: 0px; position: absolute; top: 0px; left: 0px; display: none; }
+
+.ui-selectmenu-menu .ui-menu { overflow: hidden auto; padding-bottom: 1px; }
+
+.ui-selectmenu-menu .ui-menu .ui-selectmenu-optgroup { font-size: 1em; font-weight: bold; line-height: 1.5; padding: 2px 0.4em; margin: 0.5em 0px 0px; height: auto; border: 0px; }
+
+.ui-selectmenu-open { display: block; }
+
+.ui-selectmenu-button { display: inline-block; overflow: hidden; position: relative; text-decoration: none; cursor: pointer; }
+
+.ui-selectmenu-button span.ui-icon { right: 0.5em; left: auto; margin-top: -8px; position: absolute; top: 50%; }
+
+.ui-selectmenu-button span.ui-selectmenu-text { text-align: left; padding: 0.4em 2.1em 0.4em 1em; display: block; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.ui-slider { position: relative; text-align: left; }
+
+.ui-slider .ui-slider-handle { position: absolute; z-index: 2; width: 1.2em; height: 1.2em; cursor: default; touch-action: none; }
+
+.ui-slider .ui-slider-range { position: absolute; z-index: 1; font-size: 0.7em; display: block; border: 0px; background-position: 0px 0px; }
+
+.ui-slider.ui-state-disabled .ui-slider-handle, .ui-slider.ui-state-disabled .ui-slider-range { filter: inherit; }
+
+.ui-slider-horizontal { height: 0.8em; }
+
+.ui-slider-horizontal .ui-slider-handle { top: -0.3em; margin-left: -0.6em; }
+
+.ui-slider-horizontal .ui-slider-range { top: 0px; height: 100%; }
+
+.ui-slider-horizontal .ui-slider-range-min { left: 0px; }
+
+.ui-slider-horizontal .ui-slider-range-max { right: 0px; }
+
+.ui-slider-vertical { width: 0.8em; height: 100px; }
+
+.ui-slider-vertical .ui-slider-handle { left: -0.3em; margin-left: 0px; margin-bottom: -0.6em; }
+
+.ui-slider-vertical .ui-slider-range { left: 0px; width: 100%; }
+
+.ui-slider-vertical .ui-slider-range-min { bottom: 0px; }
+
+.ui-slider-vertical .ui-slider-range-max { top: 0px; }
+
+.ui-sortable-handle { touch-action: none; }
+
+.ui-spinner { position: relative; display: inline-block; overflow: hidden; padding: 0px; vertical-align: middle; }
+
+.ui-spinner-input { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: none; color: inherit; padding: 0px; margin: 0.2em 22px 0.2em 0.4em; vertical-align: middle; }
+
+.ui-spinner-button { width: 16px; height: 50%; font-size: 0.5em; padding: 0px; margin: 0px; text-align: center; position: absolute; cursor: default; display: block; overflow: hidden; right: 0px; }
+
+.ui-spinner a.ui-spinner-button { border-top-width: medium; border-top-style: none; border-top-color: currentcolor; border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; border-right-width: medium; border-right-style: none; border-right-color: currentcolor; }
+
+.ui-spinner .ui-icon { position: absolute; margin-top: -8px; top: 50%; left: 0px; }
+
+.ui-spinner-up { top: 0px; }
+
+.ui-spinner-down { bottom: 0px; }
+
+.ui-spinner .ui-icon-triangle-1-s { background-position: -65px -16px; }
+
+.ui-tabs { position: relative; padding: 0.2em; }
+
+.ui-tabs .ui-tabs-nav { margin: 0px; padding: 0.2em 0.2em 0px; }
+
+.ui-tabs .ui-tabs-nav li { list-style: none; float: left; position: relative; top: 0px; margin: 1px 0.2em 0px 0px; border-bottom-width: 0px; padding: 0px; white-space: nowrap; }
+
+.ui-tabs .ui-tabs-nav .ui-tabs-anchor { float: left; padding: 0.5em 1em; text-decoration: none; }
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active { margin-bottom: -1px; padding-bottom: 1px; }
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active .ui-tabs-anchor, .ui-tabs .ui-tabs-nav li.ui-state-disabled .ui-tabs-anchor, .ui-tabs .ui-tabs-nav li.ui-tabs-loading .ui-tabs-anchor { cursor: text; }
+
+.ui-tabs-collapsible .ui-tabs-nav li.ui-tabs-active .ui-tabs-anchor { cursor: pointer; }
+
+.ui-tabs .ui-tabs-panel { display: block; border-width: 0px; padding: 1em 1.4em; background: none; }
+
+.ui-tooltip { padding: 8px; position: absolute; z-index: 9999; max-width: 300px; box-shadow: rgb(170, 170, 170) 0px 0px 5px; }
+
+body .ui-tooltip { border-width: 2px; }
+
+.ui-widget { font-family: Helvetica, Arial, sans-serif; font-size: 1.1em; }
+
+.ui-widget .ui-widget { font-size: 1em; }
+
+.ui-widget input, .ui-widget select, .ui-widget textarea, .ui-widget button { font-family: Helvetica, Arial, sans-serif; font-size: 1em; }
+
+.ui-widget-content { border: 1px solid rgb(224, 207, 194); background: url("images/ui-bg_inset-soft_100_f4f0ec_1x100.png") 50% bottom repeat-x rgb(244, 240, 236); color: rgb(30, 27, 29); }
+
+.ui-widget-content a { color: rgb(30, 27, 29); }
+
+.ui-widget-header { border: 1px solid rgb(212, 151, 104); background: url("images/ui-bg_glass_25_cb842e_1x400.png") 50% 50% repeat-x rgb(203, 132, 46); color: rgb(255, 255, 255); font-weight: bold; }
+
+.ui-widget-header a { color: rgb(255, 255, 255); }
+
+.ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default { border: 1px solid rgb(205, 195, 183); background: url("images/ui-bg_glass_70_ede4d4_1x400.png") 50% 50% repeat-x rgb(237, 228, 212); font-weight: normal; color: rgb(63, 55, 49); }
+
+.ui-state-default a, .ui-state-default a:link, .ui-state-default a:visited { color: rgb(63, 55, 49); text-decoration: none; }
+
+.ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state-hover, .ui-state-focus, .ui-widget-content .ui-state-focus, .ui-widget-header .ui-state-focus { border: 1px solid rgb(245, 173, 102); background: url("images/ui-bg_glass_100_f5f0e5_1x400.png") 50% 50% repeat-x rgb(245, 240, 229); font-weight: normal; color: rgb(164, 99, 19); }
+
+.ui-state-hover a, .ui-state-hover a:hover, .ui-state-hover a:link, .ui-state-hover a:visited, .ui-state-focus a, .ui-state-focus a:hover, .ui-state-focus a:link, .ui-state-focus a:visited { color: rgb(164, 99, 19); text-decoration: none; }
+
+.ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active { border: 1px solid rgb(224, 207, 194); background: url("images/ui-bg_highlight-hard_100_f4f0ec_1x100.png") 50% 50% repeat-x rgb(244, 240, 236); font-weight: normal; color: rgb(184, 87, 0); }
+
+.ui-state-active a, .ui-state-active a:link, .ui-state-active a:visited { color: rgb(184, 87, 0); text-decoration: none; }
+
+.ui-state-highlight, .ui-widget-content .ui-state-highlight, .ui-widget-header .ui-state-highlight { border: 1px solid rgb(217, 187, 115); background: url("images/ui-bg_highlight-hard_75_f5f5b5_1x100.png") 50% top repeat-x rgb(245, 245, 181); color: rgb(6, 2, 0); }
+
+.ui-state-highlight a, .ui-widget-content .ui-state-highlight a, .ui-widget-header .ui-state-highlight a { color: rgb(6, 2, 0); }
+
+.ui-state-error, .ui-widget-content .ui-state-error, .ui-widget-header .ui-state-error { border: 1px solid rgb(248, 137, 63); background: url("images/ui-bg_highlight-hard_65_fee4bd_1x100.png") 50% top repeat-x rgb(254, 228, 189); color: rgb(89, 32, 3); }
+
+.ui-state-error a, .ui-widget-content .ui-state-error a, .ui-widget-header .ui-state-error a { color: rgb(89, 32, 3); }
+
+.ui-state-error-text, .ui-widget-content .ui-state-error-text, .ui-widget-header .ui-state-error-text { color: rgb(89, 32, 3); }
+
+.ui-priority-primary, .ui-widget-content .ui-priority-primary, .ui-widget-header .ui-priority-primary { font-weight: bold; }
+
+.ui-priority-secondary, .ui-widget-content .ui-priority-secondary, .ui-widget-header .ui-priority-secondary { opacity: 0.7; font-weight: normal; }
+
+.ui-state-disabled, .ui-widget-content .ui-state-disabled, .ui-widget-header .ui-state-disabled { opacity: 0.35; background-image: none; }
+
+.ui-state-disabled .ui-icon { }
+
+.ui-icon { width: 16px; height: 16px; }
+
+.ui-icon, .ui-widget-content .ui-icon { background-image: url("images/ui-icons_c47a23_256x240.png"); }
+
+.ui-widget-header .ui-icon { background-image: url("images/ui-icons_ffffff_256x240.png"); }
+
+.ui-state-default .ui-icon { background-image: url("images/ui-icons_f08000_256x240.png"); }
+
+.ui-state-hover .ui-icon, .ui-state-focus .ui-icon { background-image: url("images/ui-icons_f08000_256x240.png"); }
+
+.ui-state-active .ui-icon { background-image: url("images/ui-icons_f35f07_256x240.png"); }
+
+.ui-state-highlight .ui-icon { background-image: url("images/ui-icons_cb672b_256x240.png"); }
+
+.ui-state-error .ui-icon, .ui-state-error-text .ui-icon { background-image: url("images/ui-icons_ff7519_256x240.png"); }
+
+.ui-icon-blank { background-position: 16px 16px; }
+
+.ui-icon-carat-1-n { background-position: 0px 0px; }
+
+.ui-icon-carat-1-ne { background-position: -16px 0px; }
+
+.ui-icon-carat-1-e { background-position: -32px 0px; }
+
+.ui-icon-carat-1-se { background-position: -48px 0px; }
+
+.ui-icon-carat-1-s { background-position: -64px 0px; }
+
+.ui-icon-carat-1-sw { background-position: -80px 0px; }
+
+.ui-icon-carat-1-w { background-position: -96px 0px; }
+
+.ui-icon-carat-1-nw { background-position: -112px 0px; }
+
+.ui-icon-carat-2-n-s { background-position: -128px 0px; }
+
+.ui-icon-carat-2-e-w { background-position: -144px 0px; }
+
+.ui-icon-triangle-1-n { background-position: 0px -16px; }
+
+.ui-icon-triangle-1-ne { background-position: -16px -16px; }
+
+.ui-icon-triangle-1-e { background-position: -32px -16px; }
+
+.ui-icon-triangle-1-se { background-position: -48px -16px; }
+
+.ui-icon-triangle-1-s { background-position: -64px -16px; }
+
+.ui-icon-triangle-1-sw { background-position: -80px -16px; }
+
+.ui-icon-triangle-1-w { background-position: -96px -16px; }
+
+.ui-icon-triangle-1-nw { background-position: -112px -16px; }
+
+.ui-icon-triangle-2-n-s { background-position: -128px -16px; }
+
+.ui-icon-triangle-2-e-w { background-position: -144px -16px; }
+
+.ui-icon-arrow-1-n { background-position: 0px -32px; }
+
+.ui-icon-arrow-1-ne { background-position: -16px -32px; }
+
+.ui-icon-arrow-1-e { background-position: -32px -32px; }
+
+.ui-icon-arrow-1-se { background-position: -48px -32px; }
+
+.ui-icon-arrow-1-s { background-position: -64px -32px; }
+
+.ui-icon-arrow-1-sw { background-position: -80px -32px; }
+
+.ui-icon-arrow-1-w { background-position: -96px -32px; }
+
+.ui-icon-arrow-1-nw { background-position: -112px -32px; }
+
+.ui-icon-arrow-2-n-s { background-position: -128px -32px; }
+
+.ui-icon-arrow-2-ne-sw { background-position: -144px -32px; }
+
+.ui-icon-arrow-2-e-w { background-position: -160px -32px; }
+
+.ui-icon-arrow-2-se-nw { background-position: -176px -32px; }
+
+.ui-icon-arrowstop-1-n { background-position: -192px -32px; }
+
+.ui-icon-arrowstop-1-e { background-position: -208px -32px; }
+
+.ui-icon-arrowstop-1-s { background-position: -224px -32px; }
+
+.ui-icon-arrowstop-1-w { background-position: -240px -32px; }
+
+.ui-icon-arrowthick-1-n { background-position: 0px -48px; }
+
+.ui-icon-arrowthick-1-ne { background-position: -16px -48px; }
+
+.ui-icon-arrowthick-1-e { background-position: -32px -48px; }
+
+.ui-icon-arrowthick-1-se { background-position: -48px -48px; }
+
+.ui-icon-arrowthick-1-s { background-position: -64px -48px; }
+
+.ui-icon-arrowthick-1-sw { background-position: -80px -48px; }
+
+.ui-icon-arrowthick-1-w { background-position: -96px -48px; }
+
+.ui-icon-arrowthick-1-nw { background-position: -112px -48px; }
+
+.ui-icon-arrowthick-2-n-s { background-position: -128px -48px; }
+
+.ui-icon-arrowthick-2-ne-sw { background-position: -144px -48px; }
+
+.ui-icon-arrowthick-2-e-w { background-position: -160px -48px; }
+
+.ui-icon-arrowthick-2-se-nw { background-position: -176px -48px; }
+
+.ui-icon-arrowthickstop-1-n { background-position: -192px -48px; }
+
+.ui-icon-arrowthickstop-1-e { background-position: -208px -48px; }
+
+.ui-icon-arrowthickstop-1-s { background-position: -224px -48px; }
+
+.ui-icon-arrowthickstop-1-w { background-position: -240px -48px; }
+
+.ui-icon-arrowreturnthick-1-w { background-position: 0px -64px; }
+
+.ui-icon-arrowreturnthick-1-n { background-position: -16px -64px; }
+
+.ui-icon-arrowreturnthick-1-e { background-position: -32px -64px; }
+
+.ui-icon-arrowreturnthick-1-s { background-position: -48px -64px; }
+
+.ui-icon-arrowreturn-1-w { background-position: -64px -64px; }
+
+.ui-icon-arrowreturn-1-n { background-position: -80px -64px; }
+
+.ui-icon-arrowreturn-1-e { background-position: -96px -64px; }
+
+.ui-icon-arrowreturn-1-s { background-position: -112px -64px; }
+
+.ui-icon-arrowrefresh-1-w { background-position: -128px -64px; }
+
+.ui-icon-arrowrefresh-1-n { background-position: -144px -64px; }
+
+.ui-icon-arrowrefresh-1-e { background-position: -160px -64px; }
+
+.ui-icon-arrowrefresh-1-s { background-position: -176px -64px; }
+
+.ui-icon-arrow-4 { background-position: 0px -80px; }
+
+.ui-icon-arrow-4-diag { background-position: -16px -80px; }
+
+.ui-icon-extlink { background-position: -32px -80px; }
+
+.ui-icon-newwin { background-position: -48px -80px; }
+
+.ui-icon-refresh { background-position: -64px -80px; }
+
+.ui-icon-shuffle { background-position: -80px -80px; }
+
+.ui-icon-transfer-e-w { background-position: -96px -80px; }
+
+.ui-icon-transferthick-e-w { background-position: -112px -80px; }
+
+.ui-icon-folder-collapsed { background-position: 0px -96px; }
+
+.ui-icon-folder-open { background-position: -16px -96px; }
+
+.ui-icon-document { background-position: -32px -96px; }
+
+.ui-icon-document-b { background-position: -48px -96px; }
+
+.ui-icon-note { background-position: -64px -96px; }
+
+.ui-icon-mail-closed { background-position: -80px -96px; }
+
+.ui-icon-mail-open { background-position: -96px -96px; }
+
+.ui-icon-suitcase { background-position: -112px -96px; }
+
+.ui-icon-comment { background-position: -128px -96px; }
+
+.ui-icon-person { background-position: -144px -96px; }
+
+.ui-icon-print { background-position: -160px -96px; }
+
+.ui-icon-trash { background-position: -176px -96px; }
+
+.ui-icon-locked { background-position: -192px -96px; }
+
+.ui-icon-unlocked { background-position: -208px -96px; }
+
+.ui-icon-bookmark { background-position: -224px -96px; }
+
+.ui-icon-tag { background-position: -240px -96px; }
+
+.ui-icon-home { background-position: 0px -112px; }
+
+.ui-icon-flag { background-position: -16px -112px; }
+
+.ui-icon-calendar { background-position: -32px -112px; }
+
+.ui-icon-cart { background-position: -48px -112px; }
+
+.ui-icon-pencil { background-position: -64px -112px; }
+
+.ui-icon-clock { background-position: -80px -112px; }
+
+.ui-icon-disk { background-position: -96px -112px; }
+
+.ui-icon-calculator { background-position: -112px -112px; }
+
+.ui-icon-zoomin { background-position: -128px -112px; }
+
+.ui-icon-zoomout { background-position: -144px -112px; }
+
+.ui-icon-search { background-position: -160px -112px; }
+
+.ui-icon-wrench { background-position: -176px -112px; }
+
+.ui-icon-gear { background-position: -192px -112px; }
+
+.ui-icon-heart { background-position: -208px -112px; }
+
+.ui-icon-star { background-position: -224px -112px; }
+
+.ui-icon-link { background-position: -240px -112px; }
+
+.ui-icon-cancel { background-position: 0px -128px; }
+
+.ui-icon-plus { background-position: -16px -128px; }
+
+.ui-icon-plusthick { background-position: -32px -128px; }
+
+.ui-icon-minus { background-position: -48px -128px; }
+
+.ui-icon-minusthick { background-position: -64px -128px; }
+
+.ui-icon-close { background-position: -80px -128px; }
+
+.ui-icon-closethick { background-position: -96px -128px; }
+
+.ui-icon-key { background-position: -112px -128px; }
+
+.ui-icon-lightbulb { background-position: -128px -128px; }
+
+.ui-icon-scissors { background-position: -144px -128px; }
+
+.ui-icon-clipboard { background-position: -160px -128px; }
+
+.ui-icon-copy { background-position: -176px -128px; }
+
+.ui-icon-contact { background-position: -192px -128px; }
+
+.ui-icon-image { background-position: -208px -128px; }
+
+.ui-icon-video { background-position: -224px -128px; }
+
+.ui-icon-script { background-position: -240px -128px; }
+
+.ui-icon-alert { background-position: 0px -144px; }
+
+.ui-icon-info { background-position: -16px -144px; }
+
+.ui-icon-notice { background-position: -32px -144px; }
+
+.ui-icon-help { background-position: -48px -144px; }
+
+.ui-icon-check { background-position: -64px -144px; }
+
+.ui-icon-bullet { background-position: -80px -144px; }
+
+.ui-icon-radio-on { background-position: -96px -144px; }
+
+.ui-icon-radio-off { background-position: -112px -144px; }
+
+.ui-icon-pin-w { background-position: -128px -144px; }
+
+.ui-icon-pin-s { background-position: -144px -144px; }
+
+.ui-icon-play { background-position: 0px -160px; }
+
+.ui-icon-pause { background-position: -16px -160px; }
+
+.ui-icon-seek-next { background-position: -32px -160px; }
+
+.ui-icon-seek-prev { background-position: -48px -160px; }
+
+.ui-icon-seek-end { background-position: -64px -160px; }
+
+.ui-icon-seek-start { background-position: -80px -160px; }
+
+.ui-icon-seek-first { background-position: -80px -160px; }
+
+.ui-icon-stop { background-position: -96px -160px; }
+
+.ui-icon-eject { background-position: -112px -160px; }
+
+.ui-icon-volume-off { background-position: -128px -160px; }
+
+.ui-icon-volume-on { background-position: -144px -160px; }
+
+.ui-icon-power { background-position: 0px -176px; }
+
+.ui-icon-signal-diag { background-position: -16px -176px; }
+
+.ui-icon-signal { background-position: -32px -176px; }
+
+.ui-icon-battery-0 { background-position: -48px -176px; }
+
+.ui-icon-battery-1 { background-position: -64px -176px; }
+
+.ui-icon-battery-2 { background-position: -80px -176px; }
+
+.ui-icon-battery-3 { background-position: -96px -176px; }
+
+.ui-icon-circle-plus { background-position: 0px -192px; }
+
+.ui-icon-circle-minus { background-position: -16px -192px; }
+
+.ui-icon-circle-close { background-position: -32px -192px; }
+
+.ui-icon-circle-triangle-e { background-position: -48px -192px; }
+
+.ui-icon-circle-triangle-s { background-position: -64px -192px; }
+
+.ui-icon-circle-triangle-w { background-position: -80px -192px; }
+
+.ui-icon-circle-triangle-n { background-position: -96px -192px; }
+
+.ui-icon-circle-arrow-e { background-position: -112px -192px; }
+
+.ui-icon-circle-arrow-s { background-position: -128px -192px; }
+
+.ui-icon-circle-arrow-w { background-position: -144px -192px; }
+
+.ui-icon-circle-arrow-n { background-position: -160px -192px; }
+
+.ui-icon-circle-zoomin { background-position: -176px -192px; }
+
+.ui-icon-circle-zoomout { background-position: -192px -192px; }
+
+.ui-icon-circle-check { background-position: -208px -192px; }
+
+.ui-icon-circlesmall-plus { background-position: 0px -208px; }
+
+.ui-icon-circlesmall-minus { background-position: -16px -208px; }
+
+.ui-icon-circlesmall-close { background-position: -32px -208px; }
+
+.ui-icon-squaresmall-plus { background-position: -48px -208px; }
+
+.ui-icon-squaresmall-minus { background-position: -64px -208px; }
+
+.ui-icon-squaresmall-close { background-position: -80px -208px; }
+
+.ui-icon-grip-dotted-vertical { background-position: 0px -224px; }
+
+.ui-icon-grip-dotted-horizontal { background-position: -16px -224px; }
+
+.ui-icon-grip-solid-vertical { background-position: -32px -224px; }
+
+.ui-icon-grip-solid-horizontal { background-position: -48px -224px; }
+
+.ui-icon-gripsmall-diagonal-se { background-position: -64px -224px; }
+
+.ui-icon-grip-diagonal-se { background-position: -80px -224px; }
+
+.ui-corner-all, .ui-corner-top, .ui-corner-left, .ui-corner-tl { border-top-left-radius: 6px; }
+
+.ui-corner-all, .ui-corner-top, .ui-corner-right, .ui-corner-tr { border-top-right-radius: 6px; }
+
+.ui-corner-all, .ui-corner-bottom, .ui-corner-left, .ui-corner-bl { border-bottom-left-radius: 6px; }
+
+.ui-corner-all, .ui-corner-bottom, .ui-corner-right, .ui-corner-br { border-bottom-right-radius: 6px; }
+
+.ui-widget-overlay { background: rgb(170, 170, 170); opacity: 0.3; }
+
+.ui-widget-shadow { margin: -8px 0px 0px -8px; padding: 8px; background: rgb(170, 170, 170); opacity: 0.3; border-radius: 8px; }
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-0f4f8431-58e2-4c3a-8206-709c9419fcc2@mhtml.blink
+
+@charset "utf-8";
+
+body { font-size: 75%; }
+
+.tdLabel { font-size: 1em; text-align: right; width: auto; white-space: nowrap; height: 24px; }
+------MultipartBoundary--JI9NBf3vRolBjt6EhtFGUDhA24A1PBjok6NshetkXf------
