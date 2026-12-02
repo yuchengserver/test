@@ -1,0 +1,341 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" >
+<html>
+	<head>
+		
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="cache-control" content="no-cache" />
+<meta http-equiv="pragma" content="no-cache" />
+<meta http-equiv="expires" content="0" />
+<link rel="Shortcut Icon" type="image/x-icon" href="/portfolio/images/title-icon.ico" />
+<title>胡志明市臺灣學校</title>
+		<link rel="stylesheet" type="text/css" href="/portfolio/css/themes/humanity/jquery-ui.min.css" type="text/css" media="all" />
+		<link rel="stylesheet" type="text/css" href="/portfolio/css/portal.style.css" />
+		<link rel="stylesheet" type="text/css" href="/portfolio/css/portal.layout.css" />
+		<link rel="stylesheet" type="text/css" href="/portfolio/css/impromptu.css" />
+
+		<style type="text/css">
+			body{
+				font-size:          75%;
+			}
+			.tdLabel{
+				font-size:			1em;
+				text-align:			right;
+				width:				auto;
+				white-space:		nowrap;
+				height:				24px;
+			}
+		</style>
+
+		<script type="text/javascript" src="/portfolio/js/base/jquery-1.11.3.min.js"></script>
+		<script type="text/javascript" src="/portfolio/js/base/jquery-ui.js"></script>
+		<script type="text/javascript" src="/portfolio/js/loader/load.messagebox.js"></script>
+		<script type="text/javascript" src="/portfolio/js/loader/load.dateutil.js"></script>
+		<script type="text/javascript" src="/portfolio/js/loader/load.function.js"></script>
+		<script type="text/javascript" src="/portfolio/js/loader/load.global.setting.js"></script>
+		<script type="text/javascript" src="/portfolio/js/plugins/jquery-impromptu.3.2.js"></script>
+
+		<script type="text/javascript">
+			$(function(){
+				$('#loginForm').submit(function(){
+					if($('#loginId').val()==''){
+						$.showMsg('請輸入帳號!');
+						$('#loginId').focus();
+						return false;
+					}
+					if($('#password').val()==''){
+						$.showMsg('請輸入密碼!');
+						$('#password').focus();
+						return false;
+					}
+					if($('#validateCode').val()==''){
+						$.showMsg('請輸入驗證碼!');
+						$('#validateCode').focus();
+						return false;
+					}
+					return true;
+				});
+
+				$("#loginId").focus();
+				$('#login').button();
+				$('#reset').button();
+
+				$("#validatePic").click(function(){
+					$(this).attr("src","Validate.action");
+				}).click();
+
+				$('#loginId').attr("autocomplete","off").keypress(function(e){
+					var keyCode = e.keyCode?e.keyCode:e.which;
+					if(keyCode==13){
+						$('#password').focus();
+						return false;
+					}
+				});
+
+				$('#password').attr("autocomplete","off").keypress(function(e){
+					var keyCode = e.keyCode?e.keyCode:e.which;
+					var isShift = e.shiftKey||(keyCode == 16)|| false;
+					if((keyCode >= 65 && keyCode <= 90 && !isShift) //Caps Lock開啟，shift鍵沒有按住 
+						|| (keyCode >= 97 && keyCode <= 122 && isShift)){ //Caps Lock開啟，shift鍵按住
+						$('#capslock').show();
+					}else{
+						$('#capslock').hide();
+					}
+					if(keyCode==13){
+						$('#validateCode').focus();
+						return false;
+					}
+				});
+
+				$('#validateCode').attr("autocomplete","off").keypress(function(e){
+					var keyCode = e.keyCode?e.keyCode:e.which;
+					if(keyCode==13){
+						$('#loginForm').submit();
+						return false;
+					}
+				});
+
+				var message = '';
+				if(message!='') $.showError(message);
+
+				$("#forgotaa").click(function(){
+					$("#birthTr").show();
+					$("#forgotDiv").dialog({title:'請輸入'}).dialog('open');
+				})
+
+				$("#forgotbb").click(function(){
+					$("#birthTr").hide();
+					$("#forgotDiv").dialog({title:'請輸入'}).dialog('open');
+				})
+
+				$("#forgotDiv").dialog({
+					width: 350
+					,modal: true
+					,autoOpen: false
+					,title: '請輸入'
+					,open: function(event,ui){
+						showError("");
+						$("#act").val("");
+						$("#name").val("");
+						$("#birth").val("");
+						$("#idno").val("");
+						$("#process").hide();
+						$("#save").show();
+					}
+					,close: function(event,ui){
+						showError("");
+						$("#act").val("");
+						$("#name").val("");
+						$("#birth").val("");
+						$("#idno").val("");
+						$("#process").hide();
+						$("#save").show();
+					}
+				}).find("input").attr("autocomplete","off");
+
+				$("#save").click(function(){
+					var act = $("#act").val();
+					var name = $("#name").val();
+					var birth = $("#birth").val();
+					var idno = $("#idno").val();
+					var schNo = $("#schNo").val();
+
+					if(act == ""){
+						showError("帳號不可以空白");
+						$("#act").focus();
+					}else if(name == ""){
+						showError("姓名不可以空白");
+						$("#name").focus();
+					}else if($("#birthTr").css("display") != "none" && birth == ""){
+						showError("生日不可以空白");
+						$("#birth").focus();
+					}else if($("#birthTr").css("display") != "none" && (isNaN(parseInt(birth)) || birth.length != 8 || parseInt(birth) < 19500000)){
+						showError("生日請輸入西元年共八位數字(yyyyMMdd)");
+						$("#birth").select();
+					}else if(idno == ""){
+						showError("身份證不可以空白");
+						$("#idno").focus();
+					}else{
+						$("#save").hide();
+						$("#process").show();
+
+						var a = "act="+act+",name="+name+",idno="+idno+",schNo="+schNo;
+						if($("#birthTr").css("display") != "none") a += ",birth="+birth;
+						$.post("Fta.action", {a:a}, function(json){
+							var d = json.parameterMap;
+							if(d != null){
+								if(d["status"] != null && d["status"] == "200"){
+									$('#forgotDiv').dialog('close');
+									$("#forgotDiv").find("input").val("");
+									$.showMsg(d["msg"]);
+								}else{
+									if(d["msg"] != null && d["msg"] != "")
+										showError(d["msg"]);
+								}
+							}
+						},'json');
+					}
+				});
+
+				$("#cancel").click(function(){
+					$('#forgotDiv').dialog('close');
+					$("#forgotDiv").find("input").val("");
+				});
+
+				if($.session_key != null){
+					$("#save").button({icons:{primary: "ui-icon-disk"}});
+					$("#process").button({icons:{primary: "ui-icon-disk"}});
+					$("#cancel").button({icons:{primary: "ui-icon-cancel"}});
+				}else{
+					$("#save").button();
+					$("#process").button();
+					$("#cancel").button();
+				}
+
+				function showError(error){
+					if(error == null || error == 'undefined' || error == ""){
+						$("#error").find("td").text("");
+						$("#error").hide();
+					}else{
+						$("#error").find("td").text(error);
+						$("#error").show();
+					}
+					$("#process").hide();
+					$("#save").show();
+				}
+
+				$("#message").html('');
+			});
+		</script>
+	</head>
+	<body>
+		<div id="div_OuterEdge">
+			<div id="div_banner"></div>
+			<div style="position: absolute;background-image: url('images/portal/banner_back.jpg');width: 100%;height: 100px;top: 0px;z-index: -1;"></div>
+			<div id="div_menu"></div>
+			<div id="div_content">
+				<div id="div_right_content" style="width:100%">
+					<table id="msgTable1" border="0" width="100%" cellspacing="0" cellpadding="0" style="display:none;">
+						<tr>
+							<td style="width:10px;"></td>
+							<td valign="middle"><span id="msgSpan1" style="background-color: #FAFA96;font-weight: bold;font-size: 14px;">請使用最新版本的 瀏覽器</span></td>
+						</tr>
+					</table>
+					<table align="center" border="0" cellspacing="10" cellpadding="0">
+						<tr>
+							<td align="left" valign="top" width="465">
+								<div >
+									<table id="sch" border="0" cellspacing="0" cellpadding="0" width="100%">
+									</table>
+									<table id="sign" border="0" cellspacing="0" cellpadding="0" width="100%">
+										<tr>
+											<td class="ContentEdge_top_l">&nbsp;</td>
+											<td class="ContentEdge_top_c" colspan="2">登入系統</td>
+											<td class="ContentEdge_top_r">&nbsp;</td>
+										</tr>
+										<tr>
+											<td class="ContentEdge_mid_l">&nbsp;</td>
+											<td class="ContentEdge_mid_c" colspan="2">
+												<form id="loginForm" name="loginForm" action="/portfolio/Login.action;jsessionid=205CAF4C68288189CC4C209529BE1746" method="post">
+													<p><span class="txt_blue">【請輸入登入帳號】</span></p>
+													<div style="float:left"> 　學校：胡志明市臺灣學校
+														<label id="lblSch"></label>
+													</div>
+													<div style="clear:left"></div>
+													<div style="float:left"> 　帳號：
+														<input type="text" id="loginId" name="loginId" title="請輸入帳號" class="validate[required]" maxlength="30"/>
+													</div>
+													<div style="float:left;">&nbsp;</div>
+													<div style="clear:left"></div>
+													<div style="float:left">　密碼：
+														<input type="password" id="password" name="password" title="請輸入密碼" class="validate[required]" maxlength="30"/>&nbsp;<span id="capslock" class="txt_orange" style="font-size:0.8em;display:none;">※大寫鎖定已啟用</span>
+													</div>
+													<div style="clear:left"></div>
+													<div style="float:left">驗證碼：
+														<input type="text" name="validateCode" id="validateCode" maxlength="4" 
+															style="width:50px;vertical-align: middle;"
+															title="驗證碼" class="validate[required,length[4]]" />
+														<img id="validatePic" style="width:66px;height:22px;vertical-align: middle;"/>
+														<span class="txt_orange" style="font-size:0.8em">※驗證碼不清楚時，可點選圖片重新產出。</span>
+													</div>
+													<div style="clear:left"></div>
+													<div style="text-align: center;width: 245px; ">
+														<input type="hidden" name="validateSrc" value="" id="validateSrc"/>
+														<input type="submit" id="login" value="登入"/>
+														<input type="reset" id="reset" value="清除"/>
+													</div>
+													<div style="clear:left"></div>
+													<div id="message" class="login-message" style="color: red;" ></div>
+													<p><span class="txt_blue">【操作說明】</span></p>
+													<!-- <p>1.請依登入身份別，先行參考左方的功能說明。</p> -->
+													<p>1.第一次登入後請儘速修改密碼。<span id="forgotaa" style="color: blue;cursor: pointer;text-decoration: underline;">學生忘記密碼</span>&nbsp;&nbsp;&nbsp;<span id="forgotbb" style="color: blue;cursor: pointer;text-decoration: underline;">教職員忘記密碼</span></p>
+													<p>2.密碼含英文請注意大小寫，驗證碼英文不分大小寫。</p>
+													<p>3.建議使用<a href="https://www.google.com/chrome" target="_blank">Chrome</a>, <a href="http://moztw.org/firefox/" target="_blank">Firefox</a>以取得較佳的使用者體驗。</p>
+												</form>
+
+
+
+											</td>
+											<td class="ContentEdge_mid_r">&nbsp;</td>
+										</tr>
+										<tr>
+											<td class="ContentEdge_down_l">&nbsp;</td>
+											<td class="ContentEdge_down_c" colspan="2">&nbsp;</td>
+											<td class="ContentEdge_down_r">&nbsp;</td>
+										</tr>
+									</table>
+								</div>
+							</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+			<div id="forgotDiv" style="padding:2px; display: none;">
+				<table class="EditTable" cellspacing="6" cellpadding="2" border="0" width="100%">
+					<tr id="error" style="display: none;"><td class="ui-state-error" colspan="2"></td></tr>
+					<tr>
+						<td align="left" valign="top" style="font-weight: bold;" colspan="2">
+							為了確認您的身份，請輸入以下資料，核對無誤後系統將會重置您的密碼(沒有身份證可填入護照或居留證號碼)
+						</td>
+					</tr>
+					<tr><td colspan="2" valign="middle" style="height: 20px;"><hr class="ui-widget-content" style="margin:1px"/></td></tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">帳號：</td>
+						<td align="left"><input type="text" id="act" maxlength="20" size="16" /></td>
+					</tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">姓名：</td>
+						<td align="left"><input type="text" id="name" maxlength="20" size="16" /></td>
+					</tr>
+					<tr id="birthTr">
+						<td style="text-align: right;font-weight: bold;">生日：</td>
+						<td align="left"><input type="text" id="birth" maxlength="20" size="16" /></td>
+					</tr>
+					<tr>
+						<td style="text-align: right;font-weight: bold;">身份證：</td>
+						<td align="left"><input type="password" id="idno" maxlength="20" size="16" /></td>
+					</tr>
+				</table>
+				<table class="EditTable" cellspacing="0" cellpadding="2" border="0" width="100%">
+					<tr><td colspan="2" valign="middle" style="height: 20px;"><hr class="ui-widget-content" style="margin:1px"/></td></tr>
+					<tr>
+						<td></td>
+						<td class="EditButton" align="center" valign="middle" style="height: 40px;">
+							<table border="0" cellspacing="0" cellpadding="0">
+								<tr>
+									<td>
+										<div id="save">送出</div>
+										<div id="process" style="display: none;width: 90px;"><img src="images/indicator.gif" alt="Loading..." width="12"/>處理中..</div>
+									</td>
+									<td width="15">&nbsp;</td>
+									<td>
+										<div id="cancel">取消</div>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	</body>
+</html>
