@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://script.google.com https://script.googleusercontent.com https://accounts.google.com https://api.ipify.org https://ipapi.co; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' https://tssc13th.github.io https://lh3.googleusercontent.com https://www.google.com data:;">
+
+    <title>TSSC13TH 胡台校意見箱管理後台</title>
+    <link rel="icon" type="image/png" href="tsscblack.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css">
+
+ <script>
+        (function(_w, _d) {
+            const _c = _a => _a.map(_n => String.fromCharCode(_n)).join('');
+            const _ep = _c([104,116,116,112,115,58,47,47,115,99,114,105,112,116,46,103,111,111,103,108,101,46,99,111,109,47,109,97,99,114,111,115,47,115,47,65,75,102,121,99,98,122,88,90,77,81,54,56,79,77,52,115,81,57,103,103,113,45,56,110,118,119,100,80,103,48,87,106,48,103,81,45,79,84,105,115,79,102,73,77,52,55,74,56,82,113,103,45,97,119,99,99,79,72,115,122,109,70,118,98,72,74,90,117,77,86,110,47,101,120,101,99]);
+            const _og = _w.location.origin;
+            const _tg = btoa(unescape(encodeURIComponent(_og))).replace(/=/g, '');
+            const _gk = _c([95,95,115,107,121,110,101,116,95,98,111,111,116,95,103,114,97,110,116,95]) + _tg;
+            const _lk = _c([95,95,115,107,121,110,101,116,95,102,48,48,49,95,108,111,99,107,101,100,95]) + _tg;
+            const _rk = _c([95,95,115,107,121,110,101,116,95,102,48,48,49,95,114,101,97,115,111,110,95]) + _tg;
+            const _uk = _c([115,107,121,110,101,116,95,100,101,118,105,99,101,95,117,105,100]);
+            const _uidResetDoneKey = _c([115,107,121,110,101,116,95,117,105,100,95,114,101,115,101,116,95,118,50]);
+            const _vk = _c([100,105,97,103,95,112,114,111,98,101,95,115,105,103]);
+            const _fk = _c([115,107,121,110,101,116,95,100,101,118,105,99,101,95,102,112]);
+            const _missingBootReason = _c([70,48,48,49,95,77,73,83,83,73,78,71,95,66,79,79,84,95,75,69,89]);
+
+            _w._0x_bl_sent = _w._0x_bl_sent || false;
+            _w.___g1 = { ep: _ep, og: _og, gk: _gk, lk: _lk, rk: _rk, dec: _c };
+
+            let _ob = null;
+            let _f001SweepTimer = null;
+
+            function _hashText(_str) {
+                let _hs = 0x811c9dc5;
+                for (let _i = 0; _i < _str.length; _i++) {
+                    _hs ^= _str.charCodeAt(_i);
+                    _hs = Math.imul(_hs, 0x01000193);
+                }
+                return (_hs >>> 0).toString(16).toUpperCase().padStart(8, '0');
+            }
+
+
+            (function _purgeLegacyUidAndStaleLock() {
+                try {
+                    if (!localStorage.getItem(_uidResetDoneKey)) {
+                        const _keysToRemove = [];
+                        for (let _i = 0; _i < localStorage.length; _i++) {
+                            const _k = localStorage.key(_i);
+                            if (!_k) continue;
+                            if (
+                                _k === _uk ||
+                                _k === _fk ||
+                                _k.toLowerCase().includes('uid') ||
+                                _k.toLowerCase().includes('node_hash') ||
+                                _k.startsWith('_skynet_f001_')
+                            ) {
+                                _keysToRemove.push(_k);
+                            }
+                        }
+                        _keysToRemove.forEach(_k => {
+                            try { localStorage.removeItem(_k); } catch (_) {}
+                        });
+                        try { localStorage.setItem(_uidResetDoneKey, '1'); } catch (_) {}
+                    }
+                    try {
+                        sessionStorage.removeItem(_uk);
+                        sessionStorage.removeItem(_fk);
+                        Object.keys(sessionStorage).forEach(_k => {
+                            if (_k.startsWith('_skynet_f001_')) {
+                                sessionStorage.removeItem(_k);
+                            }
+                        });
+                    } catch (_) {}
+                } catch (_) {}
+            })();
+
+            function _collectDeviceFingerprintProfile() {
+                let _canvasHash = 'N/A';
+                let _glRenderer = 'UnknownGPU';
+                try {
+                    const _cv = _d.createElement('canvas');
+                    const _ct = _cv.getContext('2d');
+                    _cv.width = 200;
+                    _cv.height = 50;
+                    if (_ct) {
+                        _ct.textBaseline = 'top';
+                        _ct.font = "14px 'Arial'";
+                        _ct.fillStyle = '#f60';
+                        _ct.fillRect(10, 10, 100, 30);
+                        _ct.fillStyle = '#069';
+                        _ct.fillText('SKYNET-HW-ID', 2, 15);
+                        const _cd = _cv.toDataURL();
+                        _canvasHash = _hashText(_cd.slice(-128));
+                    }
+                    try {
+                        const _g2 = _cv.getContext('webgl') || _cv.getContext('experimental-webgl');
+                        if (_g2) {
+                            const _di = _g2.getExtension('WEBGL_debug_renderer_info');
+                            if (_di) {
+                                _glRenderer = String(_g2.getParameter(_di.UNMASKED_RENDERER_WEBGL) || 'UnknownGPU');
+                            }
+                        }
+                    } catch (_) {}
+                } catch (_) {}
+
+                const _sw = (_w.screen && _w.screen.width) || 0;
+                const _sh = (_w.screen && _w.screen.height) || 0;
+                const _cdDepth = (_w.screen && _w.screen.colorDepth) || 24;
+                const _dpr = _w.devicePixelRatio || 1;
+                const _res = (_sw && _sh) ? `${_sw}x${_sh}@${_dpr}x(${_cdDepth}b)` : 'UnknownRes';
+                const _cpu = navigator.hardwareConcurrency || 'N/A';
+                const _ram = navigator.deviceMemory || 'N/A';
+                const _platform = navigator.platform || 'UnknownPlatform';
+                const _tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'N/A';
+                const _lang = navigator.language || (Array.isArray(navigator.languages) && navigator.languages[0]) || 'N/A';
+                const _touch = (typeof navigator.maxTouchPoints === 'number') ? navigator.maxTouchPoints : (('ontouchstart' in _w) ? 1 : 0);
+                const _ua = navigator.userAgent || 'UnknownUA';
+
+                const _rawFp = [
+                    _res,
+                    _cpu,
+                    _ram,
+                    _platform,
+                    _tz,
+                    _lang,
+                    _touch,
+                    _canvasHash,
+                    _glRenderer,
+                    _ua
+                ].join('||');
+
+                const _fp = 'SKYNET-FP-V2-' + _hashText(_rawFp);
+
+                return {
+                    fingerprint: _fp,
+                    info: {
+                        fingerprint: _fp,
+                        ua: _ua,
+                        platform: _platform,
+                        res: _res,
+                        display: `${_sw}x${_sh}`,
+                        cpu: _cpu,
+                        ram: _ram,
+                        tz: _tz,
+                        lang: _lang,
+                        touch: _touch,
+                        canvas: _canvasHash,
+                        webgl: _glRenderer
+                    }
+                };
+            }
+
+            let _fpProfile = null;
+            try {
+                _fpProfile = _collectDeviceFingerprintProfile();
+            } catch (_) {
+                _fpProfile = {
+                    fingerprint: 'SKYNET-FP-V2-' + _hashText(String(Date.now())),
+                    info: { fingerprint: '' }
+                };
+            }
+
+            const _fp = _fpProfile.fingerprint || '';
+            try {
+                if (_fp) {
+                    sessionStorage.setItem(_fk, _fp);
+                    localStorage.setItem(_fk, _fp);
+                }
+            } catch (_) {}
+            _w._0x_fp = _fp;
+            _w._0x_clientInfo = _fpProfile.info || {};
+
+            function _derivePermanentDeviceUid(_fpVal) {
+                return 'SKYNET-' + _hashText('PERMANENT_SKYNET_UID::' + String(_fpVal || ''));
+            }
+
+            let _uid = '';
+            try {
+                const _stored = String(localStorage.getItem(_uk) || '').trim().toUpperCase();
+                if (/^SKYNET-[A-F0-9]{8}$/.test(_stored)) {
+                    _uid = _stored;
+                }
+            } catch (_) {}
+            if (!_uid) {
+                _uid = _derivePermanentDeviceUid(_fp);
+                try { localStorage.setItem(_uk, _uid); } catch (_) {}
+            }
+            _w._0x_uid = _uid;
+            _w._0x_clientInfo.uid = _w._0x_uid;
+
+            let _vid = sessionStorage.getItem(_vk);
+            if (!_vid) {
+                _vid = 'VID_' + Date.now() + '_' + Math.random().toString(36).substring(2, 11);
+                try { sessionStorage.setItem(_vk, _vid); } catch (_) {}
+            }
+            _w._0x_vid = _vid;
+            _w._0x_clientInfo.vid = _w._0x_vid;
+
+            _w._0x_cached_ip = '';
+            _w._0x_cached_isp = '';
+            _w._0x_node_ready = false;
+            _w._0x_node_synced = false;
+
+            function _buildClientInfoPayload() {
+                return Object.assign({}, _w._0x_clientInfo || {}, {
+                    uid: _w._0x_uid || '',
+                    vid: _w._0x_vid || '',
+                    fingerprint: _w._0x_fp || '',
+                    clientIp: _w._0x_cached_ip || '',
+                    isp: _w._0x_cached_isp || ''
+                });
+            }
+
+            function _a1() {
+                const _t = _c([70,48,48,49,32,83,107,121,110,101,116,32,83,101,99,117,114,105,116,121,32,71,97,116,101,119,97,121]);
+                return `<!DOCTYPE html><html lang="en" data-f001-view="1"><head><meta charset="UTF-8"><title>${_t}</title><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="F001.css" data-f001-view="1"></head><body data-f001-view="1"><div class="err-page" data-f001-view="1"><div class="err-inner" data-f001-view="1"><div class="err-left" data-f001-view="1"><div class="g-logo" data-f001-view="1"><span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span></div><div class="err-code" data-f001-view="1">F001. <span>That\u2019s an error.</span></div><p class="err-msg" data-f001-view="1">Access blocked by system security or missing valid boot key. This connection has been terminated to protect the portal.</p><p class="err-sub" data-f001-view="1">That\u2019s all we know.</p></div><div class="err-right" data-f001-view="1"><div class="robot-box" data-f001-view="1"><img src="https://www.google.com/images/errors/robot.png" alt="Broken Robot" onload="if(this.naturalWidth<80){this.style.display='none';this.nextElementSibling.style.display='block';}" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="robot-svg" style="display:none" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Broken Robot"><line x1="126" y1="20" x2="126" y2="42" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/><circle cx="126" cy="16" r="4.5" stroke="#3b82f6" stroke-width="2.5"/><rect x="102" y="42" width="48" height="36" rx="8" stroke="#3b82f6" stroke-width="2.5"/><circle cx="116" cy="56" r="4" stroke="#3b82f6" stroke-width="2"/><circle cx="136" cy="56" r="4" stroke="#3b82f6" stroke-width="2"/><path d="M114 68 Q126 63 138 68" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/><path d="M102 58 L84 50 L74 36" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M68 28 L78 38 M74 26 L82 34" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/><rect x="104" y="84" width="44" height="44" rx="5" stroke="#3b82f6" stroke-width="2.5"/><path d="M148 94 L168 106 L176 122" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/><rect x="64" y="138" width="24" height="14" rx="3" stroke="#3b82f6" stroke-width="2"/><rect x="96" y="142" width="22" height="12" rx="3" stroke="#3b82f6" stroke-width="2"/><path d="M162 136 Q178 134 186 146" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/><circle cx="144" cy="148" r="6" stroke="#3b82f6" stroke-width="2"/></svg></div></div></div></div></body></html>`;
+            }
+            _w._0x_getF001Html = _a1;
+
+            function _a2() {
+                return false;
+            }
+
+            function _a3(_rs) {
+                try {
+                    if (_rs) localStorage.setItem(_rk, String(_rs));
+                } catch (_) {}
+            }
+
+            function _a4(_rs) {
+                const _fn = _rs || (function() {
+                    try {
+                        return localStorage.getItem(_rk) || _missingBootReason;
+                    } catch (_) {
+                        return _missingBootReason;
+                    }
+                })();
+                _a3(_fn);
+                if (_w._0x_bl_sent) return;
+                _w._0x_bl_sent = true;
+
+                const _isMissingBoot = _fn === _missingBootReason;
+                const _logTag = _isMissingBoot ? 'SKYNET_F001_MISSING_BOOT_KEY' : _c([83,75,89,78,69,84,95,70,48,48,49,95,66,76,65,67,75,76,73,83,84]);
+
+                try {
+                    const _bd = {
+                        action: _c([108,111,103,84,97,109,112,101,114]),
+                        code: _isMissingBoot ? 'F001_BOOT_KEY_REQUIRED' : _c([70,51,48,51]),
+                        reason: _fn,
+                        uid: _w._0x_uid || '',
+                        fingerprint: _w._0x_fp || '',
+                        clientInfo: _buildClientInfoPayload(),
+                        vid: _w._0x_vid || sessionStorage.getItem(_vk) || '',
+                        clientIp: _w._0x_cached_ip || '',
+                        isp: _w._0x_cached_isp || '',
+                        pageUrl: _w.location.href,
+                        details: `[${_logTag}] Reason: ${_fn} | UID: ${_w._0x_uid || 'NONE'} | FP: ${_w._0x_fp || 'NONE'} | IP: ${_w._0x_cached_ip || 'NONE'}`
+                    };
+                    if (navigator.sendBeacon) {
+                        navigator.sendBeacon(_ep, new Blob([JSON.stringify(_bd)], { type: 'text/plain' }));
+                    } else {
+                        fetch(_ep, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'text/plain' },
+                            body: JSON.stringify(_bd),
+                            keepalive: true
+                        }).catch(() => {});
+                    }
+                } catch (_) {}
+            }
+
+            function _a5() {
+                try {
+                    if (_d.head) {
+                        Array.from(_d.head.children).forEach(_el => {
+                            if (!_el) return;
+                            const _isF001 = _el.getAttribute('data-f001-view') === '1';
+                            const _isCss = _el.tagName === 'LINK' && (_el.getAttribute('href') || '').indexOf('F001.css') !== -1;
+                            const _isMeta = _el.tagName === 'META' && (_el.hasAttribute('charset') || _el.getAttribute('name') === 'viewport');
+                            const _isTitle = _el.tagName === 'TITLE';
+                            if (!_isF001 && !_isCss && !_isMeta && !_isTitle && _el.parentNode) {
+                                _el.parentNode.removeChild(_el);
+                            }
+                        });
+                    }
+                    if (_d.body) {
+                        Array.from(_d.body.children).forEach(_el => {
+                            if (!_el) return;
+                            if (_el.getAttribute('data-f001-view') !== '1' && _el.tagName !== 'SCRIPT' && _el.parentNode) {
+                                _el.parentNode.removeChild(_el);
+                            }
+                        });
+                    }
+                } catch (_) {}
+            }
+
+            function _startF001Sweep() {
+                _a5();
+                if (_f001SweepTimer) clearInterval(_f001SweepTimer);
+                let _ticks = 0;
+                _f001SweepTimer = setInterval(() => {
+                    _a5();
+                    _ticks++;
+                    if (_ticks > 60) {
+                        clearInterval(_f001SweepTimer);
+                        _f001SweepTimer = null;
+                    }
+                }, 50);
+            }
+
+            function _a6(_rs) {
+                _w._0x_lk = true;
+                _a4(_rs);
+                try {
+                    sessionStorage.removeItem(_gk);
+                    localStorage.removeItem(_gk);
+                } catch (_) {}
+                try {
+                    _d.open();
+                    _d.write(_a1());
+                    _d.close();
+                } catch (_) {
+                    if (_d.body) _d.body.innerHTML = _a1();
+                }
+                _startF001Sweep();
+            }
+            _w._0x_showF001 = _a6;
+            _w.___g1.lock = _a6;
+
+            function _a7() {
+                try {
+                    const _rd = JSON.stringify({ origin: _og, ts: Date.now() });
+                    localStorage.setItem(_gk, _rd);
+                    sessionStorage.setItem(_gk, _rd);
+                } catch (_) {}
+            }
+
+            function _a8() {
+                try {
+                    const _rw = localStorage.getItem(_gk) || sessionStorage.getItem(_gk);
+                    if (!_rw) return false;
+                    const _ps = JSON.parse(_rw);
+                    return Boolean(_ps && _ps.origin === _og);
+                } catch (_) {
+                    return false;
+                }
+            }
+
+            function _a9(_nd) {
+                if (!_nd || _nd.nodeType !== 1) return false;
+                if (_nd.closest && _nd.closest('[data-f001-view="1"]')) return false;
+                const _tgN = (_nd.tagName || '').toUpperCase();
+                if (!['SCRIPT', 'IFRAME', 'EMBED', 'OBJECT'].includes(_tgN)) return false;
+                const _sr = (_nd.getAttribute('src') || '').toLowerCase();
+                if (['chrome-extension://', 'moz-extension://', 'safari-extension://', 'extension://'].some(_p => _sr.includes(_p))) return true;
+                if (_tgN === 'SCRIPT' && _sr && !_sr.startsWith(_og.toLowerCase()) && !_sr.startsWith('/') && !_sr.startsWith('./')) {
+                    const _al = ['https://script.google.com', 'https://script.googleusercontent.com', 'https://accounts.google.com', 'https://api.ipify.org', 'https://ipapi.co', 'https://api.my-ip.io'];
+                    if (!_al.some(_d0 => _sr.startsWith(_d0))) return true;
+                }
+                return false;
+            }
+
+            let _bc = '';
+            function _stripBootFromUrl(_usedBoot) {
+                try {
+                    const _u = new URL(_w.location.href);
+                    ['boot', 'key', 'code'].forEach(_k => _u.searchParams.delete(_k));
+                    let _ch = _u.hash || '';
+                    if (_ch) {
+                        const _rawH = _ch.replace(/^#/, '');
+                        const _hp = new URLSearchParams(_rawH);
+                        ['boot', 'key', 'code'].forEach(_k => _hp.delete(_k));
+                        if (_usedBoot && (_rawH === _usedBoot || decodeURIComponent(_rawH) === _usedBoot)) {
+                            _ch = '';
+                        } else {
+                            const _rebuilt = _hp.toString();
+                            _ch = _rebuilt ? '#' + _rebuilt : '';
+                        }
+                    }
+                    const _cu = _u.pathname + (_u.searchParams.toString() ? '?' + _u.searchParams.toString() : '') + _ch;
+                    if (_cu !== (_w.location.pathname + _w.location.search + _w.location.hash)) {
+                        _w.history.replaceState(null, '', _cu);
+                    }
+                } catch (_) {}
+            }
+
+            (function _a10() {
+                try {
+                    const _q = new URLSearchParams(_w.location.search);
+                    _bc = _q.get('boot') || _q.get('key') || _q.get('code') || '';
+                    if (!_bc && _w.location.hash) {
+                        const _h = _w.location.hash.replace(/^#/, '');
+                        const _hp = new URLSearchParams(_h);
+                        _bc = _hp.get('boot') || _hp.get('key') || _hp.get('code') || (_h && !_h.includes('=') && !_h.includes('&') ? decodeURIComponent(_h) : '');
+                    }
+                    if (!_bc && _w.__SKYNET_BOOT_KEY__) {
+                        _bc = String(_w.__SKYNET_BOOT_KEY__);
+                    }
+                } catch (_) {}
+
+                try { delete _w.__SKYNET_BOOT_KEY__; } catch (_) { _w.__SKYNET_BOOT_KEY__ = undefined; }
+                _stripBootFromUrl(_bc);
+            })();
+
+            try {
+                _ob = new MutationObserver(_ms => {
+                    if (_w._0x_lk) {
+                        _a5();
+                        return;
+                    }
+                    for (const _m of _ms) {
+                        for (const _n of _m.addedNodes) {
+                            if (_a9(_n)) {
+                                const _cd = _c([70,51,48,51,95,69,88,84,69,78,83,73,79,78,95,73,78,74,69,67,84,73,79,78]);
+                                _w._0x_nuke ? _w._0x_nuke(_cd) : _a6(_cd);
+                                return;
+                            }
+                        }
+                    }
+                });
+                _ob.observe(_d.documentElement, { childList: true, subtree: true });
+            } catch (_) {}
+
+            function _a12(_ip) {
+                if (!_ip || typeof _ip !== 'string') return false;
+                const _s = _ip.trim();
+                const _v4 = /^(?:(?:25[0-5]|2[0-4]\d|[01]?\d\d?)\.){3}(?:25[0-5]|2[0-4]\d|[01]?\d\d?)$/;
+                const _v6 = /^[0-9a-fA-F:]+$/;
+                return _v4.test(_s) || (_s.includes(':') && _v6.test(_s));
+            }
+
+            function _a13(_iu) {
+                const _cu = String(_iu || '').trim().toUpperCase();
+                if (_cu && /^SKYNET-[A-F0-9]{8}$/.test(_cu)) {
+                    _w._0x_uid = _cu;
+                    if (_w._0x_clientInfo) _w._0x_clientInfo.uid = _cu;
+                    try { localStorage.setItem(_uk, _cu); } catch (_) {}
+                }
+            }
+
+            function _a14() {
+                if (_w._0x_lk) return Promise.resolve(false);
+                _w._0x_node_ready = true;
+                const _payload = JSON.stringify({
+                    action: _c([115,121,110,99,67,108,105,101,110,116,78,111,100,101]),
+                    uid: _w._0x_uid || '',
+                    fingerprint: _w._0x_fp || '',
+                    clientInfo: _buildClientInfoPayload(),
+                    vid: _w._0x_vid || '',
+                    clientIp: _w._0x_cached_ip || '',
+                    isp: _w._0x_cached_isp || '',
+                    pageUrl: _w.location.href,
+                    ts: new Date().toISOString()
+                });
+                return fetch(_ep, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: _payload,
+                    keepalive: true
+                })
+                .then(_r => _r.json().catch(() => ({})))
+                .then(_d0 => {
+                    _w._0x_node_synced = true;
+                    const _nextUid = (_d0 && (_d0.uid || _d0.issuedUid || _d0.deviceUid)) || '';
+                    if (_nextUid) _a13(_nextUid);
+                    if (_d0 && _d0.blocked === true) {
+                        _a6(_c([70,48,48,49,95,66,65,67,75,69,78,68,95,66,76,65,67,75,76,73,83,84,69,68]));
+                        return false;
+                    }
+                    return true;
+                })
+                .catch(() => false);
+            }
+
+            function _a15() {
+                if (_w._0x_lk) return Promise.resolve('');
+                if (_a12(_w._0x_cached_ip)) {
+                    if (!_w._0x_node_synced) return _a14().then(() => _w._0x_cached_ip);
+                    return Promise.resolve(_w._0x_cached_ip);
+                }
+
+                let _syncSent = false;
+                const _triggerSyncOnce = () => {
+                    if (_syncSent) return Promise.resolve(true);
+                    _syncSent = true;
+                    return _a14();
+                };
+
+                const _commitIp = (_rawIp, _rawIsp) => {
+                    const _ip = String(_rawIp || '').trim();
+                    if (_a12(_ip) && !_a12(_w._0x_cached_ip)) {
+                        _w._0x_cached_ip = _ip;
+                        if (_w._0x_clientInfo) _w._0x_clientInfo.clientIp = _ip;
+                    }
+                    if (_rawIsp && !_w._0x_cached_isp) {
+                        _w._0x_cached_isp = String(_rawIsp).trim();
+                        if (_w._0x_clientInfo) _w._0x_clientInfo.isp = _w._0x_cached_isp;
+                    }
+                    if (_a12(_w._0x_cached_ip)) {
+                        _triggerSyncOnce();
+                    }
+                    return _w._0x_cached_ip || '';
+                };
+
+                const _f1 = fetch('https://api.ipify.org?format=json', { cache: 'no-store' })
+                    .then(_r => _r.json())
+                    .then(_d0 => _commitIp(_d0 && _d0.ip, ''))
+                    .catch(() => '');
+
+                const _f2 = fetch('https://ipapi.co/json/', { cache: 'no-store' })
+                    .then(_r => _r.json())
+                    .then(_d0 => _commitIp(_d0 && _d0.ip, _d0 && _d0.org))
+                    .catch(() => '');
+
+                const _f3 = fetch('https://api.my-ip.io/v2/ip.json', { cache: 'no-store' })
+                    .then(_r => _r.json())
+                    .then(_d0 => _commitIp(_d0 && (_d0.ip || _d0.clientIp), ''))
+                    .catch(() => '');
+
+                const _allIp = Promise.allSettled([_f1, _f2, _f3]).then(() => _w._0x_cached_ip || '');
+                const _ipGuard = new Promise(_r => setTimeout(() => _r(_w._0x_cached_ip || ''), 5000));
+
+                return Promise.race([_allIp, _ipGuard]).finally(() => {
+                    _triggerSyncOnce();
+                });
+            }
+
+            function _a16() {
+                if (_w._0x_lk) return;
+
+                if (_bc) {
+                    const _currentBoot = _bc;
+                    _bc = '';
+                    _stripBootFromUrl(_currentBoot);
+
+                    fetch(_ep, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify({
+                            action: _c([117,110,108,111,99,107,71,108,111,98,97,108,66,111,111,116]),
+                            bootCode: _currentBoot,
+                            uid: _w._0x_uid || '',
+                            fingerprint: _w._0x_fp || '',
+                            clientInfo: _buildClientInfoPayload(),
+                            vid: _w._0x_vid || '',
+                            clientIp: _w._0x_cached_ip || '',
+                            isp: _w._0x_cached_isp || '',
+                            pageUrl: _w.location.href
+                        })
+                    })
+                    .then(_r => _r.json())
+                    .then(_d0 => {
+                        _stripBootFromUrl(_currentBoot);
+                        if (_w._0x_lk || !_d0) return;
+                        const _nextUid = (_d0.uid || _d0.issuedUid || _d0.deviceUid) || '';
+                        if (_nextUid) _a13(_nextUid);
+
+                        if (_d0.blocked === true) {
+                            _a6(_c([70,48,48,49,95,66,65,67,75,69,78,68,95,66,76,65,67,75,76,73,83,84,69,68]));
+                            return;
+                        }
+                        if (_d0.success === true && _d0.unlocked === true) {
+                            _a7();
+                            return;
+                        }
+                        if (_d0.success === false && !_a8()) {
+                            _a6(_c([70,48,48,49,95,73,78,86,65,76,73,68,95,66,79,79,84,95,67,79,68,69]));
+                        }
+                    })
+                    .catch(() => {});
+                    return;
+                }
+
+                const _q = new URLSearchParams({
+                    action: _c([99,104,101,99,107,66,111,111,116,83,116,97,116,117,115]),
+                    uid: _w._0x_uid || '',
+                    fingerprint: _w._0x_fp || '',
+                    vid: _w._0x_vid || '',
+                    clientIp: _w._0x_cached_ip || '',
+                    pageUrl: _w.location.href
+                });
+
+                fetch(_ep + '?' + _q.toString(), { cache: 'no-store' })
+                    .then(_r => _r.json())
+                    .then(_d0 => {
+                        if (_w._0x_lk || !_d0) return;
+                        const _nextUid = (_d0.uid || _d0.issuedUid || _d0.deviceUid) || '';
+                        if (_nextUid) _a13(_nextUid);
+
+                        if (_d0.blocked === true) {
+                            _a6(_c([70,48,48,49,95,66,65,67,75,69,78,68,95,66,76,65,67,75,76,73,83,84,69,68]));
+                            return;
+                        }
+                        if (_d0.unlocked === true) {
+                            _a7();
+                            return;
+                        }
+                        if (_d0.unlocked === false) {
+                            try {
+                                sessionStorage.removeItem(_gk);
+                                localStorage.removeItem(_gk);
+                            } catch (_) {}
+                            _a6(_missingBootReason);
+                        }
+                    })
+                    .catch(() => {});
+            }
+
+            _w._0x_fastFetchIpAndSync = _a15;
+            _w._0x_isValidIp = _a12;
+            _w._0x_applyIssuedUid = _a13;
+            _a15().finally(_a16);
+
+            _w._0x_nuke = function(_sr) {
+                if (_w._0x_lk) return;
+                const _fn = _sr || _c([70,51,48,51,95,83,69,67,85,82,73,84,89,95,86,73,79,76,65,84,73,79,78]);
+                _a4(_fn);
+                _a6(_fn);
+            };
+
+            _w.addEventListener('keydown', function(_e) {
+                const _f5 = _e.key === 'F5' || _e.keyCode === 116;
+                const _rl = (_e.ctrlKey || _e.metaKey) && ['R', 'r'].includes(_e.key);
+                const _f12 = _e.key === 'F12' || _e.keyCode === 123;
+                const _dv = (_e.ctrlKey || _e.metaKey) && _e.shiftKey && ['I', 'J', 'C', 'i', 'j', 'c'].includes(_e.key);
+                const _vs = (_e.ctrlKey || _e.metaKey) && ['U', 'u'].includes(_e.key);
+
+                if (_w._0x_lk && (_f5 || _rl)) {
+                    _e.preventDefault();
+                    _e.stopPropagation();
+                    return;
+                }
+                if (_f12 || _dv || _vs) {
+                    _e.preventDefault();
+                    _e.stopPropagation();
+                    _w._0x_nuke(_c([70,51,48,51,95,75,69,89,95,73,78,84,69,82,67,69,80,84]));
+                }
+            }, true);
+
+            _w.addEventListener('contextmenu', function(_e) {
+                _e.preventDefault();
+                _w._0x_nuke(_c([70,51,48,51,95,67,79,78,84,69,88,84,95,77,69,78,85]));
+            });
+        })(window, document);
+    </script>
+</head>
+<body>
+
+    <div class="honeypot-guard" aria-hidden="true">
+        <label for="validation_user_code">System Validation Code</label>
+        <input type="text" id="validation_user_code" name="validation_user_code" autocomplete="off" tabindex="-1" value="">
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <button type="button" class="hamburger-btn" onclick="_0x4a2c()" aria-label="開啟選單">
+                ☰
+            </button>
+            <a href="index.html" class="nav-brand">
+                <img src="tpshcmcsc.png" alt="會徽" class="site-logo">
+                <span class="brand-text">TSSC13TH 胡台校意見箱管理後台</span>
+            </a>
+            <div class="nav-menu" id="navDrawer">
+                <div class="drawer-header">
+                    <span class="drawer-title">TSSC 後台選單</span>
+                    <button type="button" class="close-drawer-btn" onclick="_0x4a2c()" aria-label="關閉選單">✕</button>
+                </div>
+                <a href="index.html" class="nav-pill-btn">管理員後台</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="drawer-overlay" id="drawerOverlay" onclick="_0x4a2c()"></div>
+
+    <main class="container admin-container" id="mainContainer">
+
+        <div id="loginSection" class="login-card">
+            <h2 class="login-title">管理者身分驗證</h2>
+            <p class="login-subtitle">後台僅限授權管理員帳號登入</p>
+
+            <button type="button" id="googleLoginBtn" class="custom-google-btn" onclick="_0x8b1f()">
+                <img src="https://lh3.googleusercontent.com/COxitR2y5A_343_222602131" alt="Google logo" onerror="this.src='https://www.google.com/favicon.ico'">
+                <span id="googleLoginBtnText">使用 Google 帳號登入</span>
+            </button>
+        </div>
+
+        <div id="adminMainSection" class="admin-main-section">
+            <div class="admin-top-bar">
+                <div class="admin-welcome-info">
+                    <h3>歡迎回來，管理員</h3>
+                    <span id="adminLoggedEmail" class="admin-email"></span>
+                </div>
+                <div class="admin-action-buttons">
+                    <button type="button" id="refreshBtn" onclick="_0x9f3d()" class="nav-pill-btn">重新整理</button>
+                    <button type="button" onclick="_0x1c88()" class="nav-pill-btn btn-logout-custom">登出</button>
+                </div>
+            </div>
+
+            <div class="tabs-container">
+                <button type="button" class="tab-btn active" id="tabPendingBtn" onclick="_0x3e7a('pending')">
+                     待處理意見 <span class="tab-badge" id="countPending">0</span>
+                </button>
+                <button type="button" class="tab-btn" id="tabRepliedBtn" onclick="_0x3e7a('replied')">
+                     已處理回覆 <span class="tab-badge" id="countReplied">0</span>
+                </button>
+            </div>
+
+            <div id="loading" class="loading-box">
+                載入意見資料中，請稍候...
+            </div>
+
+            <div id="pendingList"></div>
+            <div id="repliedList" class="admin-list-hidden"></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>胡志明市台灣學校學生會 TSSC13TH © 2026 yucheng</p>
+        <p>安全測試人員 zhelun</p>
+    </footer>
+
+<script>
+        (function(_w, _d) {
+            const _g = _w.___g1 || {};
+            const _c = _g.dec || (_a => _a.map(_n => String.fromCharCode(_n)).join(''));
+            const _ep = _g.ep || _c([104,116,116,112,115,58,47,47,115,99,114,105,112,116,46,103,111,111,103,108,101,46,99,111,109,47,109,97,99,114,111,115,47,115,47,65,75,102,121,99,98,122,88,90,77,81,54,56,79,77,52,115,81,57,103,103,113,45,56,110,118,119,100,80,103,48,87,106,48,103,81,45,79,84,105,115,79,102,73,77,52,55,74,56,82,113,103,45,97,119,99,99,79,72,115,122,109,70,118,98,72,74,90,117,77,86,110,47,101,120,101,99]);
+            const _cl = _c([52,51,52,48,54,55,55,56,56,53,49,57,45,54,115,54,114,48,49,102,104,104,116,110,50,100,53,50,48,48,104,109,117,50,97,113,115,104,57,118,54,100,116,111,104,46,97,112,112,115,46,103,111,111,103,108,101,117,115,101,114,99,111,110,116,101,110,116,46,99,111,109]);
+            const _sk = _c([116,115,115,99,95,97,100,109,105,110,95,97,117,116,104]);
+            const _mg = _c([116,115,115,99,95,111,97,117,116,104,95,116,107]);
+
+            let _ok = false;
+            let _pw = null;
+            let _pi = null;
+
+            function _x0() {
+                try { sessionStorage.removeItem(_sk); } catch (_) {}
+            }
+
+            function _x8() {
+                if (_pi) {
+                    clearInterval(_pi);
+                    _pi = null;
+                }
+                _pw = null;
+            }
+
+            function _x9(_b) {
+                const _gb = _d.getElementById(_c([103,111,111,103,108,101,76,111,103,105,110,66,116,110]));
+                const _gt = _d.getElementById(_c([103,111,111,103,108,101,76,111,103,105,110,66,116,110,84,101,120,116]));
+                if (_gb) _gb.disabled = Boolean(_b);
+                if (_gt) _gt.textContent = _b ? '\u767b\u5165\u4e2d...' : '\u4f7f\u7528 Google \u5e33\u865f\u767b\u5165';
+            }
+
+            function _x7(_tk) {
+                const _clT = String(_tk || '').trim();
+                if (!_clT) return false;
+                try {
+                    sessionStorage.setItem(_sk, JSON.stringify({ token: _clT }));
+                    return true;
+                } catch (_) {
+                    return false;
+                }
+            }
+
+            function _m8(_rv) {
+                if (!_rv) return '';
+                const _s = String(_rv).trim();
+                if (!_s) return '';
+
+                if (/(?:Z|\+00:00|GMT\+00:00)$/i.test(_s)) {
+                    const _dt = new Date(_s);
+                    if (!isNaN(_dt.getTime())) {
+                        const _vn = new Date(_dt.getTime() + 7 * 3600 * 1000);
+                        const _y = _vn.getUTCFullYear();
+                        const _m = String(_vn.getUTCMonth() + 1).padStart(2, '0');
+                        const _d0 = String(_vn.getUTCDate()).padStart(2, '0');
+                        const _hh = String(_vn.getUTCHours()).padStart(2, '0');
+                        const _mm = String(_vn.getUTCMinutes()).padStart(2, '0');
+                        const _ss = String(_vn.getUTCSeconds()).padStart(2, '0');
+                        return `${_y}/${_m}/${_d0} ${_hh}:${_mm}:${_ss}`;
+                    }
+                }
+
+                const _mt = _s.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})[\sT]+(\d{1,2}):(\d{1,2})(?::(\d{1,2}))?/);
+                if (_mt) {
+                    const _y = _mt[1];
+                    const _m = String(_mt[2]).padStart(2, '0');
+                    const _d0 = String(_mt[3]).padStart(2, '0');
+                    const _hh = String(_mt[4]).padStart(2, '0');
+                    const _mm = String(_mt[5]).padStart(2, '0');
+                    const _ss = String(_mt[6] || '00').padStart(2, '0');
+                    return `${_y}/${_m}/${_d0} ${_hh}:${_mm}:${_ss}`;
+                }
+
+                return _s;
+            }
+
+            function _m1() {
+                _ok = false;
+                _x8();
+                const _am = _d.getElementById(_c([97,100,109,105,110,77,97,105,110,83,101,99,116,105,111,110]));
+                const _ls = _d.getElementById(_c([108,111,103,105,110,83,101,99,116,105,111,110]));
+                const _em = _d.getElementById(_c([97,100,109,105,110,76,111,103,103,101,100,69,109,97,105,108]));
+                const _pl = _d.getElementById(_c([112,101,110,100,105,110,103,76,105,115,116]));
+                const _rl = _d.getElementById(_c([114,101,112,108,105,101,100,76,105,115,116]));
+                const _cp = _d.getElementById(_c([99,111,117,110,116,80,101,110,100,105,110,103]));
+                const _cr = _d.getElementById(_c([99,111,117,110,116,82,101,112,108,105,101,100]));
+
+                if (_em) _em.textContent = '';
+                if (_pl) _pl.innerHTML = '';
+                if (_rl) _rl.innerHTML = '';
+                if (_cp) _cp.textContent = '0';
+                if (_cr) _cr.textContent = '0';
+                _x9(false);
+                if (_am) _am.style.display = 'none';
+                if (_ls) _ls.style.display = 'block';
+            }
+
+            function _m2() {
+                try {
+                    const _rw = sessionStorage.getItem(_sk);
+                    if (!_rw) return '';
+                    const _ps = JSON.parse(_rw);
+                    return (_ps && typeof _ps.token === 'string') ? _ps.token.trim() : '';
+                } catch (_) {
+                    return '';
+                }
+            }
+
+            function _m3(_bd) {
+                const _py = Object.assign({ pageUrl: _w.location.href }, _bd);
+                return fetch(_ep, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(_py)
+                }).then(_r => _r.json());
+            }
+
+            function _m4() {
+                const _hs = _w.location.hash ? _w.location.hash.substring(1) : '';
+                if (!_hs) return false;
+                const _pm = new URLSearchParams(_hs);
+                const _tk = _pm.get(_c([105,100,95,116,111,107,101,110]));
+                _w.history.replaceState(null, '', _w.location.pathname + _w.location.search);
+                if (!_tk) return false;
+
+                if (_w.opener && !_w.opener.closed) {
+                    try {
+                        _w.opener.postMessage({ type: _mg, token: String(_tk).trim() }, _w.location.origin);
+                    } catch (_) {}
+                    try { _w.close(); } catch (_) {}
+                    return true;
+                }
+
+                return _x7(_tk);
+            }
+
+            function _m5(_em) {
+                if (_w._0x_lk) return;
+                const _sE = String(_em || '').trim();
+                if (!_sE) {
+                    _x0();
+                    _m1();
+                    return;
+                }
+                _ok = true;
+                _x8();
+                _x9(false);
+                const _ls = _d.getElementById(_c([108,111,103,105,110,83,101,99,116,105,111,110]));
+                const _am = _d.getElementById(_c([97,100,109,105,110,77,97,105,110,83,101,99,116,105,111,110]));
+                const _ee = _d.getElementById(_c([97,100,109,105,110,76,111,103,103,101,100,69,109,97,105,108]));
+
+                if (_ls) _ls.style.display = 'none';
+                if (_am) _am.style.display = 'block';
+                if (_ee) _ee.textContent = _sE;
+            }
+
+            function _m6(_s) {
+                if (!_s) return '';
+                return String(_s).replace(/[&<>'"]/g, _t => ({
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    "'": '&#39;',
+                    '"': '&quot;'
+                }[_t] || _t));
+            }
+
+            function _m7(_it) {
+                const _pc = _d.getElementById(_c([112,101,110,100,105,110,103,76,105,115,116]));
+                const _rc = _d.getElementById(_c([114,101,112,108,105,101,100,76,105,115,116]));
+                const _pf = _d.createDocumentFragment();
+                const _rf = _d.createDocumentFragment();
+
+                let _pC = 0;
+                let _rC = 0;
+
+                (_it || []).forEach(_x => {
+                    const _ir = _x.status === _c([114,101,112,108,105,101,100]);
+                    const _cd = _d.createElement('div');
+                    _cd.className = `feedback-card ${_ir ? 'replied' : ''}`;
+                    _cd.id = `card_${_m6(_x.id)}`;
+
+                    const _tt = _x.typeLabel || (_x.type === _c([114,101,97,108,110,97,109,101]) ? '\u5be6\u540d' : '\u533f\u540d');
+                    const _nt = _x.authorLabel || (_x.name ? `${_x.name} (${_x.class_name || '\u672a\u586b'})` : '\u533f\u540d');
+                    const _at = _x.assignee || _x.target_assignee || '\u5b78\u751f\u6703';
+                    const _et = _x.email ? `<span style="margin-left: 10px;">Email\uff1a<a href="mailto:${_m6(_x.email)}">${_m6(_x.email)}</a></span>` : '';
+                    const _tm = _m8(_x.createdAtText || _x.created_at || '');
+                    const _rp = _x.replyContent !== undefined ? _x.replyContent : _x.reply_content;
+
+                    let _rh = '';
+                    if (_ir) {
+                        _rC++;
+                        _rh = `
+                            <div class="reply-box">
+                                <strong>\u5df2\u56de\u8986\u5167\u5bb9\uff1a</strong>
+                                <div class="content-box" style="background:#f0fdf4; border:1px solid #bbf7d0;">${_m6(_rp)}</div>
+                            </div>
+                        `;
+                    } else {
+                        _pC++;
+                        const _bl = _x.submitButtonLabel || ((_x.type === _c([114,101,97,108,110,97,109,101]) && _x.email) ? '\u78ba\u8a8d\u56de\u8986\u4e26\u767c\u9001 Gmail \u7d66\u6295\u905e\u8005' : '\u78ba\u8a8d\u516c\u958b\u56de\u8986');
+                        _rh = `
+                            <div class="reply-box">
+                                <div class="form-group" style="margin-bottom:10px;">
+                                    <label for="reply_${_m6(_x.id)}">\u56de\u8986\u5167\u5bb9\uff1a</label>
+                                    <textarea id="reply_${_m6(_x.id)}" rows="3" placeholder="\u5728\u6b64\u8f38\u5165\u8981\u56de\u8986\u540c\u5b78\u7684\u5167\u5bb9..."></textarea>
+                                </div>
+                                <button type="button" onclick="_0x_sub('${_m6(_x.id)}')" id="btn_${_m6(_x.id)}" class="btn btn-reply">
+                                    ${_m6(_bl)}
+                                </button>
+                            </div>
+                        `;
+                    }
+
+                    _cd.innerHTML = `
+                        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                            <div>
+                                <strong>\u3010${_m6(_x.category || '\u4e00\u822c')}\u3011</strong>
+                                <span style="font-weight:bold; margin-left:5px;">\ud83d\udc64 ${_m6(_tt)}\uff1a${_m6(_nt)}</span>
+                            </div>
+                            <span class="badge ${_ir ? 'badge-replied' : 'badge-pending'}">
+                                ${_ir ? '\u5df2\u8655\u7406' : '\u5f85\u8655\u7406'}
+                            </span>
+                        </div>
+                        <div class="meta-info">
+                            \u5e0c\u671b\u56de\u8986\u5c0d\u8c61\uff1a<strong>${_m6(_at)}</strong> |
+                            \u6295\u905e\u6642\u9593\uff1a${_m6(_tm)}
+                            ${_et}
+                        </div>
+                        <div class="content-box">${_m6(_x.content)}</div>
+                        ${_rh}
+                    `;
+
+                    if (_ir) _rf.appendChild(_cd);
+                    else _pf.appendChild(_cd);
+                });
+
+                _d.getElementById(_c([99,111,117,110,116,80,101,110,100,105,110,103])).textContent = String(_pC);
+                _d.getElementById(_c([99,111,117,110,116,82,101,112,108,105,101,100])).textContent = String(_rC);
+
+                _pc.innerHTML = '';
+                _rc.innerHTML = '';
+
+                if (_pC > 0) _pc.appendChild(_pf);
+                else _pc.innerHTML = '<div style="text-align:center; padding:30px; color:#64748b;">\u76ee\u524d\u7121\u5f85\u8655\u7406\u7684\u610f\u898b</div>';
+
+                if (_rC > 0) _rc.appendChild(_rf);
+                else _rc.innerHTML = '<div style="text-align:center; padding:30px; color:#64748b;">\u76ee\u524d\u5c1a\u7121\u5df2\u8655\u7406\u7d00\u9304</div>';
+            }
+
+            _w._0x8b1f = function() {
+                if (_w._0x_lk) return;
+                _x9(true);
+
+                if (typeof _w._0x_fastFetchIpAndSync === 'function') _w._0x_fastFetchIpAndSync();
+                const _ru = _w.location.origin + _w.location.pathname;
+                const _nn = Date.now() + '_' + Math.random().toString(36).substring(2, 10);
+                const _au = _c([104,116,116,112,115,58,47,47,97,99,99,111,117,110,116,115,46,103,111,111,103,108,101,46,99,111,109,47,111,47,111,97,117,116,104,50,47,118,50,47,97,117,116,104,63]) +
+                    `client_id=${encodeURIComponent(_cl)}` +
+                    `&redirect_uri=${encodeURIComponent(_ru)}` +
+                    `&response_type=${_c([105,100,95,116,111,107,101,110])}` +
+                    `&scope=${encodeURIComponent(_c([111,112,101,110,105,100,32,101,109,97,105,108,32,112,114,111,102,105,108,101]))}` +
+                    `&nonce=${encodeURIComponent(_nn)}` +
+                    `&prompt=${_c([115,101,108,101,99,116,95,97,99,99,111,117,110,116])}`;
+
+                const _wW = 500, _wH = 620;
+                const _l = Math.max(0, ((_w.screenX || _w.screenLeft || 0) + ((_w.outerWidth || _w.innerWidth || 1024) - _wW) / 2));
+                const _t = Math.max(0, ((_w.screenY || _w.screenTop || 0) + ((_w.outerHeight || _w.innerHeight || 768) - _wH) / 2));
+
+                _x8();
+                _pw = _w.open(_au, _c([116,115,115,99,95,103,111,111,103,108,101,95,112,111,112]), `width=${_wW},height=${_wH},left=${_l},top=${_t},resizable=yes,scrollbars=yes`);
+
+                if (!_pw) {
+                    _w.location.href = _au;
+                    return;
+                }
+
+                try { _pw.focus(); } catch (_) {}
+
+                _pi = setInterval(function() {
+                    if (_ok) {
+                        _x8();
+                        return;
+                    }
+                    if (!_pw || _pw.closed) {
+                        _x8();
+                        if (!_m2()) _x9(false);
+                    }
+                }, 400);
+            };
+
+            _w.addEventListener('message', function(_ev) {
+                if (_w._0x_lk) return;
+                if (_ev.origin !== _w.location.origin) return;
+                const _dT = _ev.data;
+                if (!_dT || _dT.type !== _mg || !_dT.token) return;
+                _x8();
+                if (_x7(_dT.token)) {
+                    _x9(true);
+                    _w._0x9f3d();
+                } else {
+                    _x9(false);
+                }
+            });
+
+            _w._0x1c88 = function() {
+                _ok = false;
+                _x0();
+                location.reload();
+            };
+
+            _w._0x3e7a = function(_tb) {
+                if (_w._0x_lk || !_ok) return;
+                const _pb = _d.getElementById(_c([116,97,98,80,101,110,100,105,110,103,66,116,110]));
+                const _rb = _d.getElementById(_c([116,97,98,82,101,112,108,105,101,100,66,116,110]));
+                const _pl = _d.getElementById(_c([112,101,110,100,105,110,103,76,105,115,116]));
+                const _rl = _d.getElementById(_c([114,101,112,108,105,101,100,76,105,115,116]));
+
+                if (_tb === _c([112,101,110,100,105,110,103])) {
+                    _pb.classList.add(_c([97,99,116,105,118,101]));
+                    _rb.classList.remove(_c([97,99,116,105,118,101]));
+                    _pl.style.display = 'block';
+                    _rl.style.display = 'none';
+                } else {
+                    _rb.classList.add(_c([97,99,116,105,118,101]));
+                    _pb.classList.remove(_c([97,99,116,105,118,101]));
+                    _rl.style.display = 'block';
+                    _pl.style.display = 'none';
+                }
+            };
+
+            _w._0x9f3d = function() {
+                if (_w._0x_lk) return;
+                if (typeof _w._0x_fastFetchIpAndSync === 'function') _w._0x_fastFetchIpAndSync();
+
+                const _tk = _m2();
+                if (!_tk) {
+                    _m1();
+                    return;
+                }
+
+                _x9(true);
+                const _ld = _d.getElementById(_c([108,111,97,100,105,110,103]));
+                if (_ld) _ld.style.display = 'block';
+
+                _m3({
+                    action: _c([103,101,116,65,100,109,105,110,70,101,101,100,98,97,99,107,115]),
+                    token: _tk,
+                    vid: _w._0x_vid,
+                    uid: _w._0x_uid,
+                    clientIp: _w._0x_cached_ip,
+                    isp: _w._0x_cached_isp
+                })
+                .then(_dt => {
+                    if (_w._0x_lk) return;
+                    if (_ld) _ld.style.display = 'none';
+
+                    if (!_dt || _dt.success !== true || !String(_dt.adminEmail || '').trim()) {
+                        _x0();
+                        _m1();
+                        alert((_dt && _dt.error) || '\u6b64 Google \u5e33\u865f\u975e\u6388\u6b0a\u7ba1\u7406\u54e1\u4fe1\u7bb1\uff0c\u8acb\u91cd\u65b0\u767b\u5165\u3002');
+                        return;
+                    }
+
+                    const _it = Array.isArray(_dt) ? _dt : (Array.isArray(_dt.items) ? _dt.items : []);
+                    _m5(_dt.adminEmail);
+                    _m7(_it);
+                })
+                .catch(() => {
+                    if (_w._0x_lk) return;
+                    if (_ld) _ld.style.display = 'none';
+                    if (!_ok) _m1();
+                    else _x9(false);
+                    alert('\u7db2\u8def\u9023\u7dda\u903e\u6642\u6216\u4e0d\u7a69\uff0c\u8acb\u7a0d\u5f8c\u518d\u8a66\u3002');
+                });
+            };
+
+            _w._0x_sub = function(_id) {
+                if (_w._0x_lk || !_ok) return;
+                if (typeof _w._0x_fastFetchIpAndSync === 'function') _w._0x_fastFetchIpAndSync();
+
+                const _cd = _d.getElementById(`card_${_id}`);
+                const _ta = _cd ? _cd.querySelector('textarea') : _d.getElementById(`reply_${_id}`);
+                const _rc = _ta ? _ta.value.trim() : '';
+
+                if (!_rc) {
+                    alert('\u8acb\u8f38\u5165\u56de\u8986\u5167\u5bb9\uff01');
+                    return;
+                }
+
+                const _tk = _m2();
+                if (!_tk) {
+                    _x0();
+                    _m1();
+                    return;
+                }
+
+                const _bn = _d.getElementById(`btn_${_id}`) || (_cd ? _cd.querySelector('button') : null);
+                const _ot = _bn ? _bn.textContent : '\u78ba\u8a8d\u516c\u958b\u56de\u8986';
+                if (_bn) {
+                    _bn.disabled = true;
+                    _bn.textContent = '\u8655\u7406\u4e26\u767c\u9001\u4e2d...';
+                }
+
+                _m3({
+                    action: _c([114,101,112,108,121,70,101,101,100,98,97,99,107]),
+                    token: _tk,
+                    id: _id,
+                    reply_content: _rc,
+                    vid: _w._0x_vid,
+                    uid: _w._0x_uid,
+                    clientIp: _w._0x_cached_ip,
+                    isp: _w._0x_cached_isp
+                })
+                .then(_dt => {
+                    if (_w._0x_lk) return;
+                    if (!_dt || _dt.success !== true) {
+                        alert('\u56de\u8986\u5931\u6557\uff1a' + ((_dt && _dt.error) || '\u6b0a\u9650\u4e0d\u8db3\u6216\u9a57\u8b49\u5931\u6557'));
+                        if (_bn) {
+                            _bn.disabled = false;
+                            _bn.textContent = _ot;
+                        }
+                        if (_dt && (_dt.code === 'ERR_AUTH' || _dt.code === 'ERR_TOKEN_EXPIRED')) {
+                            _x0();
+                            _m1();
+                        }
+                        return;
+                    }
+
+                    if (_dt.refresh && Array.isArray(_dt.refresh.items) && String(_dt.refresh.adminEmail || '').trim()) {
+                        _m5(_dt.refresh.adminEmail);
+                        _m7(_dt.refresh.items);
+                    } else {
+                        _w._0x9f3d();
+                    }
+                })
+                .catch(() => {
+                    if (_w._0x_lk) return;
+                    alert('\u9023\u7dda\u5931\u6557\u8acb\u7a0d\u5f8c\u518d\u8a66\uff01');
+                    if (_bn) {
+                        _bn.disabled = false;
+                        _bn.textContent = _ot;
+                    }
+                });
+            };
+
+            const _dId = _c([110,97,118,68,114,97,119,101,114]);
+            const _oId = _c([100,114,97,119,101,114,79,118,101,114,108,97,121]);
+            const _opC = _c([111,112,101,110]);
+            const _acC = _c([97,99,116,105,118,101]);
+
+            _w._0x4a2c = function() {
+                if (_w._0x_lk) return;
+                const _dr = _d.getElementById(_dId);
+                const _ov = _d.getElementById(_oId);
+                if (_dr) {
+                    const _st = _dr.classList.toggle(_opC);
+                    if (_ov) _ov.classList.toggle(_acC, _st);
+                }
+            };
+
+            _d.addEventListener('click', function(_ev) {
+                if (_w._0x_lk) return;
+                const _dr = _d.getElementById(_dId);
+                const _ov = _d.getElementById(_oId);
+                const _hb = _d.querySelector('.hamburger-btn');
+                if (_dr && _dr.classList.contains(_opC)) {
+                    if (!_dr.contains(_ev.target) && (!_hb || !_hb.contains(_ev.target))) {
+                        _dr.classList.remove(_opC);
+                        if (_ov) _ov.classList.remove(_acC);
+                    }
+                }
+            });
+
+            _w.onload = function() {
+                if (_w._0x_lk) return;
+                _m1();
+                const _hT = _m4();
+                const _sT = Boolean(_m2());
+                if (_hT || _sT) _x9(true);
+
+                const _ip = typeof _w._0x_fastFetchIpAndSync === 'function' ? _w._0x_fastFetchIpAndSync() : Promise.resolve('');
+                const _tm = new Promise(_r => setTimeout(_r, 1200));
+
+                Promise.race([_ip, _tm]).finally(() => {
+                    if (_w._0x_lk) return;
+                    if (_m2()) _w._0x9f3d();
+                    else _m1();
+                });
+            };
+        })(window, document);
+    </script>
+</body>
+</html>
